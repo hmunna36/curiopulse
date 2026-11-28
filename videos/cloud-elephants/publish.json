@@ -34,20 +34,29 @@
   "cover": "cover.jpg",
   "captions": "cloud-elephants.srt",
   "youtube": {
-    "publishAt": "auto",
+    "publishAt": "2026-11-29T23:30:00+05:30",
     "privacy": "private",
     "categoryId": "27",
     "language": "en",
     "madeForKids": false,
     "syntheticMedia": false,
     "notifySubscribers": true,
-    "playlist": "Strange Nature"
+    "playlist": "Strange Nature",
+    "id": "Njig7-zMFUs",
+    "url": "https://youtube.com/shorts/Njig7-zMFUs",
+    "uploaded": "2026-11-28T21:31:05.139Z",
+    "thumbnailSet": true,
+    "captionsSet": true,
+    "playlistSet": true,
+    "studioThumbnail": "NOT set in Studio's vertical slot: studio.youtube.com/video/Njig7-zMFUs/edit answered 'Oops, something went wrong' twice (29 Nov 2026 ~03:15 IST); the API thumbnail is set"
   },
   "instagram": {
-    "publishAt": "auto",
+    "publishAt": "2026-12-01T18:30:00+05:30",
     "caption": "That fluffy cloud above you weighs about 100 ELEPHANTS ☁️🐘\nIts drops ARE falling, just really slowly: each one is thinner than a hair, and the warm air rising off the ground keeps pushing them back up. A storm cloud? About 200,000 elephants. A hurricane? 40 million.\nWould you still nap under it? Yes or no?\nFollow @curio_pulse_tv for the next one: can your PINKY bend on its own? 🤙\n#science #clouds #weather #nature #funfacts #reels",
     "coverTime": 4.2,
-    "shareToFeed": true
+    "shareToFeed": true,
+    "scheduledVia": "business-suite",
+    "scheduledNote": "Business Suite, Instagram only (the Facebook Page is paused), cover.jpg as the cover, 1 Dec 2026 18:30 IST; scheduled 29 Nov 2026 ~03:12 IST; Content -> Scheduled lists it with the caption as its title"
   },
   "kind": {
     "kind": "curious",

@@ -40,8 +40,8 @@ The hook was auditioned three ways (bare with a question mark 5.36 s, one senten
 
 | Platform | Link | Release |
 |---|---|---|
-| YouTube Shorts | https://youtube.com/shorts/… | … 11:30 IST |
-| Instagram Reels | https://www.instagram.com/reel/… | … 06:30 or 18:30 IST |
+| YouTube Shorts | https://youtube.com/shorts/Njig7-zMFUs | 29 Nov 2026 23:30 IST (scheduled; playlist Strange Nature; thumbnail and captions set by the API) |
+| Instagram Reels | scheduled in Business Suite (curio_pulse_tv only; the Facebook Page is paused) | 1 Dec 2026 18:30 IST (cover.jpg as the cover) |
 
 **Title:** That Cloud Weighs as Much as 100 ELEPHANTS ☁️
 
@@ -148,6 +148,8 @@ safe/f_0000, f_0030, f_0060, f_0110, f_0125, f_0300, f_0375, f_0430, f_0760, f_0
 Weakest items (8): the hook's claim word ELEPHANTS lands at 3.34 s (the claim "weighs a hundred" is heard by 3.0 s);
 the MILLION punch-in is on the hurricane picture, not on his face (he is not in space).
 Not verified by anyone: nobody heard the mix; nobody watched it at full speed on a phone.
+
+Rebuild proof: `WORK=../.work-build bash src/build.sh` from the cached takes reproduced the MP4, timeline.json and mix.wav byte for byte (29 Nov 2026 03:22 IST).
 
 
 ## Rebuild
