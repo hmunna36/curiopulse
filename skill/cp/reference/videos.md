@@ -111,6 +111,7 @@
 | `limp-fingertip`: "Hook Your Finger. Can You Straighten the TIP? 👆" | 29.4 s (tight arm; no pill; TEST · HAND) | https://youtube.com/shorts/Ddep8G-knaQ · 27 Nov 2026 23:30 IST | Business Suite, Instagram only, 29 Nov 2026 21:00 IST (cover.jpg as the cover; the Facebook Page paused) |
 | `two-beats`: "Can Your Hands Tap Two DIFFERENT Beats? 🥁" | 27.0 s (tight arm; no pill; TEST · HAND) | https://youtube.com/shorts/4JyrcCPR0BI · 28 Nov 2026 11:30 IST | Business Suite, Instagram only, 30 Nov 2026 18:30 IST (cover.jpg as the cover; the Facebook Page paused) |
 | `stopped-clock`: "Look at This Clock. Did It FREEZE? 🕐" | 27.7 s (tight arm; no pill; TEST · FACE OR ILLUSION, opening DEMO; built for 28 Nov 23:30, shipped in the 29 Nov 11:30 slot) | https://youtube.com/shorts/TLnjsB3iTno · 29 Nov 2026 11:30 IST | Business Suite, Instagram only, 30 Nov 2026 21:00 IST (cover.jpg as the cover; the Facebook Page paused) |
+| `cloud-elephants`: "That Cloud Weighs as Much as 100 ELEPHANTS ☁️" | 34.3 s (short arm; no pill; CURIOUS, the third under the 17 Nov mix) | https://youtube.com/shorts/Njig7-zMFUs · 29 Nov 2026 23:30 IST | Business Suite, Instagram only, 1 Dec 2026 18:30 IST (cover.jpg as the cover; the Facebook Page paused) |
 
 From the first /cp Short on, releases are 23:30 IST (11:30 PM) on YouTube (user correction 2 Oct 2026: brain freeze went out at 11:30 AM by mistake) (Data API) and 18:30 IST on Instagram (scheduled in Business Suite through Chrome, because the user's Facebook account is blocked and no Meta API app can exist). Add a row
 here for every new Short, with its links.
@@ -4399,3 +4400,47 @@ SC.hook; the rebuild into a fresh work folder reproduced the MP4 byte for byte.
   kind and opening blocks it was built for (face, DEMO); yt.mjs prints a note and uploads.
 - **A DEMO opening that holds a still clock can fail qa.py's "motion in the first 0.5 s"** (mean change 2.0 against a floor near
   2.2): a slow camera push in the hook (the clock face itself must not move) lifted it to 2.3 without touching the test.
+
+**cloud-elephants** (the 02:00 second-Short routine of 29 Nov 2026, 02:05-03:20 IST, for the same day's Sunday 23:30 CURIOUS slot;
+the Curious queue's first line; short arm, 68 words -> 34.33 s; hook The Impossible Claim "That fluffy cloud above you weighs a hundred
+ELEPHANTS." (frame 0: him close, low angle, chewing a grass stem, looking up at the cloud's belly where PUFF's eye peeks out and its trunk
+dangles a drop over his nose; on ELEPHANTS the cloud pops into a herd of 100 cloud-elephants in a ripple, 500 TONNES OF WATER); answer
+"Relax. Its drops ARE falling... just really, really slowly." at 4.83 s (he scrambles back, PUFF goes oops and lets the drop go, an ECU
+of him gulping and sweating as it inches down, then he checks his watch: a freeze after "slowly."); "Each drop's thinner than a hair...
+it'd take about a DAY to reach you." (a magnifying glass over one stray hair on his own head; a time-lapse day with THE DROP a third of
+the way down); "And warm air rising off the ground... keeps pushing them back up." (WARM AIR RISES over HOT GROUND; PUFF rides it up:
+wheee); "So a hundred elephants of water just... hover. Right over you." (the longest shot, a crane over the floating herd, gulls; the
+cloud's view down at him waving); "A storm cloud? About two hundred THOUSAND. A hurricane? Forty MILLION." (a storm tower with its herd
+and lightning; Earth from space, a spiral of elephants, 40,000,000 in silence, MORE THAN ALL REAL ELEPHANTS, *one scientist's estimate);
+button "Sweet dreams." (whispered; PUFF floats down as his sunshade and dozes); caption question "Would you still nap under it? Yes or
+no?"; YouTube Njig7-zMFUs (Strange Nature); Reel 1 Dec 18:30 IST. Two full renders (qa.py 22/22 both) after six rounds of stills and a
+fresh-eyes silent test. Lessons:
+- **New world file (borrow it): `ce_world.js`:** `cePaintCloud` (a cumulus or a storm tower painted once from puffs: an outline, a deep
+  base, a shade, lit puffs shifted up-left, warm highlights, a flat base and a shade band of any height), `ceEleDraw` / `ceMakeSprites` /
+  `ceSprite` (a cloud-elephant: legs, puffy body, head, a flapping ear, a fat trunk to any tip point, a tail; sprites in 4 leg phases x 2
+  facings), `ceMakeHerd` + `ceHerdCloud` (100 places in a cumulus dome that pop in a ripple from the middle; `bobA`), `cePuff` (the live
+  lead elephant: faces smug / oops / happy / shock / sleepy / proud, a trunk tip, a drop on it, `hideBody` (only the trunk out of the
+  cloud), `peek` (its eye on the cloud's face), `noTrunk`), `ceDrop`, `ceSky` (a lapse 0..1 through dusk, a starry night and dawn with
+  the sun and Moon on arcs), `ceRanges` (wkLayers: ranges with snow, a lake, wooded hills), `ceMeadow` / `ceBlanket` / `ceBackpack` /
+  `ceThermos` / `ceTree`, `ceThermals` (glowing ribbons of warm air with rising chevrons), `ceMacro` (a hair strand with its scales and
+  a drop), `ceStorm` (the tower with rain shafts), `ceSpace` (Earth's limb with a hurricane spiral of elephant sprites), `ceTag`,
+  `ceCounter` (a big number with an elephant badge above it).
+- **The silent test by a fresh sub-agent (captions off, no script) found six things my own read had passed:** the hair macro read as
+  "an unreadable brown pole" (its swipe point, 12 s), "1 HOURS", the warm-air ribbons unlinked to the cloud, an unexplained overhead
+  shot, counters not tied to elephants, and an ambiguous MORE THAN EARTH HAS. Two minutes of a Sonnet sub-agent are worth it every run.
+- **A macro needs its context in the same frame:** a magnifying glass over one stray hair on his own head (the lens popping in, the
+  strand and the drop inside it) reads at once; a full-frame strand does not.
+- **A storm tower built as a thin column under a puffy cap reads as a mushroom cloud:** a wide column (four lobes a level), a broad
+  anvil and an indigo band up its lower half (`cePaintCloud`'s band 900) read as a thunderstorm.
+- **White sprites on a white cloud vanish:** the counters' elephant icon needed a navy badge with a yellow ring.
+- **ECU before 12 s:** the first version held one grimace for 1.2 s before the watch gag (ship bar item 2 at 7); a blink, eyes on the
+  moving drop, the head tipping back, a gulp and a sweat drop made it a moving shot.
+- **The answer's punchline gets the hitstop even when the punch is a deadpan:** a 4-frame freeze just after "slowly." on his bored
+  look at the watch, with a soft layered hit in the score's dead stop.
+- **build.sh writes over the shipped MP4:** copy it aside before `WORK=../.work-build bash src/build.sh` and compare after.
+- **Studio's edit page answered "Oops, something went wrong" twice for the second day running** (stopped-clock, then this one): the
+  vertical thumbnail is left for the owner; the API thumbnail is set.
+- Voice: 439 characters for the first takes plus 196 for three hook auditions (the one-sentence hook "...above you weighs a hundred
+  ELEPHANTS." ran 4.40 s against 5.36 s with a question mark); quota.mjs read 2,466 before and 2,192 after (account 2, resets 1 Dec).
+- The Curious queue was refilled by a research agent in the background (8 picture-led topics, 29 Nov 2026).
+
