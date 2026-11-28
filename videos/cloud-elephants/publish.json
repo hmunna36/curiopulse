@@ -1,0 +1,60 @@
+{
+  "slug": "cloud-elephants",
+  "file": "cloud-elephants-short.mp4",
+  "title": "That Cloud Weighs as Much as 100 ELEPHANTS ☁️",
+  "description": "That fluffy cloud above you weighs about a hundred elephants. Relax: its drops ARE falling, just really, really slowly. Each drop is thinner than a hair, so in still air it would take about a day to reach you, and the warm air rising off the ground keeps pushing them back up. So a hundred elephants of water just hover, right over you. A storm cloud? About 200,000. A hurricane? Forty million. Sweet dreams.\nWould you still nap under it? Yes or no?\n\nThe science: a puffy cumulus cloud about 1 km across holds roughly half a gram of liquid water in every cubic metre, about 500 tonnes (1.1 million lb) in all (USGS Water Science School, \"How much does a cloud weigh?\"). Peggy LeMone of the US National Center for Atmospheric Research worked out about 550 tons, roughly a hundred elephants at six tons each (NPR, 2010). Cloud drops are about 10 to 20 micrometres across, several times thinner than a human hair, and fall only about a centimetre a second or less in still air (University of Wisconsin AOS; Live Science), so from a kilometre up one would need about a day; the air rising under a cloud is faster than that and holds them up (Scientific American). The storm cloud (about 200,000 elephants) and the hurricane (about 40 million) are LeMone's back-of-the-envelope estimates; fewer than half a million elephants are alive today (WWF; Our World in Data).\n\nNext up: can your PINKY bend on its own? 🤙\nSubscribe to CurioPulse for a new Short every day.\n#Shorts #Clouds #Weather #Science #Nature",
+  "look": "cine",
+  "length": {
+    "arm": "short",
+    "min": 30,
+    "max": 35,
+    "slot": "2026-11-29T23:30:00+05:30"
+  },
+  "subscribe": {
+    "arm": "none",
+    "slot": "2026-11-29T23:30:00+05:30"
+  },
+  "pinnedComment": "☁️ Bonus: every cloud drop starts on a tiny speck of dust, sea salt or smoke. No specks, no cloud.\nNext up: can your PINKY bend on its own? 🤙 Subscribe so you don't miss it!\nWould you still nap under it? Yes or no? 😴",
+  "tags": [
+    "how much does a cloud weigh",
+    "cloud weight",
+    "clouds",
+    "cumulus cloud",
+    "why do clouds float",
+    "weather",
+    "hurricane",
+    "storm cloud",
+    "elephants",
+    "science facts",
+    "mind blowing facts",
+    "fun facts",
+    "nature",
+    "curiopulse"
+  ],
+  "cover": "cover.jpg",
+  "captions": "cloud-elephants.srt",
+  "youtube": {
+    "publishAt": "auto",
+    "privacy": "private",
+    "categoryId": "27",
+    "language": "en",
+    "madeForKids": false,
+    "syntheticMedia": false,
+    "notifySubscribers": true,
+    "playlist": "Strange Nature"
+  },
+  "instagram": {
+    "publishAt": "auto",
+    "caption": "That fluffy cloud above you weighs about 100 ELEPHANTS ☁️🐘\nIts drops ARE falling, just really slowly: each one is thinner than a hair, and the warm air rising off the ground keeps pushing them back up. A storm cloud? About 200,000 elephants. A hurricane? 40 million.\nWould you still nap under it? Yes or no?\nFollow @curio_pulse_tv for the next one: can your PINKY bend on its own? 🤙\n#science #clouds #weather #nature #funfacts #reels",
+    "coverTime": 4.2,
+    "shareToFeed": true
+  },
+  "kind": {
+    "kind": "curious",
+    "slot": "2026-11-29T23:30:00+05:30"
+  },
+  "opening": {
+    "arm": "none",
+    "slot": "2026-11-29T23:30:00+05:30"
+  }
+}

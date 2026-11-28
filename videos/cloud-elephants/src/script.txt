@@ -1,0 +1,29 @@
+# Narration for "That Cloud Weighs as Much as 100 ELEPHANTS ☁️" (CURIOUS, short arm 30-35 s, 66-76 words; no pill; the loop)
+# Voice: ElevenLabs eleven_v3, Jessica (cgSgspJ2msm6clMCkdW9), stability 0 ("creative"): the channel narrator.
+# One "## <id> gap=<s>" block per take. gap = silence held BEFORE the block; the comedic timing lives there.
+# Hook formula: The Impossible Claim (the last three Shorts: The Question as a test, The Direct Address, The Direct Address).
+# Spine: you think a fluffy cloud weighs nothing, but it holds about 500 tonnes of water (a hundred elephants), because
+# that water is split into drops so tiny they would take a day to fall, and the warm air rising under them keeps lifting them.
+# The button runs into the hook: "Sweet dreams. / That fluffy cloud above you weighs a hundred ELEPHANTS."
+# Nobody says "subscribe"; the no-pill arm. Words: 67 (the short arm: 66-76).
+
+## hook gap=0.10 tighten=0.25 tempo=1.00
+That fluffy cloud above you weighs a hundred ELEPHANTS.
+
+## answer gap=0.40 tighten=0.32 tempo=1.00
+[deadpan] Relax. Its drops ARE falling... just really, really slowly.
+
+## tiny gap=0.35 tighten=0.30 tempo=1.03
+Each drop's thinner than a hair... it'd take about a DAY to reach you.
+
+## lift gap=0.20 tighten=0.30 tempo=1.03
+And warm air rising off the ground... keeps pushing them back up.
+
+## payoff gap=0.45 tighten=0.32 tempo=1.02
+[curious] So a hundred elephants of water just... hover. Right over you.
+
+## weird gap=0.40 tighten=0.28 tempo=1.04
+A storm cloud? About two hundred THOUSAND. A hurricane? Forty MILLION.
+
+## button gap=0.70 tighten=0 tempo=1.00
+[whispers] Sweet dreams.
