@@ -1,0 +1,63 @@
+{
+  "slug": "stopped-clock",
+  "file": "stopped-clock-short.mp4",
+  "title": "Look at This Clock. Did It FREEZE? 🕐",
+  "description": "Stare at the dot. Now jump your eyes to the clock... It froze, right? Relax, your brain just edited time. Every time your eyes jump, they see a blur, and you never notice it, because your brain cuts the blur out and fills the hole with the clock you landed on. Extra clock, so the first tick looks stuck. Scientists think it even swears you saw the clock before you looked.\n\nDid your clock stick?\n\nThe science: when your eyes jump to a ticking clock, the first second often seems to last too long. It's called the stopped clock illusion, or chronostasis, and it's been measured: in a 2001 study in Nature, people who jumped their eyes to a counter judged a number they had seen for only 880 milliseconds to have lasted a full second, and after a bigger jump, only 811 (Yarrow, Haggard, Heal, Brown & Rothwell, 2001). During each quick eye jump your vision is turned down, so you don't see the smear (saccadic suppression; Burr, Morrone & Ross, Nature, 1994; Binda & Morrone, Annual Review of Vision Science, 2018). The leading idea is that your brain fills that gap with the picture you landed on and dates it to just before your eyes started moving, about 50 milliseconds early in that study. Not everyone agrees: a 2020 study in Scientific Reports suggests the first moments after an eye jump are simply stretched instead. 'Edited' and 'swears' are pictures, not scientific words, and the effect is easiest to feel with a real clock across a room.\n\nNext up: can you smile with just ONE side? 😏\n\nSubscribe for a new strange question every day.\n\n#Shorts #Science #Illusion #Brain #Eyes #Chronostasis #FunFacts",
+  "look": "cine",
+  "length": {
+    "arm": "tight",
+    "min": 25,
+    "max": 30,
+    "slot": "2026-11-28T23:30:00+05:30"
+  },
+  "subscribe": {
+    "arm": "none",
+    "slot": "2026-11-28T23:30:00+05:30"
+  },
+  "pinnedComment": "Next up: can you smile with just ONE side? 😏 Subscribe so you don't miss it!\nDid your clock stick? 🕐",
+  "tags": [
+    "stopped clock illusion",
+    "chronostasis",
+    "why does the clock freeze when I look",
+    "second hand stops",
+    "eye illusion",
+    "saccade",
+    "brain illusion",
+    "time illusion",
+    "optical illusion test",
+    "eyes jump",
+    "brain facts",
+    "science facts",
+    "fun facts",
+    "curiopulse"
+  ],
+  "cover": "cover.jpg",
+  "captions": "stopped-clock.srt",
+  "youtube": {
+    "publishAt": "auto",
+    "privacy": "private",
+    "categoryId": "27",
+    "language": "en",
+    "madeForKids": false,
+    "syntheticMedia": false,
+    "notifySubscribers": true,
+    "playlist": "Your Brain Is Weird"
+  },
+  "instagram": {
+    "publishAt": "auto",
+    "caption": "Stare at the dot. Now jump to the clock 🕐 It froze, right? Your brain just edited time: it cuts out the blur of your eyes' jump and fills the hole with clock. Did your clock stick? Follow @curio_pulse_tv for the next one: can you smile with just ONE side? 🔔 #science #brain #illusion #eyes #funfacts #reels",
+    "coverTime": 0.0,
+    "shareToFeed": true
+  },
+  "kind": {
+    "kind": "test",
+    "sub": "face",
+    "mix": "mix-2026-11",
+    "slot": "2026-11-28T23:30:00+05:30"
+  },
+  "opening": {
+    "arm": "demo",
+    "test": "open-2026-11",
+    "slot": "2026-11-28T23:30:00+05:30"
+  }
+}
