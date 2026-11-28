@@ -110,6 +110,7 @@
 | `galaxy-wider-than-moon`: "There's a GALAXY in Your Sky Wider Than the Moon 🌌" | 30.7 s (short arm; no pill; CURIOUS, the second under the 17 Nov mix) | https://youtube.com/shorts/euN3iCWlYtg · 25 Nov 2026 23:30 IST | Business Suite, Instagram only, 28 Nov 2026 18:30 IST (cover.jpg as the cover; the Facebook Page paused) |
 | `limp-fingertip`: "Hook Your Finger. Can You Straighten the TIP? 👆" | 29.4 s (tight arm; no pill; TEST · HAND) | https://youtube.com/shorts/Ddep8G-knaQ · 27 Nov 2026 23:30 IST | Business Suite, Instagram only, 29 Nov 2026 21:00 IST (cover.jpg as the cover; the Facebook Page paused) |
 | `two-beats`: "Can Your Hands Tap Two DIFFERENT Beats? 🥁" | 27.0 s (tight arm; no pill; TEST · HAND) | https://youtube.com/shorts/4JyrcCPR0BI · 28 Nov 2026 11:30 IST | Business Suite, Instagram only, 30 Nov 2026 18:30 IST (cover.jpg as the cover; the Facebook Page paused) |
+| `stopped-clock`: "Look at This Clock. Did It FREEZE? 🕐" | 27.7 s (tight arm; no pill; TEST · FACE OR ILLUSION, opening DEMO; built for 28 Nov 23:30, shipped in the 29 Nov 11:30 slot) | https://youtube.com/shorts/TLnjsB3iTno · 29 Nov 2026 11:30 IST | Business Suite, Instagram only, 30 Nov 2026 21:00 IST (cover.jpg as the cover; the Facebook Page paused) |
 
 From the first /cp Short on, releases are 23:30 IST (11:30 PM) on YouTube (user correction 2 Oct 2026: brain freeze went out at 11:30 AM by mistake) (Data API) and 18:30 IST on Instagram (scheduled in Business Suite through Chrome, because the user's Facebook account is blocked and no Meta API app can exist). Add a row
 here for every new Short, with its links.
@@ -4382,3 +4383,19 @@ QA rounds (qa.py 23/23 both); the rebuild into a fresh work folder reproduced th
   (the table top otherwise paints over his forearms); a 3D prop nearer the camera (the kettle) is sorted by depth with the pots.
 - Voice: 338 characters (one retake of "faster" with EASY in caps: the line's end had dropped 13 dB in the speech band); 6,457 left
   on account 2 (the parallel routines share it).
+
+**stopped-clock** (started by the 02:00 second-Short run of 28 Nov 2026 and cut off by the usage limit at 02:59 IST with the
+render one fix short; finished by the 00:00 routine of 29 Nov, 00:03-01:00 IST, which found the `[~]` line and resumed it; a TEST ·
+FACE OR ILLUSION Short, the opening test's DEMO arm; the stopped-clock illusion, chronostasis): "Stare at the dot. Now... jump to the
+CLOCK! It froze, right?", answer "Relax. Your brain just... edited time." at 4.97 s, "Jump again. See any blur on the way? Nope." /
+"Your brain cuts the blur out... and fills the hole with clock." / "Extra clock... so it looks STUCK." / "Scientists think it even
+swears you saw the clock... before you LOOKED." / button "Go on. Look again."; 61 words, 27.7 s; caption question "Did your clock
+stick?"; YouTube TLnjsB3iTno, 29 Nov 11:30 IST (its own 28 Nov 23:30 slot had passed), playlist Your Brain Is Weird; the Studio
+vertical cover NOT set (Studio's edit page answered "Oops, something went wrong" twice); Reel (Business Suite, Instagram only, cover
+set) 30 Nov 21:00 IST. Two render rounds: qa.py 22/23 (motion in the first 0.5 s, 2.0) then 23/23 (2.3) after a slow push in
+SC.hook; the rebuild into a fresh work folder reproduced the MP4 byte for byte.
+- **A resumed Short takes the next free slot, whatever kind that slot is:** stopped-clock (a face/illusion test) went into the 29 Nov
+  11:30 slot, a HAND slot by the 17 Nov mix, so 29 Nov has no hand test (23:30 is the Sunday CURIOUS slot). publish.json keeps the
+  kind and opening blocks it was built for (face, DEMO); yt.mjs prints a note and uploads.
+- **A DEMO opening that holds a still clock can fail qa.py's "motion in the first 0.5 s"** (mean change 2.0 against a floor near
+  2.2): a slow camera push in the hook (the clock face itself must not move) lifted it to 2.3 without touching the test.
