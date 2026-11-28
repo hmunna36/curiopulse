@@ -63,8 +63,8 @@ Directed in [`src/script.txt`](src/script.txt), one take per block. The joke tim
 
 | Platform | Link | Release |
 |---|---|---|
-| YouTube Shorts | (after upload) | 2026-11-29 11:30 IST (scheduled) |
-| Instagram Reels | (after scheduling) | the slot ig.mjs gives |
+| YouTube Shorts | https://youtube.com/shorts/TLnjsB3iTno | 2026-11-29 11:30 IST (scheduled; playlist Your Brain Is Weird) |
+| Instagram Reels | @curio_pulse_tv (Business Suite, Instagram only) | 2026-11-30 21:00 IST (scheduled) |
 
 **Title:** Look at This Clock. Did It FREEZE? 🕐
 

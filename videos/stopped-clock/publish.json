@@ -34,20 +34,28 @@
   "cover": "cover.jpg",
   "captions": "stopped-clock.srt",
   "youtube": {
-    "publishAt": "auto",
+    "publishAt": "2026-11-29T11:30:00+05:30",
     "privacy": "private",
     "categoryId": "27",
     "language": "en",
     "madeForKids": false,
     "syntheticMedia": false,
     "notifySubscribers": true,
-    "playlist": "Your Brain Is Weird"
+    "playlist": "Your Brain Is Weird",
+    "id": "TLnjsB3iTno",
+    "url": "https://youtube.com/shorts/TLnjsB3iTno",
+    "uploaded": "2026-11-28T18:46:16.503Z",
+    "thumbnailSet": true,
+    "captionsSet": true,
+    "playlistSet": true
   },
   "instagram": {
-    "publishAt": "auto",
+    "publishAt": "2026-11-30T21:00:00+05:30",
     "caption": "Stare at the dot. Now jump to the clock 🕐 It froze, right? Your brain just edited time: it cuts out the blur of your eyes' jump and fills the hole with clock. Did your clock stick? Follow @curio_pulse_tv for the next one: can you smile with just ONE side? 🔔 #science #brain #illusion #eyes #funfacts #reels",
-    "coverTime": 0.0,
-    "shareToFeed": true
+    "coverTime": 0,
+    "shareToFeed": true,
+    "scheduledVia": "business-suite",
+    "scheduledNote": "Instagram only (Facebook Page paused 17 Nov 2026); scheduled 29 Nov 2026 in Business Suite, cover.jpg uploaded as the thumbnail"
   },
   "kind": {
     "kind": "test",
