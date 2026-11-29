@@ -1,18 +1,6 @@
 {
   "posts": [
     {
-      "videoId": "6QOky2URd9k",
-      "slug": "ear-rumble",
-      "title": "Why Do Your Ears RUMBLE When You Yawn? 👂",
-      "publishAt": "2026-10-29T06:00:00.000Z",
-      "question": "👂 Bonus: the same muscle tightens when you chew, when you shout, and even just before a loud bang you're expecting.\nCould you do it without yawning? Yes or no? 👂",
-      "status": "posted",
-      "queued": "2026-10-27T19:26:17.369Z",
-      "commentId": "UgxI8vTAGg1MEcZY4rd4AaABAg",
-      "posted": "2026-10-29T07:12:10.473Z",
-      "text": "Next up: How Much Does a Teaspoon of NEUTRON Star Weigh? 🥄 Subscribe so you don't miss it!\n👂 Bonus: the same muscle tightens when you chew, when you shout, and even just before a loud bang you're expecting.\nCould you do it without yawning? Yes or no? 👂"
-    },
-    {
       "videoId": "4xcvqM40WhM",
       "slug": "neutron-star-teaspoon",
       "title": "How Much Does a Teaspoon of NEUTRON Star Weigh? 🥄",
@@ -661,6 +649,15 @@
       "question": "Did your pinky bend? 🤙",
       "status": "queued",
       "queued": "2026-11-29T19:48:04.467Z"
+    },
+    {
+      "videoId": "eUHWUBbBQSo",
+      "slug": "one-side-smile",
+      "title": "Can You Smile With Just ONE Side? 🤠",
+      "publishAt": "2026-11-30T18:00:00.000Z",
+      "question": "Could you do one side? 🤠",
+      "status": "queued",
+      "queued": "2026-11-29T22:04:56.015Z"
     }
   ]
 }

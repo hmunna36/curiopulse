@@ -35,20 +35,29 @@
   "cover": "cover.jpg",
   "captions": "one-side-smile.srt",
   "youtube": {
-    "publishAt": "auto",
+    "publishAt": "2026-11-30T23:30:00+05:30",
     "privacy": "private",
     "categoryId": "27",
     "language": "en",
     "madeForKids": false,
     "syntheticMedia": false,
     "notifySubscribers": true,
-    "playlist": "Why Does Your Body Do That?"
+    "playlist": "Why Does Your Body Do That?",
+    "id": "eUHWUBbBQSo",
+    "url": "https://youtube.com/shorts/eUHWUBbBQSo",
+    "uploaded": "2026-11-29T22:04:47.005Z",
+    "thumbnailSet": true,
+    "captionsSet": true,
+    "playlistSet": true,
+    "studioThumbnail": "cover.jpg set in Studio's vertical slot (it showed an automatic frame), 30 Nov 2026 03:55 IST"
   },
   "instagram": {
-    "publishAt": "auto",
+    "publishAt": "2026-12-02T18:30:00+05:30",
     "caption": "Smile with just your LEFT side. Keep the right side still 🤠 Other side joined in? Your face hates smiling... alone. Each corner has its own string, but your brain pulls both. Now try it... without laughing. Could you do one side? Follow @curio_pulse_tv for the next one: can you flare just ONE nostril? 🔔 #science #humanbody #face #smile #funfacts #reels",
     "coverTime": null,
-    "shareToFeed": true
+    "shareToFeed": true,
+    "scheduledVia": "business-suite",
+    "scheduled": "2026-12-02 18:30 IST, Instagram only (the Facebook Page paused), cover.jpg as the cover; scheduled 30 Nov 2026 03:50 IST by the 02:00 second-Short run; Content -> Scheduled lists it with the caption as its title"
   },
   "kind": {
     "kind": "test",

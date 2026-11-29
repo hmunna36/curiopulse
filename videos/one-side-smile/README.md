@@ -60,8 +60,8 @@ Directed in [`src/script.txt`](src/script.txt), one take per block. The joke tim
 
 | Platform | Link | Release |
 |---|---|---|
-| YouTube Shorts | https://youtube.com/shorts/… | … 11:30 IST |
-| Instagram Reels | https://www.instagram.com/reel/… | … 06:30 or 18:30 IST |
+| YouTube Shorts | https://youtube.com/shorts/eUHWUBbBQSo | 30 Nov 2026 23:30 IST (scheduled by the Data API; thumbnail, captions and the playlist Why Does Your Body Do That? set; cover.jpg also set in Studio's vertical slot) |
+| Instagram Reels | (link once it is live) | 2 Dec 2026 18:30 IST (Business Suite, Instagram only, cover.jpg as the cover; the Facebook Page paused) |
 
 **Title:** Can You Smile With Just ONE Side? 🤠
 
