@@ -35,20 +35,29 @@
   "cover": "cover.jpg",
   "captions": "pinky-bend.srt",
   "youtube": {
-    "publishAt": "auto",
+    "publishAt": "2026-11-30T11:30:00+05:30",
     "privacy": "private",
     "categoryId": "27",
     "language": "en",
     "madeForKids": false,
     "syntheticMedia": false,
     "notifySubscribers": true,
-    "playlist": "Why Does Your Body Do That?"
+    "playlist": "Why Does Your Body Do That?",
+    "id": "bry7musDDsY",
+    "url": "https://youtube.com/shorts/bry7musDDsY",
+    "uploaded": "2026-11-29T19:47:55.165Z",
+    "thumbnailSet": true,
+    "captionsSet": true,
+    "playlistSet": true,
+    "studioThumbnail": "cover.jpg set in Studio's vertical slot (it showed an automatic frame), 30 Nov 2026 01:27 IST"
   },
   "instagram": {
-    "publishAt": "auto",
+    "publishAt": "2026-12-01T21:00:00+05:30",
     "caption": "Can your pinky bend alone? Hold three fingers flat... now curl it 🤙 Stiff? Your fingers share ONE rope, and you're pinning it. Let go of your ring finger... NOW it curls. Did your pinky bend? Follow @curio_pulse_tv for the next one: which way does your hand bend further? 🔔 #science #humanbody #hands #fingers #funfacts #reels",
     "coverTime": null,
-    "shareToFeed": true
+    "shareToFeed": true,
+    "scheduledVia": "business-suite",
+    "scheduled": "2026-12-01 21:00 IST, Instagram only (the Facebook Page paused), cover.jpg as the cover; scheduled 30 Nov 2026 01:25 IST"
   },
   "kind": {
     "kind": "test",

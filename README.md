@@ -124,7 +124,7 @@ YouTube [@CurioPulseExplains](https://www.youtube.com/@CurioPulseExplains) · In
 | Can Your Hands Tap Two DIFFERENT Beats? | 27 s | [`videos/two-beats`](videos/two-beats) | [28 Nov 2026](https://youtube.com/shorts/4JyrcCPR0BI) |
 | Look at This Clock. Did It FREEZE? | 28 s | [`videos/stopped-clock`](videos/stopped-clock) | [29 Nov 2026](https://youtube.com/shorts/TLnjsB3iTno) |
 | That Cloud Weighs as Much as 100 ELEPHANTS | 34 s | [`videos/cloud-elephants`](videos/cloud-elephants) | [29 Nov 2026](https://youtube.com/shorts/Njig7-zMFUs) |
-| Can Your PINKY Bend on Its Own? | 29 s | [`videos/pinky-bend`](videos/pinky-bend) | 30 Nov 2026 |
+| Can Your PINKY Bend on Its Own? | 29 s | [`videos/pinky-bend`](videos/pinky-bend) | [30 Nov 2026](https://youtube.com/shorts/bry7musDDsY) |
 
 Each folder has:
 - the finished MP4;

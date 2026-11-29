@@ -35,8 +35,10 @@ Directed in [`src/script.txt`](src/script.txt), one take per block. The joke tim
 
 | Platform | Link | Release |
 |---|---|---|
-| YouTube Shorts | https://youtube.com/shorts/… | … 11:30 IST |
-| Instagram Reels | https://www.instagram.com/reel/… | … 06:30 or 18:30 IST |
+| YouTube Shorts | https://youtube.com/shorts/bry7musDDsY | 30 Nov 2026 11:30 IST (playlist Why Does Your Body Do That?; cover.jpg also in Studio's vertical slot) |
+| Instagram Reels | @curio_pulse_tv (the link appears when it goes out) | 1 Dec 2026 21:00 IST, scheduled in Business Suite, Instagram only (the Facebook Page paused), cover.jpg as the cover |
+
+**Replaced upload:** round 3 went up first as https://youtube.com/shorts/KU1PqMpe8ko and was taken off its schedule (still private) when the second look asked for round 4; the owner can delete it in Studio.
 
 **Title:** Can Your PINKY Bend on Its Own? 🤙
 
@@ -62,7 +64,7 @@ Subscribe for a new strange question every day.
 **The viewer's test (rules of 15 Oct 2026):** hold the index, middle and ring fingers flat with the other hand and curl the pinky: in many people it only tilts, stiff; then let go of the ring finger and it curls; then the other hand.
 **Answer line (spoken, starts by 5 s):** "Stiff? Your fingers share ONE rope... and you're pinning it." at 4.81 s.
 **The loop:** the last line "Now try your OTHER hand!" runs straight into "Can your pinky bend alone?"; 0.7 s from the last word to the loop; no Subscribe pill, nobody says "subscribe".
-**Cover:** [`cover.jpg`](cover.jpg), the … frame at N s.
+**Cover:** [`cover.jpg`](cover.jpg), a frame of its own (`SC.cover`): his hand at the hardest try, three fingers held, the stuck pinky ringed, "BEND THIS?".
 
 
 ## The plan (written before any picture)
