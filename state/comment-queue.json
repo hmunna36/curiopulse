@@ -649,8 +649,10 @@
       "title": "Look at This Clock. Did It FREEZE? 🕐",
       "publishAt": "2026-11-29T06:00:00.000Z",
       "question": "Did your clock stick? 🕐",
-      "status": "queued",
-      "queued": "2026-11-28T18:46:25.273Z"
+      "status": "posted",
+      "queued": "2026-11-28T18:46:25.273Z",
+      "commentId": "UgzkZyMbRm7UFp598Bp4AaABAg",
+      "note": "the channel had commented already"
     },
     {
       "videoId": "Njig7-zMFUs",
@@ -658,8 +660,10 @@
       "title": "That Cloud Weighs as Much as 100 ELEPHANTS ☁️",
       "publishAt": "2026-11-29T18:00:00.000Z",
       "question": "☁️ Bonus: every cloud drop starts on a tiny speck of dust, sea salt or smoke. No specks, no cloud.\nWould you still nap under it? Yes or no? 😴",
-      "status": "queued",
-      "queued": "2026-11-28T21:31:13.922Z"
+      "status": "posted",
+      "queued": "2026-11-28T21:31:13.922Z",
+      "commentId": "Ugw26Y0QnG5dgmRZ-PV4AaABAg",
+      "note": "the channel had commented already"
     }
   ]
 }
