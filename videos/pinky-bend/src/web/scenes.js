@@ -47,6 +47,8 @@ function pbS(tt) {
   const curlK = sn(c.pop - 0.14, c.pop + 0.06, { over: 1.12 });
   L = pbMix(L, PBP.curl, curlK);
   let R = pbMix(PBP.held, PBP.ringCurl, curlK);
+  const spring = tt < 0 ? 0 : popK(tt, c.slide + 0.35, c.slide + 0.75, 0.08, 0.3) * (1 - curlK);
+  R = [R[0] + 0.22 * spring, R[1] + 0.3 * spring, R[2] + 0.1 * spring];
   // the button: the curl lets go and frame 0's strain comes back
   const unK = r(c.violinists, c.n88);
   L = pbMix(L, PBP.strain, unK); R = pbMix(R, PBP.held, unK);
@@ -81,6 +83,9 @@ function pbS(tt) {
   S.stuckRing = popK(tt, c.curl1 + 0.1, c.stiff_end + 0.05, 0.12, 0.12) + popK(tt, -1, c.alone_end + 0.1, 0.01, 0.2) + popK(tt, c.end - 0.45, c.end + 1, 0.2, 0.1);
   S.curlBurst = popK(tt, c.pop + 0.08, c.curls_end + 0.15, 0.08, 0.2);
   S.racRing = popK(tt, c.rcurl + 0.12, shOf('one').start - 0.1, 0.1, 0.15);
+  S.foldRing = popK(tt, shOf('now').start + 0.02, c.cut_grin - 0.02, 0.1, 0.06);
+  S.ringFree = popK(tt, c.slide + 0.35, c.slide + 0.9, 0.08, 0.2);
+  S.racStuckRing = popK(tt, c.rstuck - 0.05, c.end - 0.5, 0.1, 0.12);
   // ---- the raccoon (the running device)
   let mood = 'calm', arms = 'rest', up = 1, testK = 0, curl = 0, stuck = 0, look = [0.75, -0.55], shrug = 0;
   if (tt >= 0) {
@@ -147,13 +152,14 @@ function pbCam(tt) {
   }
   if (tt < shOf('missing').start) return null;                                  // the knot's extreme close-up (pbKnotCam)
   if (tt < shOf('letgo').start) return L({ x: 714, y: 1128, zoom: 2.7, bgdy: 60 }, { x: 718, y: 1120, zoom: 2.82, bgdy: 60 }, u('missing'));
-  if (tt < shOf('now').start) return L({ x: 520, y: 1160, zoom: 1.72, bgdy: 30 }, { x: 540, y: 1150, zoom: 1.86, bgdy: 30 }, u('letgo'));
-  if (tt < shOf('violin').start) return L({ x: 628, y: 1118, zoom: 2.35, bgdy: 140 }, { x: 632, y: 1112, zoom: 2.45, bgdy: 140 }, u('now'));
+  if (tt < shOf('now').start) return L({ x: 628, y: 1126, zoom: 2.45, bgdy: 30 }, { x: 640, y: 1114, zoom: 2.62, bgdy: 30 }, u('letgo'));
+  if (tt < c.cut_grin) return null;                                              // the pinky folding, in profile (pbPinkyCam)
+  if (tt < shOf('violin').start) return L({ x: 600, y: 1128, zoom: 2.1, bgdy: 140 }, { x: 604, y: 1122, zoom: 2.18, bgdy: 140 }, ramp(tt, c.cut_grin, shOf('violin').start, E.inOutSine));
   if (tt < shOf('why').start) return L({ x: 352, y: 1170, zoom: 2.2, bgdy: 60 }, { x: 358, y: 1164, zoom: 2.3, bgdy: 60 }, u('violin'));
   if (tt < shOf('button').start) return null;                                   // his face (pbFaceCam)
   const b = shOf('button'), k = ramp(tt, c.end - 0.62, c.end - 0.12, E.inOutSine);
   if (tt < c.cut_swap) return L({ x: 486, y: 1190, zoom: 1.72, bgdy: 100 }, { x: 492, y: 1184, zoom: 1.8, bgdy: 100 }, ramp(tt, b.start, c.cut_swap));
-  return L(L({ x: 380, y: 1168, zoom: 2.0, bgdy: 60 }, { x: 386, y: 1164, zoom: 2.08, bgdy: 60 }, ramp(tt, c.cut_swap, c.end - 0.62)), PB_HOOKCAM, k);
+  return L(L({ x: 300, y: 1150, zoom: 2.5, bgdy: 60 }, { x: 304, y: 1144, zoom: 2.6, bgdy: 60 }, ramp(tt, c.cut_swap, c.end - 0.62)), PB_HOOKCAM, k);
 }
 function pbAng(tt) {
   const inS = (id) => tt >= 0 && tt >= shOf(id).start && tt < shOf(id).end, c = cu();
@@ -167,7 +173,7 @@ function pbAng(tt) {
   if (inS('tied')) { yaw = 0.02; pitch = 0.1; }
   if (inS('missing')) { yaw = -0.4; pitch = 0.06; }
   if (inS('letgo')) { yaw = 0.16; pitch = 0.02; }
-  if (inS('now')) { yaw = -0.85; pitch = 0.04; }
+  if (inS('now')) { yaw = tt < c.cut_grin ? -0.95 : -0.6; pitch = tt < c.cut_grin ? 0.08 : 0.04; }
   if (inS('why')) { yaw = 0.14; pitch = 0.04; }
   if (inS('button')) { const k = ramp(tt, c.end - 0.62, c.end - 0.12, E.inOutSine); yaw = lerp(0.22, 0.12, k); pitch = lerp(0.0, 0.06, k); }
   return { yaw, pitch };
@@ -185,10 +191,12 @@ function pbWorld(p, ang) {
   const cam = PB_HOOKCAM, P2 = bwProj(pbView(cam, ang || { yaw: 0.12, pitch: 0.06 }), 0), q = P2.ph(p);
   return [cam.x + (q[0] - W / 2) / cam.zoom, cam.y + (q[1] - H / 2) / cam.zoom];
 }
-function pbPinkyCam(tt, G) {
-  const sh = shOf('hookc'), ang = pbAng(tt);
-  const pk = pbWorld(fkSegPt(G, 'L', 0, 0.9, 'front', 0.2), ang);
-  const u = ramp(tt, sh.start, sh.end, E.inOutSine);
+function pbPinkyCam(tt, G, id = 'hookc', t1) {
+  const sh = shOf(id), ang = pbAng(tt);
+  // aim at the straight pinky's middle joint (frame 0's pose), so a curl moves inside a still frame
+  const G0 = s7Geo({ b: { I: PBP.held, M: PBP.held, R: PBP.held, L: PBP.strain }, lean: PB_LEAN, thumb: 0, t: 0 });
+  const pk = pbWorld(fkSegPt(G0, 'L', 0, 0.9, 'front', 0.2), ang);
+  const u = ramp(tt, sh.start, t1 === undefined ? sh.end : t1, E.inOutSine);
   return { x: pk[0] - 10, y: pk[1] + 30 - 8 * u, zoom: lerp(4.2, 4.5, u), rot: 0, bgdy: -40 };
 }
 function pbKnotCam(tt) {
@@ -210,6 +218,7 @@ function pbFrame(tt, t, o = {}) {
   const inS = (id) => tt >= 0 && tt >= shOf(id).start && tt < shOf(id).end;
   if (!cam) {
     if (inS('hookc')) cam = pbPinkyCam(tt, G);
+    else if (inS('now')) cam = pbPinkyCam(tt, G, 'now', cu().cut_grin);
     else if (inS('tied')) cam = pbKnotCam(tt);
     else cam = pbFaceCam(tt);
   }
@@ -223,7 +232,6 @@ function pbFrame(tt, t, o = {}) {
   pbTable(cam, { dy: 70, depth: (PB.tableFront - PB.tableY - 70) / (PB.tableFront - PB.tableY) });
   applyCam(cam);
   pbCase(ctx, PB.CASE[0] + 520, PB.CASE[1] + 6, 0.82, t);
-  cfMugPb(ctx, PB.MUG[0], PB.MUG[1] + 60, 0.72, t);
   let rac = {};
   const racHidden = S.glass > 0.3 && !inS('answer');      // inside the glass hand the raccoon is out of the shot
   if (!o.noRac && !racHidden) rac = pbRaccoonAt(PB.RAC[0], PB.RAC[1], PB.RACS, { ...S.rac, t });
@@ -288,13 +296,16 @@ function pbOverlays(R, tt, t) {
   };
   if (R.ropes) {
     tag('ONE ROPE', S.oneTag, R.ropes.split, '#FFD36A', -250, 150);
-    tag('SPARE ROPES', S.spareTag, R.ropes.pinkyMid, '#7FE9FF', -330, -210);
+    tag('SPARE ROPES', S.spareTag, R.ropes.pinkyMid, '#7FE9FF', 120, 250);
     tag('TIED', S.tiedTag, R.ropes.knot, '#FFD45C', -230, -120, 64);
-    tag('MISSING', S.missTag, R.ropes.fray || R.ropes.pinkyMid, '#FF5A6E', -300, -170, 60);
+    tag('MISSING', S.missTag, R.ropes.fray || R.ropes.pinkyMid, '#FF5A6E', 180, 140, 60);
   }
-  if (S.pinTag > 0.01) { const g = R.grip.geo; const at = [(g.LB[0] + g.RT[0]) / 2, (g.LB[1] + g.RT[1]) / 2]; tag('PINNED', S.pinTag, at, '#FF9A3C', -300, 170, 58); }
+  if (S.pinTag > 0.01) { const g = R.grip.geo; const at = [(g.LB[0] + g.RT[0]) / 2, (g.LB[1] + g.RT[1]) / 2]; tag('PINNED', S.pinTag, at, '#FF9A3C', 260, 210, 58); }
   // the curl: a burst beside the pinky
+  if (R.rac && R.rac.pinkyW && S.racStuckRing > 0.01) { const q = toScreen(R.cam, R.rac.pinkyW[0], R.rac.pinkyW[1]); s7Ring(q[0], q[1], 30 * R.cam.zoom / 1.8, clamp(S.racStuckRing), '#FF5A6E', t); }
   if (R.rac && R.rac.pinkyW && S.racRing > 0.01) { const q = toScreen(R.cam, R.rac.pinkyW[0], R.rac.pinkyW[1]); s7Ring(q[0], q[1], 34 * R.cam.zoom / 1.8, clamp(S.racRing), '#4DFFB4', t); }
+  if (S.foldRing > 0.01) { const q = P2.ph(fkSegPt(G, 'L', 0, 0.98, 'front', 0.4)); s7Ring(Math.min(q[0], 960 - q[2] * 2.3), q[1], q[2] * 2.3, clamp(S.foldRing), tt >= cu().pop ? '#4DFFB4' : '#FF5A6E', t); }
+  if (S.ringFree > 0.01) { const q = P2.ph(fkTip(G, 'R', 0.3)); s7Shake(q[0], q[1], q[2] * 1.6, clamp(S.ringFree) * 0.9, t); }
   if (S.curlBurst > 0.01) { const q = P2.ph(fkTip(G, 'L', 0.5)); s7Burst(clamp(q[0] + 150, 300, 800), clamp(q[1] - 200, 520, 1000), 0.55, S.curlBurst, 'POP!', '#4DFFB4', -0.1, 110); }
 }
 // shake marks round a point (screen space)

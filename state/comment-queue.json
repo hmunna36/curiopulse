@@ -1,17 +1,6 @@
 {
   "posts": [
     {
-      "videoId": "ax-W5RVgnJg",
-      "slug": "sharks-older-than-trees",
-      "title": "Sharks Are Older Than TREES 🦈",
-      "publishAt": "2026-10-28T06:00:00.000Z",
-      "question": "🦈 Bonus: a Greenland shark studied in 2016 was about 400 years old (give or take 120), the longest-lived animal with a backbone we know.\nWhat did you guess: sharks or trees? 🌳",
-      "status": "posted",
-      "queued": "2026-10-26T19:36:06.657Z",
-      "commentId": "UgzA1W7yWyag18F5HIF4AaABAg",
-      "note": "the channel had commented already"
-    },
-    {
       "videoId": "27B-0yL0PkI",
       "slug": "pat-head-rub-tummy",
       "title": "Why Can't You Pat Your Head and Rub Your TUMMY? 🤚",
@@ -664,6 +653,16 @@
       "queued": "2026-11-28T21:31:13.922Z",
       "commentId": "Ugw26Y0QnG5dgmRZ-PV4AaABAg",
       "note": "the channel had commented already"
+    },
+    {
+      "videoId": "KU1PqMpe8ko",
+      "slug": "pinky-bend",
+      "title": "Can Your PINKY Bend on Its Own? 🤙",
+      "publishAt": "2026-11-30T06:00:00.000Z",
+      "question": "Did your pinky bend? 🤙",
+      "status": "replaced",
+      "queued": "2026-11-29T19:37:46.996Z",
+      "note": "round 3 upload, replaced by round 4 and unscheduled (private); never post here"
     }
   ]
 }

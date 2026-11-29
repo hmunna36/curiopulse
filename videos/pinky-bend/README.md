@@ -168,8 +168,16 @@ and the stuck paw on their words). Final scores: 1 test/hook/answer 8 · 2 reten
 10 packaging 9 · 11 loop 9 · 12 direction record 8. The weakest: the result is named at 4.8 s, after a three-step
 instruction (it is seen on frame 0).
 
-**Rebuild proof:** `build.sh` into a fresh work folder reproduced timeline.json, mix.wav and the SRT byte for byte; its MP4
-passed qa.py 23/23 with frames pixel-identical to this one (36.84 MB either way; the encoder's bytes differ by 1.4 KB).
+**The second look and round 4.** A fresh reviewer (a sub-agent shown only the sheets and the open problems) asked for one
+more pass: the payoff read as a clump of curled fingers at sheet size, and three labels sat on his face. Round 4: the
+payoff is an extreme close-up of the pinky folding at the stuck pinky's own profile angle (ringed red, then green, with
+the POP), then his grin; the let-go is shot close so the grip sliding off the ring finger reads; the button cuts close on
+the raccoon's stuck, ringed paw; PINNED, SPARE ROPES and MISSING moved beside the hand; the mug taken off the table.
+
+**Rebuild proof:** on round 3, `build.sh` into a fresh work folder reproduced timeline.json, mix.wav and the SRT byte
+for byte, and its MP4 passed qa.py 23/23 with frames pixel-identical (the encoder's bytes differed by 1.4 KB). Round 4
+changed only the scene code and three cues: its timeline.json and mix.wav were rebuilt from the cached takes in a fresh
+folder, byte-identical again.
 
 ## Rebuild
 

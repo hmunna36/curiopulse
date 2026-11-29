@@ -115,6 +115,7 @@ cues["cut_lots"] = cues["in_"] - 0.04          # the pinky's side
 cues["ff"] = cues["stiff_end"] + 0.05          # the flash-forward starts in the gap after "Stiff?"
 cues["cut_count"] = cues["ninety"] - 0.04      # in on the count (88 / 90)
 cues["cut_swap"] = cues["other"] - 0.04        # closer on the raccoon's swapped paw
+cues["cut_grin"] = cues["curls"] - 0.02        # from the pinky folding (extreme close-up) to his grin
 
 sh = {s["id"]: s for s in shots}
 CAMERA = {
@@ -144,8 +145,9 @@ CAMERA = {
             "violin": {"kind": "dust", "amount": 0.4}, "n88": {"kind": "sparkle", "amount": 0.4},
             "why": {"kind": "embers", "amount": 0.3}, "button": {"kind": "embers", "amount": 0.3}},
     "lens": [],
-    # the flash-forward (direction.md rule 4): in the gap after "Stiff?", 0.6 s of the curl POP, in a window top left
-    "flash": [[cues["ff"], 0.6, cues["pop"] + 0.25, {"win": [300, 640, 165], "zoom": 1.4}]],
+    # the flash-forward (direction.md rule 4): in the gap after "Stiff?", 0.6 s of the pinky folding (its extreme close-up,
+    # the green ring), in a window top left
+    "flash": [[cues["ff"], 0.6, cues["pop"] + 0.25, {"win": [300, 640, 165], "zoom": 1.25, "at": [700, 900]}]],
 }
 T.write(shots, caps, cues, camera=CAMERA)
 _ans = [w for w in T.words if w.get("block") == "answer"]
