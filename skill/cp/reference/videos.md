@@ -113,6 +113,7 @@
 | `stopped-clock`: "Look at This Clock. Did It FREEZE? 🕐" | 27.7 s (tight arm; no pill; TEST · FACE OR ILLUSION, opening DEMO; built for 28 Nov 23:30, shipped in the 29 Nov 11:30 slot) | https://youtube.com/shorts/TLnjsB3iTno · 29 Nov 2026 11:30 IST | Business Suite, Instagram only, 30 Nov 2026 21:00 IST (cover.jpg as the cover; the Facebook Page paused) |
 | `cloud-elephants`: "That Cloud Weighs as Much as 100 ELEPHANTS ☁️" | 34.3 s (short arm; no pill; CURIOUS, the third under the 17 Nov mix) | https://youtube.com/shorts/Njig7-zMFUs · 29 Nov 2026 23:30 IST | Business Suite, Instagram only, 1 Dec 2026 18:30 IST (cover.jpg as the cover; the Facebook Page paused) |
 | `pinky-bend`: "Can Your PINKY Bend on Its Own? 🤙" | 28.7 s (tight arm; no pill; TEST · HAND) | https://youtube.com/shorts/bry7musDDsY · 30 Nov 2026 11:30 IST (round 4; the round-3 upload KU1PqMpe8ko unscheduled, private) | Business Suite, Instagram only, 1 Dec 2026 21:00 IST (cover.jpg as the cover; the Facebook Page paused) |
+| `one-side-smile`: "Can You Smile With Just ONE Side? 🤠" | 28.6 s (tight arm; no pill; TEST · FACE OR ILLUSION; opening CONTROL) | https://youtube.com/shorts/eUHWUBbBQSo · 30 Nov 2026 23:30 IST | Business Suite, Instagram only, 2 Dec 2026 18:30 IST (cover.jpg as the cover; the Facebook Page paused) |
 
 From the first /cp Short on, releases are 23:30 IST (11:30 PM) on YouTube (user correction 2 Oct 2026: brain freeze went out at 11:30 AM by mistake) (Data API) and 18:30 IST on Instagram (scheduled in Business Suite through Chrome, because the user's Facebook account is blocked and no Meta API app can exist). Add a row
 here for every new Short, with its links.
@@ -4495,3 +4496,48 @@ its pinky is stuck); caption question "Did your pinky bend?"; four QA rounds (qa
 - **Labels go beside what they point at, away from his face:** PINNED, SPARE ROPES and MISSING with leftward offsets landed on his
   chin and mouth in the two-shots; offsets to the right of the hand fixed it. Check every label still against his face, not only
   against the safe-area mask.
+
+**one-side-smile** (the 02:00 second-Short routine of 30 Nov 2026, 02:05-04:05 IST, for the same day's 23:30 slot; TEST · FACE OR ILLUSION,
+opening CONTROL; the face queue's third line, as on 21 and 24 Nov: the sparks need the owner's iPhone check, the colour test looks away
+from the screen; tight arm, 60 words -> 28.63 s; hook The Direct Address as the test: "Smile with just your LEFT side. Keep the right side
+still." (frame 0: him in a cowboy hat at a Wild West photo studio, the left corner up, the right held flat with a sweat bead; it creeps up
+by itself from 0.87 s, he forces it down on "Keep", it twitches back on "still."); answer "Other side joined in? Your face hates
+smiling... ALONE." at 4.33 s (both corners snap up; the bulldog photographer's flash pan goes FOOMP: WANTED poster 1 stamped TOO NICE);
+"Again, slowly. Each corner has its own string..." (red cords from each mouth corner over a brass pulley on the cheekbone) "but your brain
+pulls BOTH." (the cords run up to ONE blue puppet bar a tiny brain holds on his hat; poster 2); "A REAL smile? Different wiring." (the gold
+JOKE bar drops in); "After some strokes, one side won't smile when asked..." (one cord goes slack and grey; the bulldog's SMILE! sign lifts
+one corner: the held shot) "but crack a joke... and BOTH sides grin." (joke glasses, a HONK, full silence, the gold bar yanks: laughing eyes,
+the biggest hit; a tooth sparkle on "grin."); button "Now try it... without laughing." (poster 3, TOO NICE x3, REWARD: A HUG; he bites the
+giggle back into frame 0's smirk); Citron 2022 (overflow in one-sided face moves, 89 adults; its smile figure is paywalled: no share said),
+Töpper 1995 / Hopf 1992 / Neurol Sci 2022 (voluntary and emotional smiles on separate routes; volitional facial paresis); caption question
+"Could you do one side?"; YouTube eUHWUBbBQSo (Why Does Your Body Do That?; cover also in Studio's vertical slot); Reel 2 Dec 18:30.
+Six rounds (qa.py 23/23 then 24/24); a fresh reviewer's second look said ONE MORE PASS twice (layout and captions), then the two last spans
+were checked on the MP4; the rebuild reproduced timeline.json, mix.wav and the MP4 byte for byte. Lessons:
+- **World (borrow it): `os_world.js` + `os_face.js`:** `osCloseBack` (a painted desert backdrop in a wooden frame behind his head, screen
+  space with parallax), `osStudio` (plank walls, a window on the SALOON, the backdrop on its frame, a lamp shelf, a wagon wheel, a potted
+  cactus, his carved chair; `o.posters` pinned on the backdrop), `osCamera` (a bellows camera on a tripod), `osDogPhoto` (elvis-lip's
+  `elDog` in a flat cap, with `pan`/`fire` (a flash pan and its FOOMP), `sign` (a SMILE! paddle), `groucho`/`wiggle` (joke glasses)),
+  `osPan` (just the paw and the flash pan coming in from off frame), `osPoster` / `osPosterPinned` (a WANTED poster with his mini face and
+  up to three TOO NICE stamps), `osBars` (the blue ON PURPOSE puppet bar a tiny brain holds on his hat, `tilt`/`lift`/`slackR`, and the gold
+  JOKE bar on a spring, `gold`/`goldLift`/`yankK`, labels `labelP`/`labelJ`), `osBrain`. The face: `smL`/`smR` (a closed smile per
+  side, the corner up and out, the cheek bunching, that eye narrowing), `grin` (the open grin; over 0.55 the eyes close into laughing
+  arcs), `strainR`/`strainL` (the held side: brow up, a tremor, a sweat bead, the corner pulled tight), `hat`, `xr` (the smile muscles as
+  red cords over brass pulleys, `pullL`/`pullR`, `slackR`, `goldK`).
+- **A caption chunk that spans a cut is cut short at the cut, and a word said after the cut never shows:** "one side / won't smile" ended at
+  the cut into the held shot (19.93 s) before "won't" was said, so "won't smile" was never on screen while qa.py still counted 60 of 60
+  words; a fresh reviewer caught it twice. Re-chunk at the cut. qa.py (template) now FAILS a word that pops at or after its chunk's end.
+- **A cut that lands just after a chunk's first word makes it "flash by":** the new cut at "face" left "Your" 0.15 s; cut before the
+  chunk's first word instead (here W("Your face") - 0.06), and move the flash-forward to fit.
+- **Glass cheek ellipses over a face read as sunglasses at sheet size;** thin red cords over small brass pulleys read as puppet strings,
+  with no glass at all.
+- **A gold bar in front of a sunset sky disappears:** outline it dark (#4A2800) and keep it in frame on the beat that proves it (the
+  reviewer read the payoff as the blue bar recovering when the gold bar sat off the top of the frame and the blue bar levelled).
+- **An overlay drawn after the lens stays sharp through a whip:** fade or slide it out before the whip's last five frames (poster 2).
+- **The flash-forward window must stay clear of the hat brim and the watermark, 120-260 px radius, inside x 100-980, y 470-1150:** with a
+  wide cowboy hat the only clear spot was beside his cheek (858, 1000, r 120).
+- **A fresh reviewer's silent test pays:** reading only the caption-free sheet, it told the spine right and named the three stills it
+  could not read (the flash pan, the white-out, the gold bar in the sun); two of them were real fixes.
+- **The fist-edge-palm Reel (29 Nov 18:30) was a hit on Instagram:** 115K reach / 188K views in about 9 hours; its kin (two-hand
+  coordination tests) were moved up in the hand Queue (after the wrist-bend line pinky-bend's comment already promises).
+- Voice: eight takes, 359 characters, no retakes (quota.mjs read 1,171 before and 651 after: other routines share account 2; it resets 1 Dec, so the 1 Dec 00:00 run may stop at the quota gate if it runs before the reset).
+

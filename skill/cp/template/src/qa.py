@@ -457,6 +457,13 @@ check(not short and not long_, "captions (<= 2 lines of <= 4 words, >= 0.25 s on
       + (f"; {len(short)} flash by: " + ", ".join(" ".join(w["t"] for ln in c["lines"] for w in ln) for c in short[:4]) if short else "")
       + (f"; {len(long_)} too long: " + ", ".join(" / ".join(" ".join(w["t"] for w in ln) for ln in c["lines"]) for c in long_[:4]) if long_ else ""),
       warn=True)
+# a chunk is cut short at a shot's cut: a word that pops at or after its chunk's end is never on screen (one-side-smile,
+# 30 Nov 2026: "one side / won't smile" ended at the cut before "won't" was said, so "won't smile" never showed, and the
+# count above still read 60 of 60). Re-chunk at the cut.
+unseen = [(c, w) for c in caps for ln in c["lines"] for w in ln if w.get("at", c["start"]) >= c["end"] - 0.02]
+check(not unseen, "captions: every word is on screen (none pops after its chunk ends)",
+      "every word shows" if not unseen else f"{len(unseen)} never show: "
+      + ", ".join(f'"{w["t"]}" at {w["at"]:.2f} s (its chunk ends {c["end"]:.2f} s)' for c, w in unseen[:4]) + ": re-chunk at the cut")
 
 # ---------------------------------------------------------------- report
 fails = [r for r in rows if r[0] == "FAIL"]
