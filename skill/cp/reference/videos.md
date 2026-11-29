@@ -112,6 +112,7 @@
 | `two-beats`: "Can Your Hands Tap Two DIFFERENT Beats? 🥁" | 27.0 s (tight arm; no pill; TEST · HAND) | https://youtube.com/shorts/4JyrcCPR0BI · 28 Nov 2026 11:30 IST | Business Suite, Instagram only, 30 Nov 2026 18:30 IST (cover.jpg as the cover; the Facebook Page paused) |
 | `stopped-clock`: "Look at This Clock. Did It FREEZE? 🕐" | 27.7 s (tight arm; no pill; TEST · FACE OR ILLUSION, opening DEMO; built for 28 Nov 23:30, shipped in the 29 Nov 11:30 slot) | https://youtube.com/shorts/TLnjsB3iTno · 29 Nov 2026 11:30 IST | Business Suite, Instagram only, 30 Nov 2026 21:00 IST (cover.jpg as the cover; the Facebook Page paused) |
 | `cloud-elephants`: "That Cloud Weighs as Much as 100 ELEPHANTS ☁️" | 34.3 s (short arm; no pill; CURIOUS, the third under the 17 Nov mix) | https://youtube.com/shorts/Njig7-zMFUs · 29 Nov 2026 23:30 IST | Business Suite, Instagram only, 1 Dec 2026 18:30 IST (cover.jpg as the cover; the Facebook Page paused) |
+| `pinky-bend`: "Can Your PINKY Bend on Its Own? 🤙" | 28.7 s (tight arm; no pill; TEST · HAND) | https://youtube.com/shorts/bry7musDDsY · 30 Nov 2026 11:30 IST (round 4; the round-3 upload KU1PqMpe8ko unscheduled, private) | Business Suite, Instagram only, 1 Dec 2026 21:00 IST (cover.jpg as the cover; the Facebook Page paused) |
 
 From the first /cp Short on, releases are 23:30 IST (11:30 PM) on YouTube (user correction 2 Oct 2026: brain freeze went out at 11:30 AM by mistake) (Data API) and 18:30 IST on Instagram (scheduled in Business Suite through Chrome, because the user's Facebook account is blocked and no Meta API app can exist). Add a row
 here for every new Short, with its links.
@@ -4444,3 +4445,53 @@ fresh-eyes silent test. Lessons:
   ELEPHANTS." ran 4.40 s against 5.36 s with a question mark); quota.mjs read 2,466 before and 2,192 after (account 2, resets 1 Dec).
 - The Curious queue was refilled by a research agent in the background (8 picture-led topics, 29 Nov 2026).
 
+**pinky-bend** (the 00:00 routine of 30 Nov 2026, 00:00-01:40 IST, for the same day's 11:30 slot; TEST · HAND, the Queue's first
+line (the 20 Nov refill), promised by two-beats' Next-up; tight arm, 62 words -> 28.73 s; hook The Question as the test: "Can your
+pinky bend alone? Hold three fingers flat... now curl it." (frame 0: his left hand up beside his grimacing face, his right hand
+gripping three fingers, the pinky straining under a red ring); answer "Stiff? Your fingers share ONE rope... and you're pinning it."
+at 4.81 s (the raccoon's pinky curls like nothing: a green ring, its marimba ta-DA; his side-eye; the flash-forward window at 5.43 s);
+the glass hand: the charioteer pulls ONE gold rope that splits to all four fingertips, the grip pins three branches (PINNED); "Your
+pinky's spare rope? In lots of people, it's tied to the ring finger's... or missing." (four cyan ropes to the middle bones, a gold knot
+TIED, then frayed off MISSING with a hitstop); the second test inside the Short: "Let go of your ring finger." (the held shot, full
+silence) / "NOW it curls." (the curl in profile, the same angle as the stuck pinky at 4 s: POP, the biggest hit); the weirdest fact
+"Pro violinists? Eighty-eight out of ninety passed. Nobody's sure why." (Godwin, Wheble & Feig 2013; a 2025 study disagrees, so said
+as debated; the raccoon's spotlit trill, 90 violins light up, 88 / 90); button "Now try your OTHER hand!" (the raccoon swaps paws and
+its pinky is stuck); caption question "Did your pinky bend?"; four QA rounds (qa.py 23/23 each; round 1: the curl re-shot in profile, the button reframed, bokeh off his face, a blue veil behind 88 / 90; round 2: the knot in a real extreme close-up cinching just before "tied", the raccoon's paw sticking on "hand!", a soft-clipped POP; then a fresh sub-agent's second look said ONE MORE PASS (the payoff still a clump of fingers at sheet size; three labels on his face) and round 4 fixed it AFTER the first YouTube upload, so the first upload (KU1PqMpe8ko) was taken off its schedule with the new `yt.mjs unschedule` and replaced; the rebuild reproduced timeline.json and mix.wav byte for byte). Lessons:
+- **World (borrow it): `pb_world.js`:** `pbTable` (a plank picnic table seen from the front at the campsite) and `pbBack` (camp.js's
+  night campsite as a far layer, out of focus, with the campfire's warm blur moved to the right: set `CAMP.FX` before `initCamp`),
+  `pbGripGeo` / `pbGripDraw` / `pbGripItem` (his OTHER hand pinning three fingers of sign-seven's 3D hand: the back of the hand on
+  the index side, four fat fingers across the palm side with nails at the ring finger's edge, the wrist going down to the forearm; a
+  depth-sorted item for fkDraw, so a finger that curls toward the lens is drawn over it; `span` 3 -> 2 slides it off the ring finger),
+  `pbRopes` (the deep bending cords as ONE gold rope from the charioteer's fists that splits at the palm into the four fingertip pads,
+  and four thin cyan SPARE ropes to the middle bones; `tie` knots the pinky's spare rope to the ring finger's with a gold band at the
+  wrist, `miss` frays it off from the wrist end with a brush of fibres), `pbRaccoon` (wrong-finger's raccoon with new arms: 'test'
+  (one paw up, palm to us, the other pinning three fingers, its pinky curling or stuck), 'violin' (a tiny violin under its chin, a
+  bow, a trill), 'shrug', `bowK`), `pbGrid` (90 little violins that light up one by one; `cols`), `pbNote`, `pbSparkle`. Its scenes.js:
+  one state `pbS(tt)` (valid at negative time), `pbCam` / `pbAng` / `pbView` (the 3D hand tied to the 2D camera), `pbPinkyCam`,
+  `pbKnotCam`, `pbFaceCam`, `SC.cover`.
+- **The payoff picture rhymes with the fail:** the stuck pinky was shot in profile (yaw -0.95) at 4 s; round 1 shot the curl from a
+  low 3/4 angle and it read as a bundle of bent fingers. The same profile angle (yaw -0.85) for the curl makes the change obvious.
+- **A dark paw on a night set disappears:** the raccoon's own test was unreadable in dark paw colours (#33343F) on navy; lighter
+  fingers (`PBR.toe` #7A7E96) with dark outlines and a green ring when its pinky curls made it read at a medium shot.
+- **A label clamp has to know the label's width:** labels clamped by their centre (x 250-830) still crossed the left crop; measure
+  the text (`ctx.measureText`) and clamp the centre to [110 + w/2, 970 - w/2] (860 below y 1000).
+- **Two-shots beside a 3D forearm:** a closer framing on the raccoon left the 3D forearm as a skin-coloured bar at the frame's edge;
+  frame far enough left that it falls under the phone's side crop, or keep it whole in frame.
+- Voice: 373 characters for the first takes plus 66 for two button auditions (the first take's "hand." sat 13 dB under the median
+  in the speech band; seed 19 with "hand!" kept): 439 in all; quota.mjs read 1,799 before and 1,171 after (account 2, resets 1 Dec; other routines share it).
+- **A scenes.js that looks shots up by id must survive the cover's one-shot timeline:** cover.sh renders `SC.cover` from a timeline
+  holding only the shot "cover", so `TLd.shots.find(...)` returned undefined and `.start` threw (render.js died, no cover.jpg).
+  `shOf(id)` now returns `{start: 1e9, end: 1e9}` for a missing shot.
+- **vcheck's "words" check reads a key word 0.35 s after a hard cut as "nothing changes":** the cut in the second before outweighs
+  a knot cinching on the word. The stills are the judge; or put the cut 0.5 s or more before the word.
+- **A punchline sound in a 0.11 s gap between two words:** the POP after "NOW" measures as "buried" in vcheck (the next word shares
+  its 0.3 s window) though it is -16.9 dB in the mix; soft-clip it and layer a high crack (>4 kHz) so it cuts through.
+- **build.sh writes over the shipped MP4:** copied aside before the proof (as cloud-elephants noted).
+- **Run the fresh second look BEFORE the upload, not after it:** this run uploaded round 3 and then ran the second look, which
+  asked for one more pass; the fix needed a second upload and `yt.mjs unschedule` on the first (it stays private: the owner deletes
+  it). Order: QA rounds -> the second look on the final sheets -> fix -> GitHub -> YouTube.
+- **A payoff shot must show the change alone, at the fail's own angle:** the curl in a 3/4 two-shot read as a clump of fingers at
+  sheet size; an extreme close-up at the stuck pinky's profile angle, ringed red until it folds and green as it folds, reads at once.
+- **Labels go beside what they point at, away from his face:** PINNED, SPARE ROPES and MISSING with leftward offsets landed on his
+  chin and mouth in the two-shots; offsets to the right of the hand fixed it. Check every label still against his face, not only
+  against the safe-area mask.

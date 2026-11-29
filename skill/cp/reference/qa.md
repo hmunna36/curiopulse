@@ -140,6 +140,9 @@ python3 ~/.claude/skills/cp/bin/vcheck.py ../<slug>-short.mp4 --kind short \
   left and why; the report says when the script could not run.
 - When a fix round changed the picture and the run reviews with sub-agents, the re-check is the second look of
   `checks.md` part 5 (FIXED / PARTLY / STILL THERE, then SHIP or ONE MORE PASS).
+- **Run that second look before GitHub and YouTube, never after the upload** (pinky-bend, 30 Nov 2026): it asked for one more
+  pass after round 3 was already uploaded, so round 4 needed a second upload and `yt.mjs unschedule <id>` on the first (it stays
+  private; the owner deletes it in Studio). Final sheets -> second look -> fix -> step 14.
 - `checks.md` parts 2 to 4 (the picture lands on the word, movement, sound) are read before the shots are built;
   where they disagree with `direction.md`, `visual.md` or an owner's rule, those win.
 

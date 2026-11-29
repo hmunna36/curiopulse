@@ -8,6 +8,8 @@
 //   node yt.mjs upcoming                  every video already scheduled on the channel + the next free slots
 //   node yt.mjs next-free                 just the next free release day (YYYY-MM-DD, IST)
 //   node yt.mjs reschedule <videoId> <ISO time, e.g. 2026-10-02T23:30:00+05:30>
+//   node yt.mjs unschedule <videoId>     a private, scheduled video stays private and loses its publish time (a replaced upload;
+//                                         nothing is deleted: the owner deletes it in Studio)
 //   node yt.mjs status <videoId>...       processing / privacy / scheduled time
 //   node yt.mjs stats [n] [--json]        public counts (views, likes, comments) of the last n uploads
 //   node yt.mjs analytics [n] [--curve <videoId>] [--json]
@@ -414,6 +416,18 @@ async function reschedule(id, when) {
   const status = {privacyStatus: 'private', publishAt: new Date(t).toISOString(), license: cur.license, embeddable: cur.embeddable, publicStatsViewable: cur.publicStatsViewable, selfDeclaredMadeForKids: cur.selfDeclaredMadeForKids ?? cur.madeForKids ?? false, containsSyntheticMedia: cur.containsSyntheticMedia ?? false};
   const u = await (await api('PUT', `${API}/videos?part=status`, {json: {id, status}})).json();
   console.log(`${id}: now scheduled for ${u.status?.publishAt} (${istTime(Date.parse(u.status?.publishAt))})`);
+}
+
+async function unschedule(id) {
+  if (!id) die('usage: yt.mjs unschedule <videoId>');
+  const r = await (await api('GET', `${API}/videos?part=status&id=${id}`)).json();
+  const cur = r.items?.[0]?.status;
+  if (!cur) die(`no video ${id} on this channel`);
+  if (cur.privacyStatus !== 'private') die(`video ${id} is ${cur.privacyStatus}; only a private (scheduled) video can be unscheduled`);
+  // videos.update clears every status field it isn't sent: send the writable ones back, without publishAt
+  const status = {privacyStatus: 'private', license: cur.license, embeddable: cur.embeddable, publicStatsViewable: cur.publicStatsViewable, selfDeclaredMadeForKids: cur.selfDeclaredMadeForKids ?? cur.madeForKids ?? false, containsSyntheticMedia: cur.containsSyntheticMedia ?? false};
+  const u = await (await api('PUT', `${API}/videos?part=status`, {json: {id, status}})).json();
+  console.log(`${id}: ${u.status?.privacyStatus}, publish time ${u.status?.publishAt ? 'STILL SET: ' + u.status.publishAt : 'removed (it stays private)'}`);
 }
 
 // ---- upload -----------------------------------------------------------------------------------------------------
@@ -1200,6 +1214,7 @@ if (import.meta.url === `file://${process.argv[1]}` || process.argv[1]?.endsWith
     else if (cmd === 'next-slot') await nextSlot(args.includes('--json'));
     else if (cmd === 'numbers') await numbers();
     else if (cmd === 'reschedule') await reschedule(args[0], args[1]);
+    else if (cmd === 'unschedule') await unschedule(args[0]);
     else if (cmd === 'thumbnail') { // thumbnail <videoId> <image.jpg|png>: replace a live or scheduled video's thumbnail (17 Oct 2026)
       if (!args[0] || !args[1] || !fs.existsSync(args[1])) throw new Error('usage: yt.mjs thumbnail <videoId> <image.jpg|png>');
       const img = fs.readFileSync(args[1]);
