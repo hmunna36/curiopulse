@@ -115,6 +115,7 @@
 | `pinky-bend`: "Can Your PINKY Bend on Its Own? 🤙" | 28.7 s (tight arm; no pill; TEST · HAND) | https://youtube.com/shorts/bry7musDDsY · 30 Nov 2026 11:30 IST (round 4; the round-3 upload KU1PqMpe8ko unscheduled, private) | Business Suite, Instagram only, 1 Dec 2026 21:00 IST (cover.jpg as the cover; the Facebook Page paused) |
 | `one-side-smile`: "Can You Smile With Just ONE Side? 🤠" | 28.6 s (tight arm; no pill; TEST · FACE OR ILLUSION; opening CONTROL) | https://youtube.com/shorts/eUHWUBbBQSo · 30 Nov 2026 23:30 IST | Business Suite, Instagram only, 2 Dec 2026 18:30 IST (cover.jpg as the cover; the Facebook Page paused) |
 | `one-nostril`: "Can You Flare Just ONE Nostril? 👃" | 29.7 s (tight arm; no pill; TEST · FACE OR ILLUSION; opening DEMO) | https://youtube.com/shorts/FGtu2f29H88 · 1 Dec 2026 11:30 IST | Business Suite, Instagram only, 2 Dec 2026 21:00 IST (cover.jpg as the cover; the Facebook Page paused) |
+| `finger-march`: "Can Your Fingers MARCH in Step? 🥁" | 28.0 s (tight arm; no pill; TEST · HAND) | https://youtube.com/shorts/Gaqv_BV2_0I · 1 Dec 2026 23:30 IST | Business Suite, Instagram only, 3 Dec 2026 18:30 IST (cover.jpg as the cover; the Facebook Page paused) |
 
 From the first /cp Short on, releases are 23:30 IST (11:30 PM) on YouTube (user correction 2 Oct 2026: brain freeze went out at 11:30 AM by mistake) (Data API) and 18:30 IST on Instagram (scheduled in Business Suite through Chrome, because the user's Facebook account is blocked and no Meta API app can exist). Add a row
 here for every new Short, with its links.
@@ -4579,3 +4580,50 @@ Four rounds (qa.py 24/24) plus two fresh viewers who read only the sheets (both 
   -c:v copy -c:a aac -b:a 256k -ar 48000 -movflags +faststart`), qa.py again; the voice margin went up (19.7 to 20.1 dB).
 - The fist-edge-palm Reel passed 348K views in about 31 hours and two-beats 49K in 7: two-hand tests stay at the top of the hand Queue
   (MIRROR first, promised by this Short's caption).
+
+**finger-march** (the 02:00 second-Short routine of 1 Dec 2026, 02:05-04:40 IST, for the same day's 23:30 slot; TEST · HAND; the hand queue's
+first line, "Will your fingers flip to MIRROR?", told as marching soldiers so it is neither finger-flip (18 Nov) nor thumb-pinky-swap (25 Nov);
+tight arm, 57 words -> 28.03 s, 12 bars at 102.7 BPM; hook The Direct Address as the test: "March your fingers in step, like soldiers. Now
+FASTER!" (frame 0: two finger soldiers, index and middle finger in a turquoise and a red boot, a wooden peg head in a shako on the knuckles,
+stepping on a red toy drum in front of his face; a nutcracker drill sergeant beside it); answer "Out of step? They quit the army... to DANCE."
+at 4.53 s (the hats fly, a music box springs open, the sergeant's jaw hits the table: CLACK!); "Look at yours: it's a MIRROR!" (INSIDES,
+OUTSIDES, a line of light between the hands); "Swap in one ring finger? Usually, still a MIRROR." (the facepalm); "Maybe a mirror's just half the
+work: cut one, get TWO." (a brain folds a sheet and cuts one paper dancer; 2.63 s, silent, the held shot); "In one study, five hundred flips. Flips
+back? ZERO." (500 toy soldiers flip in a wave, FLIPPED BACK 0, the sergeant in a tutu under a follow spot); button "Come on, sergeant. AGAIN!".
+Aramaki 2006 (15 people, 36.4 flips each, none back), Riek & Woolley 2005, Mechsner & Knoblich 2004, Janczyk 2009, Mechsner 2001, Kelso 1984;
+half the work said "Maybe" (the rival ideas are in the description); nobody has measured how many people flip on the first try: no share said.
+Caption question "March or dance?"; YouTube Gaqv_BV2_0I (Your Brain Is Weird; cover also in Studio's vertical slot); Reel 3 Dec 18:30. Nine
+rounds (qa.py 24/24 on the last seven) and three fresh viewers who read only the sheets. Lessons:
+- **World (borrow it): `mt_world.js` + `mt_cast.js`:** the cabin plate (window, tree, shelf, garland) round a 3D table with a toy drum in true
+  perspective, `mtHand` (a finger walker whose knuckles are SOLVED so the boots stand on the drum), `mtBootItem` / `mtBootFlight` (boots that hop
+  to the next finger), `mtPeg`, `mtShako`, `mtNut` (the nutcracker: jaw, baton, horn, salute, ballet, facepalm, tutu), `mtBox` / `mtBallerina`,
+  `mtBrain` + `mtPaper` + `mtScissors` (fold, cut one, open two), `mtParade` (500 toy soldiers flip into dancers), `mtCounter`, `mtMirrorLine`.
+- **Print where the feet really are (`console.log` in the scene; render.js shows it as `[page]`) before believing a picture:** on every
+  INSIDES step the index boots hung 1.3 cm over the drum and 6 cm behind it for four rounds. The knuckle solve had run out of reach (the hand's
+  roll had the wrong sign and it sat 0.45 cm too high); when a target is out of reach, take the straight-down pose, never the end of the range.
+- **A colour that means something keeps meaning it:** turquoise = LEFT, red = RIGHT. Swapping in the ring finger first moved ONE boot over
+  two fingers, so two same-coloured boots landed together in the mirror and contradicted 2 s. Each boot now moves over by one finger.
+- **A mirror only looks like one from dead centre:** a camera 5 cm to the side put the line twice as far from one hand; straight on, and the
+  swapped hand shifted so its feet stand where the old ones stood (`mtSwapShift`). The line stands BEHIND the hands, not over a face.
+- **LEFT and RIGHT on hands seen from the front are the viewer's**, not his; tag by screen side.
+- **The punchline's picture is the closest shot, not the widest:** "to DANCE" was a medium shot with the hands at their smallest until the third
+  fresh viewer said it showed no dance (camera in, kicks three times wider, confetti down both sides, his grin clear of the ballerina).
+- **Never put the highlight's colour near the highlight:** a yellow ring finger next to yellow backpack straps read as two fingers (straps white).
+- **An arrow onto a finger grows from the finger back to the label**, or its first frames point at the finger beside it.
+- **A folded sheet drawn as an `actor` gets a bevel and reads as a slab:** `paint` it flat: a pale lower layer peeking out, a round crease,
+  ruled lines, a curled corner, its shadow drawn by hand; the falling offcut keeps the pale edge (a dark one made it a book).
+- **A glove over a face needs four fingers and a dark edge** (a plain block read first as an eye, then as a blindfold).
+- **Nobody knows a character's job unless it is written:** SERGEANT on his stand, only in shots where the whole plate shows and no caption
+  touches it ("SERGEANT TO DANCE").
+- **Brown floor + brown wall = the darkest shot;** a green table, a lit tree behind and a follow spot with a bright pool fixed ZERO.
+- **Indoors by candle light only `warm` and `dusk` keep the colours** (shade, spot, storm, cold, night lost 8-20 points). Bokeh in front of
+  figures whitens them: corners only. No red or orange caption on a red prop.
+- **A tint band's hull covers the whole ellipse:** draw the bottom band first, then the body from above it, then the top band.
+- `lean` does nothing on a finger that points straight down: spread it sideways on its points. `W("step?")` matched the first "step,": index from
+  `find("Out of step")` and print the cues sorted. `sweatDrop`'s scale is about 1.0 x z. Spoken lists ("Left, right, left, right", "insides,
+  outsides") take three to four seconds in v3: show them. Two flash-window limits: radius >= 120, y - r >= 470, x + r <= 980.
+- **The tilt strip and the border line** (engine.md, 1 Dec): crop the left and right 140 px of the tilted frames and the cover before shipping.
+- Riek & Woolley found the OPPOSITE with one palm up (the march wins): a possible later topic.
+- **The coordination Reels are the hits now (Business Suite, read 1 Dec 04:28):** fist-edge-palm (one hand) 358K views in 34 h, two-beats (two hands) 65.9K in 10 h, sign-seven
+  56.6K, limp-fingertip 30.9K in 31 h, stopped-clock (an illusion) 2.9K in 7.5 h. "Does your left hand write BACKWARDS?" moved up to second.
+- Voice: the takes of seven blocks plus auditions, about 1,485 characters (233,921 before, 232,436 after).

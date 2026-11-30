@@ -148,6 +148,14 @@ What to write is in visual.md ("The light"). How it works, for when something lo
   its own pixels and sits under the phone's side crop and the app's bands. A punch-in or tilt resamples the frame only
   while it is on (a 1.2 zoom is a little soft; keep punches to their beat). A tilt zooms by about 0.55 x its angle in
   radians, so the uncovered corners stay under the crop and the bands.
+  - **But the strip a tilt uncovers shows the un-tilted frame (finger-march, 1 Dec 2026):** at 3.5 degrees it is up to about 45 px wide
+    near the top or bottom of one side, hidden by YouTube's phone crop and visible on Instagram; a sign with letters standing there was
+    doubled (SE / SERGEANT). When the world has a 3D camera, turn ITS roll instead (`V.roll += -0.062 * ramp(...)` in the scene; no
+    `"tilt"` in CAMERA), or keep anything with letters or a face off that edge. Check: crop the left and right 140 px of four frames of
+    every tilt and tile them.
+- **The frame's border is not an outline (1 Dec 2026, `lightstage.js`, template fixed):** the edge pass read "empty" past the frame, so every
+  table, floor or wall that ran off the frame wore a light rim line down its right border and a dark inner shadow beside it and along the
+  bottom (about 8 + 20 px, in every table shot and on covers). `idAt` now clamps to the frame. Videos made before have their own copy.
 - **The whip**: `half` frames out (default 5) and 4 in; the frame slides up to 0.62 of its width with a copy wrapped in
   behind it, and a smear of up to 0.42 of the width (the frame squeezed thin and stretched back) hides the seam.
 - **Moods** (`MOODS` in cinema.js) keep the colours vibrant (owner, 7 Nov 2026): `tint` is a soft-light wash in a saturated

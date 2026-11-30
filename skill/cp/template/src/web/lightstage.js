@@ -39,7 +39,7 @@ float vnoise(vec2 p) { vec2 i = floor(p), f = fract(p); f = f * f * (3.0 - 2.0 *
 uniform sampler2D uId, uFlags;
 int idAt(vec2 pc) {          // the number of the shape at a canvas pixel: 0 = backdrop, -1 = an edge pixel with no clean number
   ivec2 q = ivec2(int(floor(pc.x)), int(H) - 1 - int(floor(pc.y)));
-  if (q.x < 0 || q.y < 0 || q.x >= int(W) || q.y >= int(H)) return 0;
+  q = clamp(q, ivec2(0), ivec2(int(W) - 1, int(H) - 1));     // past the frame a shape goes on: the frame's border is nobody's outline
   vec4 c = texelFetch(uId, q, 0);
   if (c.a < 0.004) return 0;
   ivec3 b = ivec3(c.rgb * 255.0 + 0.5);
