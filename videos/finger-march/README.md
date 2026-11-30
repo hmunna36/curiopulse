@@ -69,8 +69,8 @@ v3 stamped "They quit the army" and "half the work" up to 0.25 s early after a t
 
 | Platform | Link | Release |
 |---|---|---|
-| YouTube Shorts | (to come) | 1 Dec 2026 23:30 IST |
-| Instagram Reels | Business Suite (Instagram only, cover set; the Page paused) | (to come) |
+| YouTube Shorts | https://youtube.com/shorts/Gaqv_BV2_0I | 1 Dec 2026 23:30 IST (cover set in Studio too; captions; playlist "Your Brain Is Weird") |
+| Instagram Reels | scheduled in Business Suite (Instagram only, cover set; the Page paused) | 3 Dec 2026 18:30 IST |
 
 **Title:** Can Your Fingers MARCH in Step? 🥁
 

@@ -37,20 +37,27 @@
   "cover": "cover.jpg",
   "captions": "finger-march.srt",
   "youtube": {
-    "publishAt": "auto",
+    "publishAt": "2026-12-01T23:30:00+05:30",
     "privacy": "private",
     "categoryId": "27",
     "language": "en",
     "madeForKids": false,
     "syntheticMedia": false,
     "notifySubscribers": true,
-    "playlist": "Your Brain Is Weird"
+    "playlist": "Your Brain Is Weird",
+    "id": "Gaqv_BV2_0I",
+    "url": "https://youtube.com/shorts/Gaqv_BV2_0I",
+    "uploaded": "2026-11-30T22:53:35.243Z",
+    "thumbnailSet": true,
+    "captionsSet": true,
+    "playlistSet": true
   },
   "instagram": {
-    "publishAt": "auto",
+    "publishAt": "2026-12-03T18:30:00+05:30",
     "caption": "March your fingers in step, like soldiers... now FASTER 🥁 Out of step? They quit the army to DANCE: insides together, outsides together. It's a mirror. Swap in one ring finger... usually still a mirror. In one study, five hundred flips. Flips back? ZERO. March or dance? Follow @curio_pulse_tv for the next one: which way does your hand bend FURTHER? 🔔 #science #brain #hands #braintest #funfacts #reels",
     "coverTime": 0.3,
-    "shareToFeed": true
+    "shareToFeed": true,
+    "scheduledVia": "business-suite"
   },
   "kind": {
     "kind": "test",
