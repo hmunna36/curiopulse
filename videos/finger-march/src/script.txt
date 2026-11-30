@@ -1,0 +1,32 @@
+# Narration for "Can Your Fingers MARCH in Step? 🥁"
+# Voice: ElevenLabs eleven_v3, Jessica (cgSgspJ2msm6clMCkdW9), stability 0 ("creative"): the channel narrator.
+# One "## <id> gap=<s>" block per take. gap = silence held BEFORE the block; the comedic timing lives
+# there, not in the take. [tags] are v3 performance directions; they are not spoken and never captioned.
+# The tight arm (rules of 5 Nov 2026): 25-30 s, 55-64 words. This script: 57 words.
+# hook = the viewer's test (index and middle finger of each hand as a soldier's two legs: the left leg of both hands, then
+# the right leg of both hands, faster: Aramaki et al. 2006 used exactly these four fingers); the answer starts by 5.0 s; up
+# to 13 s the viewer keeps stepping (check the mirror, then swap in one ring finger: Mechsner & Knoblich 2004); the
+# mechanism is one picture, hedged ("One idea": one shared plan for both hands, still argued); the weirdest fact is
+# Aramaki's count (15 people, about 36 flips each, every one from marching to the mirror, none back); the button calls the
+# viewer "sergeant" and runs straight into the hook.
+
+## hook gap=0.06 tighten=0.30 tempo=1.02
+March your fingers in step, like soldiers. Now FASTER!
+
+## answer gap=0.55 tighten=0.35 tempo=1.00
+Out of step? They quit the army... to DANCE.
+
+## mirror gap=0.45 tighten=0.40 tempo=1.00
+Look at yours: it's a MIRROR!
+
+## odd gap=0.42 tighten=0.32 tempo=1.00
+Swap in one ring finger? Usually, still a MIRROR.
+
+## idea gap=0.42 tighten=0.35 tempo=1.00
+Maybe a mirror's just half the work: cut one, get TWO.
+
+## fact gap=0.45 tighten=0.45 tempo=1.00
+In one study, five hundred flips. Flips back? ZERO.
+
+## button gap=0.50 tighten=0.40 tempo=1.00
+Come on, sergeant. AGAIN!
