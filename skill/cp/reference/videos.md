@@ -114,6 +114,7 @@
 | `cloud-elephants`: "That Cloud Weighs as Much as 100 ELEPHANTS ☁️" | 34.3 s (short arm; no pill; CURIOUS, the third under the 17 Nov mix) | https://youtube.com/shorts/Njig7-zMFUs · 29 Nov 2026 23:30 IST | Business Suite, Instagram only, 1 Dec 2026 18:30 IST (cover.jpg as the cover; the Facebook Page paused) |
 | `pinky-bend`: "Can Your PINKY Bend on Its Own? 🤙" | 28.7 s (tight arm; no pill; TEST · HAND) | https://youtube.com/shorts/bry7musDDsY · 30 Nov 2026 11:30 IST (round 4; the round-3 upload KU1PqMpe8ko unscheduled, private) | Business Suite, Instagram only, 1 Dec 2026 21:00 IST (cover.jpg as the cover; the Facebook Page paused) |
 | `one-side-smile`: "Can You Smile With Just ONE Side? 🤠" | 28.6 s (tight arm; no pill; TEST · FACE OR ILLUSION; opening CONTROL) | https://youtube.com/shorts/eUHWUBbBQSo · 30 Nov 2026 23:30 IST | Business Suite, Instagram only, 2 Dec 2026 18:30 IST (cover.jpg as the cover; the Facebook Page paused) |
+| `one-nostril`: "Can You Flare Just ONE Nostril? 👃" | 29.7 s (tight arm; no pill; TEST · FACE OR ILLUSION; opening DEMO) | https://youtube.com/shorts/FGtu2f29H88 · 1 Dec 2026 11:30 IST | Business Suite, Instagram only, 2 Dec 2026 21:00 IST (cover.jpg as the cover; the Facebook Page paused) |
 
 From the first /cp Short on, releases are 23:30 IST (11:30 PM) on YouTube (user correction 2 Oct 2026: brain freeze went out at 11:30 AM by mistake) (Data API) and 18:30 IST on Instagram (scheduled in Business Suite through Chrome, because the user's Facebook account is blocked and no Meta API app can exist). Add a row
 here for every new Short, with its links.
@@ -4541,3 +4542,40 @@ were checked on the MP4; the rebuild reproduced timeline.json, mix.wav and the M
   coordination tests) were moved up in the hand Queue (after the wrist-bend line pinky-bend's comment already promises).
 - Voice: eight takes, 359 characters, no retakes (quota.mjs read 1,171 before and 651 after: other routines share account 2; it resets 1 Dec, so the 1 Dec 00:00 run may stop at the quota gate if it runs before the reset).
 
+**one-nostril** (the 00:00 routine of 1 Dec 2026, 00:00-01:45 IST, for the same day's 11:30 slot; TEST · FACE OR ILLUSION, opening DEMO;
+the face queue's third line: the sparks still wait on the owner's iPhone check, the colour test looks away from the screen; tight arm,
+60 words -> 29.73 s; hook The Direct Address as the test: "Flare just one of your nostrils." (frame 0: his face alone at Sniff School, one
+nostril ringed in cyan with an arrow, FLARE JUST / ONE NOSTRIL; he strains from 0.56 s, BOTH pop at 1.02 s and the ring goes red); answer
+"Both went? Or nothing? They take orders from your BREATHING!" at 3.40 s (the nose collapses on "nothing", only his eyebrows jump; tiny
+eyes blink in the nostrils on "orders"; two tiny doormen fling both open on BREATHING); "Each has its own doorman... but they share ONE
+bell." (a brass desk bell drops on the bridge of his nose); "Touch both sides and SNIFF! Feel both jump?" (the second test, by hand);
+"It rings just BEFORE you breathe in." (the air's guests queue with suitcases; 0.1 s EARLY); "Dogs? Two bells. In one study, new smells
+went right." (the bloodhound's R and L; NEW: HIS RIGHT, LATER: HIS LEFT) "The vet? ALWAYS... right!" (3.07 s without music, the giant
+right nostril, the hat flies); button "Your turn. Pick a side." (a clear cone in the vet's gloved hands). Bruintjes 1996, Strohl 1980,
+J Appl Physiol 1985, Schmitt 2009, PBS NOVA, Siniscalchi 2011; nobody has measured how many people can do one: no share said. Caption
+question "One, both or none?"; YouTube FGtu2f29H88 (Why Does Your Body Do That?; cover also in Studio's vertical slot); Reel 2 Dec 21:00.
+Four rounds (qa.py 24/24) plus two fresh viewers who read only the sheets (both said ONE MORE PASS, both told the story right). Lessons:
+- **World (borrow it): `on_world.js` + `on_face.js`:** `onYard` (Sniff School: barn, fence, lawn, bunting, cones), `onCloseBack(cam, t, {dx,
+  flip, hy})` (its soft backdrop for close shots: a different `dx`/`flip` in each so the cuts differ), `onTable`, `onHound` (a bloodhound
+  in a ranger hat: two nostrils that open alone, bells R and L, a clear cone with gloved hands), `onVet`, `onSwab`, `onLemon`, `onWisp`
+  (a smell as a thin line of drops), `onPup`. The face: `flL`/`flR` (a nostril's flare; the wing stands out, the hole opens), `scr` (the
+  nose scrunches), `strain`, `cross`, `eyesIn` (tiny eyes inside the nostrils), `onDoormen`, `onBell`, `onDing`, `onPuff`, `onFinger`
+  (fingertips on both sides of the nose), `onNoseGeo` (where the nostrils are, for anything pinned on them).
+- **A dog's nostril drawn with a pink ring reads as a pipe or a plunger:** the hole opens INSIDE the black nose, with a dark reddish
+  interior and a thin rim; the black leather stays all round it.
+- **A smell drawn as a glowing ribbon reads as gum or snot:** a thin line and a few shrinking drops, on the side of its own nostril, and
+  never across the mouth. Streaks of air near the chin read as drool: plain puffs with faces rush in from the sides instead.
+- **Right and left on a face that looks at you are whose?** Write whose it is (HIS RIGHT), letter the bells, and show both halves of a
+  right-or-left result: "new smells right" needed "later: his left" (0.7 s, its own shot) so that "ALWAYS... right" has something to beat.
+- **The same face in front of the same place is the weak point of a face test** (a fresh viewer, twice): the bell's 2.7 s only worked as
+  three framings (a hold, a cut in as it drops, a cut to the ding).
+- **A test nobody can see fails:** nostrils flapping in a wide two-shot were too small to read: FWUP! at each flap, the pair nearer, and a
+  cut to the hound doing just one.
+- **The flash-forward window is 1080 / zoom wide: a `zoom` under 1 shows white past the frame's edge; keep it at 1.1 or more.**
+- **`screenSpace()` stays on for whatever is drawn after it** (the table landed in screen space); his own arms stay drawn when fingers
+  come in from below (four arms): `noArms: true`; a jacket cut off above the waist shows a gap: draw the legs.
+- **Voice:** at 64 words the first takes ran 33 s: the sniff, dogs and study lines were shortened, not sped up.
+- **vcheck's "buried" effects are worth one pass after the picture is locked:** remix only (`audio.py`, then `ffmpeg -map 0:v:0 -map 1:a:0
+  -c:v copy -c:a aac -b:a 256k -ar 48000 -movflags +faststart`), qa.py again; the voice margin went up (19.7 to 20.1 dB).
+- The fist-edge-palm Reel passed 348K views in about 31 hours and two-beats 49K in 7: two-hand tests stay at the top of the hand Queue
+  (MIRROR first, promised by this Short's caption).
