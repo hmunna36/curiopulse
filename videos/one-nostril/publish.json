@@ -36,20 +36,29 @@
   "cover": "cover.jpg",
   "captions": "one-nostril.srt",
   "youtube": {
-    "publishAt": "auto",
+    "publishAt": "2026-12-01T11:30:00+05:30",
     "privacy": "private",
     "categoryId": "27",
     "language": "en",
     "madeForKids": false,
     "syntheticMedia": false,
     "notifySubscribers": true,
-    "playlist": "Why Does Your Body Do That?"
+    "playlist": "Why Does Your Body Do That?",
+    "id": "FGtu2f29H88",
+    "url": "https://youtube.com/shorts/FGtu2f29H88",
+    "uploaded": "2026-11-30T20:01:28.022Z",
+    "thumbnailSet": true,
+    "captionsSet": true,
+    "playlistSet": true,
+    "studioThumbnail": "cover.jpg set in Studio's vertical slot (it showed an automatic frame), 1 Dec 2026 01:32 IST"
   },
   "instagram": {
-    "publishAt": "auto",
+    "publishAt": "2026-12-02T21:00:00+05:30",
     "caption": "Flare just ONE nostril 👃 Both went? Or nothing? Your nostrils take orders from your breathing: touch both sides, sniff, and feel both jump. Dogs can do one at a time... and the vet is ALWAYS right 🐶 One, both or none? Follow @curio_pulse_tv for the next one: will your fingers flip to MIRROR? 🔔 #science #humanbody #nose #dogs #funfacts #reels",
     "coverTime": null,
-    "shareToFeed": true
+    "shareToFeed": true,
+    "scheduledVia": "business-suite",
+    "scheduled": "2026-12-02 21:00 IST, Instagram only (the Facebook Page paused), cover.jpg as the cover; scheduled 1 Dec 2026 01:35 IST by the 00:00 run; Content -> Scheduled lists it with the caption as its title"
   },
   "kind": {
     "kind": "test",

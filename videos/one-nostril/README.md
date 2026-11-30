@@ -54,7 +54,7 @@ Directed in [`src/script.txt`](src/script.txt), one take per block. The joke tim
 
 | Platform | Link | Release |
 |---|---|---|
-| YouTube Shorts | (link after the upload) | 1 Dec 2026 11:30 IST |
+| YouTube Shorts | https://youtube.com/shorts/FGtu2f29H88 | 1 Dec 2026 11:30 IST (scheduled by the Data API; thumbnail, captions and the playlist Why Does Your Body Do That? set; cover.jpg also set in Studio's vertical slot) |
 | Instagram Reels | (link once it is live) | 2 Dec 2026 21:00 IST (Business Suite, Instagram only, cover.jpg as the cover; the Facebook Page paused) |
 
 **Title:** Can You Flare Just ONE Nostril? 👃
