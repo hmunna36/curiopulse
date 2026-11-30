@@ -126,6 +126,7 @@ YouTube [@CurioPulseExplains](https://www.youtube.com/@CurioPulseExplains) · In
 | That Cloud Weighs as Much as 100 ELEPHANTS | 34 s | [`videos/cloud-elephants`](videos/cloud-elephants) | [29 Nov 2026](https://youtube.com/shorts/Njig7-zMFUs) |
 | Can Your PINKY Bend on Its Own? | 29 s | [`videos/pinky-bend`](videos/pinky-bend) | [30 Nov 2026](https://youtube.com/shorts/bry7musDDsY) |
 | Can You Smile With Just ONE Side? | 29 s | [`videos/one-side-smile`](videos/one-side-smile) | [30 Nov 2026](https://youtube.com/shorts/eUHWUBbBQSo) |
+| Can You Flare Just ONE Nostril? | 30 s | [`videos/one-nostril`](videos/one-nostril) | 1 Dec 2026 |
 
 Each folder has:
 - the finished MP4;

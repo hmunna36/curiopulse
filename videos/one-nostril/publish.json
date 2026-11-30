@@ -1,0 +1,65 @@
+{
+  "slug": "one-nostril",
+  "file": "one-nostril-short.mp4",
+  "title": "Can You Flare Just ONE Nostril? 👃",
+  "description": "Flare just one of your nostrils. Both went? Or nothing? They take orders from your breathing. Each nostril has its own doorman, but they share one bell: touch both sides, sniff, and feel both jump. It rings just before you breathe in. Dogs? Two bells. In one study, new smells went right... and the vet was ALWAYS right.\n\nOne, both or none?\n\nThe science: each nostril is opened by its own small muscle (dilator naris, the alar part of nasalis), one on each side, and those muscles work with your breathing: recordings from healthy volunteers show them switching on as people breathe in (Bruintjes et al., Eur Arch Otorhinolaryngol, 1996), and about a tenth of a second before the air starts to move (92 ± 34 ms awake: Strohl et al., Journal of Applied Physiology, 1980; about 77 ms in anaesthetised dogs, 1985). In volunteers who flared on purpose, the left and right sides worked alike, and of 22 people who came to that lab only 12 could control a flare well. Most of us can't work the two nostrils separately; dogs can (PBS NOVA; NPR). Some people do learn it, and nobody has measured how many. The dog part is one study: 30 dogs sniffed new smells with the right nostril first and switched to the left as they got used to them, but for their vet's sweat and for adrenaline they kept using the right one (Siniscalchi et al., Animal Behaviour, 2011). The doormen, the bell and the suitcases are cartoons of that, not anatomy.\n\nNext up: will your fingers flip to MIRROR? 🪞\n\nSubscribe for a new strange question every day.\n\n#Shorts #Science #HumanBody #Nose #Dogs #FunFacts #FaceTest",
+  "look": "cine",
+  "length": {
+    "arm": "tight",
+    "min": 25,
+    "max": 30,
+    "slot": "2026-12-01T11:30:00+05:30"
+  },
+  "subscribe": {
+    "arm": "none",
+    "slot": "2026-12-01T11:30:00+05:30"
+  },
+  "pinnedComment": "Next up: will your fingers flip to MIRROR? 🪞 Subscribe so you don't miss it!\nOne, both or none? 👃",
+  "tags": [
+    "can you flare one nostril",
+    "flare one nostril",
+    "flare your nostrils",
+    "nostril flare",
+    "one nostril at a time",
+    "nose test",
+    "face test",
+    "nose muscles",
+    "dilator naris",
+    "how dogs smell",
+    "dog nose facts",
+    "body test",
+    "human body facts",
+    "science facts",
+    "fun facts",
+    "curiopulse"
+  ],
+  "cover": "cover.jpg",
+  "captions": "one-nostril.srt",
+  "youtube": {
+    "publishAt": "auto",
+    "privacy": "private",
+    "categoryId": "27",
+    "language": "en",
+    "madeForKids": false,
+    "syntheticMedia": false,
+    "notifySubscribers": true,
+    "playlist": "Why Does Your Body Do That?"
+  },
+  "instagram": {
+    "publishAt": "auto",
+    "caption": "Flare just ONE nostril 👃 Both went? Or nothing? Your nostrils take orders from your breathing: touch both sides, sniff, and feel both jump. Dogs can do one at a time... and the vet is ALWAYS right 🐶 One, both or none? Follow @curio_pulse_tv for the next one: will your fingers flip to MIRROR? 🔔 #science #humanbody #nose #dogs #funfacts #reels",
+    "coverTime": null,
+    "shareToFeed": true
+  },
+  "kind": {
+    "kind": "test",
+    "sub": "face",
+    "mix": "mix-2026-11",
+    "slot": "2026-12-01T11:30:00+05:30"
+  },
+  "opening": {
+    "arm": "demo",
+    "test": "open-2026-11",
+    "slot": "2026-12-01T11:30:00+05:30"
+  }
+}

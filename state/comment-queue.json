@@ -647,8 +647,10 @@
       "title": "Can Your PINKY Bend on Its Own? 🤙",
       "publishAt": "2026-11-30T06:00:00.000Z",
       "question": "Did your pinky bend? 🤙",
-      "status": "queued",
-      "queued": "2026-11-29T19:48:04.467Z"
+      "status": "posted",
+      "queued": "2026-11-29T19:48:04.467Z",
+      "commentId": "UgwFRJkqO01ewS5Eymd4AaABAg",
+      "note": "the channel had commented already"
     },
     {
       "videoId": "eUHWUBbBQSo",
@@ -656,8 +658,10 @@
       "title": "Can You Smile With Just ONE Side? 🤠",
       "publishAt": "2026-11-30T18:00:00.000Z",
       "question": "Could you do one side? 🤠",
-      "status": "queued",
-      "queued": "2026-11-29T22:04:56.015Z"
+      "status": "posted",
+      "queued": "2026-11-29T22:04:56.015Z",
+      "commentId": "UgzKJR7eP48cM_L8q294AaABAg",
+      "note": "the channel had commented already"
     }
   ]
 }
