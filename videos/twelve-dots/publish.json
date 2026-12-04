@@ -36,20 +36,28 @@
   "cover": "cover.jpg",
   "captions": "twelve-dots.srt",
   "youtube": {
-    "publishAt": "auto",
+    "publishAt": "2026-12-05T11:30:00+05:30",
     "privacy": "private",
     "categoryId": "27",
     "language": "en",
     "madeForKids": false,
     "syntheticMedia": false,
     "notifySubscribers": true,
-    "playlist": "Your Brain Is Weird"
+    "playlist": "Your Brain Is Weird",
+    "id": "TS-apzYT_E4",
+    "url": "https://youtube.com/shorts/TS-apzYT_E4",
+    "uploaded": "2026-12-04T19:56:38.459Z",
+    "thumbnailSet": true,
+    "captionsSet": true,
+    "playlistSet": true
   },
   "instagram": {
-    "publishAt": "auto",
+    "publishAt": "2026-12-05T18:30:00+05:30",
     "caption": "Can you see all 12 black dots at once? 👀 Most people see a few... the rest vanish. Your brain fills the blur with more grid. Lose the grid and BAM: all 12 🎯 How many could you see? Follow @curio_pulse_tv for the next one: which way does your hand bend FURTHER? 🔔 #science #brain #illusion #eyes #funfacts #reels",
     "coverTime": null,
-    "shareToFeed": true
+    "shareToFeed": true,
+    "scheduledVia": "business-suite",
+    "scheduledNote": "Business Suite, Instagram only (the Facebook Page paused), cover.jpg as the cover, 5 Dec 2026 18:30 IST; read back in Content > Scheduled"
   },
   "kind": {
     "kind": "test",

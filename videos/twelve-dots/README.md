@@ -48,8 +48,8 @@ time); the rest are first takes.
 
 | Platform | Link | Release |
 |---|---|---|
-| YouTube Shorts | https://youtube.com/shorts/… | 5 Dec 2026 11:30 IST |
-| Instagram Reels | (Business Suite, Instagram only) | … |
+| YouTube Shorts | https://youtube.com/shorts/TS-apzYT_E4 | 5 Dec 2026 11:30 IST (playlist Your Brain Is Weird; cover also set in Studio's vertical slot) |
+| Instagram Reels | (Business Suite, Instagram only; the Facebook Page paused) | 5 Dec 2026 18:30 IST, cover.jpg as the cover |
 
 **Title:** Can You See All 12 DOTS at Once? 👀
 
