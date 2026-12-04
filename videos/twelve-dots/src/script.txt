@@ -1,0 +1,28 @@
+# Narration for "Can You See All 12 DOTS at Once? 👀"
+# Voice: ElevenLabs eleven_v3, Jessica (cgSgspJ2msm6clMCkdW9), stability 0 ("creative"): the channel narrator.
+# One "## <id> gap=<s>" block per take. gap = silence held BEFORE the block; the comedic timing lives
+# there, not in the take. [tags] are v3 performance directions; they are not spoken and never captioned.
+# Tight arm (25-30 s, 55-64 words): 62 words. TEST · FACE OR ILLUSION, opening CONTROL, no pill.
+# The test: twelve black dots on a grey grid (Ninio & Stevens 2000; drawn to Michael Bach's geometry); the viewer
+# tries to see all twelve at once and sees only a few. The loop: "Now count them again." -> "Can you see all twelve..."
+
+## hook gap=0.10 tempo=1.00
+[curious] Can you see all twelve black dots at once?
+
+## answer gap=0.75 tighten=0.40 tempo=1.00
+Relax. The game's rigged... by your own brain.
+
+## look gap=0.35 tempo=1.03
+Stare at one dot. Only that spot is sharp.
+
+## paint gap=0.25 tempo=1.04
+The rest is blur... so your brain fills it in with more grid.
+
+## payoff gap=0.60 tighten=0.40 tempo=1.00
+Lose the grid... and BAM. All twelve!
+
+## weird gap=0.45 tempo=1.02
+That sharp spot? About as wide as your thumb at arm's length.
+
+## button gap=0.50 tighten=0 tempo=1.00
+[mischievously] Now count them again.

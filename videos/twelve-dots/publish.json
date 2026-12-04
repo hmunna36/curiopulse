@@ -1,0 +1,65 @@
+{
+  "slug": "twelve-dots",
+  "file": "twelve-dots-short.mp4",
+  "title": "Can You See All 12 DOTS at Once? 👀",
+  "description": "Can you see all twelve black dots at once? Most people see a few, and the rest blink out. Relax: the game's rigged by your own brain. Stare at one dot: only that spot is sharp. The rest is blur, so your brain fills it in with more grid. Lose the grid... and all twelve show up. That sharp spot? About as wide as your thumb at arm's length.\n\nHow many could you see?\n\nThe science: this is Ninio's extinction illusion (Jacques Ninio and Kent Stevens, Perception, 2000), drawn here to Michael Bach's version (\"Vanishing Dots\", michaelbach.de): grey lines on white, black dots where the lines cross. Hold your gaze and only the dots near where you look stay visible; elsewhere the grey alleys look unbroken, \"as though they had been completed by a filling-in process\". The leading explanation: only the middle of your vision is sharp (about 2 degrees across, roughly your thumb's width at arm's length: O'Shea, Perception, 1991), and off to the side a small black dot on a grey crossing blurs into the crossing, so your brain guesses \"more of the same\" (Susana Martinez-Conde in Popular Science; The Verge, quoted by Discover, 2016). Bach adds that this cannot be the whole story. Take the grid away (here, a coat of grey paint) and there is nothing left to fill in: the dots show (Bach's demo; Ninio and Stevens saw the same dots when they sat between the crossings). The goat, the bear and the painter brain are cartoons, not anatomy.\n\nNext up: which way does your hand bend FURTHER? ✋\n\nSubscribe for a new strange question every day.\n\n#Shorts #Science #Illusion #Brain #Eyes #OpticalIllusion #FunFacts",
+  "look": "cine",
+  "length": {
+    "arm": "tight",
+    "min": 25,
+    "max": 30,
+    "slot": "2026-12-05T11:30:00+05:30"
+  },
+  "subscribe": {
+    "arm": "none",
+    "slot": "2026-12-05T11:30:00+05:30"
+  },
+  "pinnedComment": "Next up: which way does your hand bend FURTHER? ✋ Subscribe so you don't miss it!\nHow many could you see? 👀",
+  "tags": [
+    "can you see all 12 dots",
+    "12 dots illusion",
+    "12 black dots",
+    "ninio extinction illusion",
+    "vanishing dots illusion",
+    "optical illusion",
+    "brain test",
+    "eye test",
+    "peripheral vision",
+    "fovea",
+    "why cant i see all the dots",
+    "visual illusion explained",
+    "brain facts",
+    "science facts",
+    "fun facts",
+    "curiopulse"
+  ],
+  "cover": "cover.jpg",
+  "captions": "twelve-dots.srt",
+  "youtube": {
+    "publishAt": "auto",
+    "privacy": "private",
+    "categoryId": "27",
+    "language": "en",
+    "madeForKids": false,
+    "syntheticMedia": false,
+    "notifySubscribers": true,
+    "playlist": "Your Brain Is Weird"
+  },
+  "instagram": {
+    "publishAt": "auto",
+    "caption": "Can you see all 12 black dots at once? 👀 Most people see a few... the rest vanish. Your brain fills the blur with more grid. Lose the grid and BAM: all 12 🎯 How many could you see? Follow @curio_pulse_tv for the next one: which way does your hand bend FURTHER? 🔔 #science #brain #illusion #eyes #funfacts #reels",
+    "coverTime": null,
+    "shareToFeed": true
+  },
+  "kind": {
+    "kind": "test",
+    "sub": "face",
+    "mix": "mix-2026-11",
+    "slot": "2026-12-05T11:30:00+05:30"
+  },
+  "opening": {
+    "arm": "control",
+    "test": "open-2026-11",
+    "slot": "2026-12-05T11:30:00+05:30"
+  }
+}

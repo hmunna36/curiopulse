@@ -647,8 +647,10 @@
       "title": "Can You Flare Just ONE Nostril? 👃",
       "publishAt": "2026-12-01T06:00:00.000Z",
       "question": "One, both or none? 👃",
-      "status": "queued",
-      "queued": "2026-11-30T20:01:37.197Z"
+      "status": "posted",
+      "queued": "2026-11-30T20:01:37.197Z",
+      "commentId": "UgxjrRRqOIhGER9cn9p4AaABAg",
+      "note": "the channel had commented already"
     },
     {
       "videoId": "Gaqv_BV2_0I",
@@ -656,8 +658,10 @@
       "title": "Can Your Fingers MARCH in Step? 🥁",
       "publishAt": "2026-12-01T18:00:00.000Z",
       "question": "March or dance? 🥁",
-      "status": "queued",
-      "queued": "2026-11-30T22:53:44.006Z"
+      "status": "posted",
+      "queued": "2026-11-30T22:53:44.006Z",
+      "commentId": "UgzyN2HyZIqd5k1L8RV4AaABAg",
+      "note": "the channel had commented already"
     }
   ]
 }

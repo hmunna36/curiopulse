@@ -128,6 +128,7 @@ YouTube [@CurioPulseExplains](https://www.youtube.com/@CurioPulseExplains) · In
 | Can You Smile With Just ONE Side? | 29 s | [`videos/one-side-smile`](videos/one-side-smile) | [30 Nov 2026](https://youtube.com/shorts/eUHWUBbBQSo) |
 | Can You Flare Just ONE Nostril? | 30 s | [`videos/one-nostril`](videos/one-nostril) | [1 Dec 2026](https://youtube.com/shorts/FGtu2f29H88) |
 | Can Your Fingers MARCH in Step? | 28 s | [`videos/finger-march`](videos/finger-march) | [1 Dec 2026](https://youtube.com/shorts/Gaqv_BV2_0I) |
+| Can You See All 12 DOTS at Once? | 26 s | [`videos/twelve-dots`](videos/twelve-dots) | 5 Dec 2026 (scheduled) |
 
 Each folder has:
 - the finished MP4;
