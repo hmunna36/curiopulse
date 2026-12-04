@@ -116,6 +116,7 @@
 | `one-side-smile`: "Can You Smile With Just ONE Side? 🤠" | 28.6 s (tight arm; no pill; TEST · FACE OR ILLUSION; opening CONTROL) | https://youtube.com/shorts/eUHWUBbBQSo · 30 Nov 2026 23:30 IST | Business Suite, Instagram only, 2 Dec 2026 18:30 IST (cover.jpg as the cover; the Facebook Page paused) |
 | `one-nostril`: "Can You Flare Just ONE Nostril? 👃" | 29.7 s (tight arm; no pill; TEST · FACE OR ILLUSION; opening DEMO) | https://youtube.com/shorts/FGtu2f29H88 · 1 Dec 2026 11:30 IST | Business Suite, Instagram only, 2 Dec 2026 21:00 IST (cover.jpg as the cover; the Facebook Page paused) |
 | `finger-march`: "Can Your Fingers MARCH in Step? 🥁" | 28.0 s (tight arm; no pill; TEST · HAND) | https://youtube.com/shorts/Gaqv_BV2_0I · 1 Dec 2026 23:30 IST | Business Suite, Instagram only, 3 Dec 2026 18:30 IST (cover.jpg as the cover; the Facebook Page paused) |
+| `twelve-dots`: "Can You See All 12 DOTS at Once? 👀" | 26.3 s (tight arm; no pill; TEST · FACE OR ILLUSION; opening CONTROL) | https://youtube.com/shorts/TS-apzYT_E4 · 5 Dec 2026 11:30 IST | Business Suite, Instagram only, 5 Dec 2026 18:30 IST (cover.jpg as the cover; the Facebook Page paused) |
 
 From the first /cp Short on, releases are 23:30 IST (11:30 PM) on YouTube (user correction 2 Oct 2026: brain freeze went out at 11:30 AM by mistake) (Data API) and 18:30 IST on Instagram (scheduled in Business Suite through Chrome, because the user's Facebook account is blocked and no Meta API app can exist). Add a row
 here for every new Short, with its links.
@@ -4627,3 +4628,36 @@ rounds (qa.py 24/24 on the last seven) and three fresh viewers who read only the
 - **The coordination Reels are the hits now (Business Suite, read 1 Dec 04:28):** fist-edge-palm (one hand) 358K views in 34 h, two-beats (two hands) 65.9K in 10 h, sign-seven
   56.6K, limp-fingertip 30.9K in 31 h, stopped-clock (an illusion) 2.9K in 7.5 h. "Does your left hand write BACKWARDS?" moved up to second.
 - Voice: the takes of seven blocks plus auditions, about 1,485 characters (233,921 before, 232,436 after).
+
+**twelve-dots** (the 00:00 routine of 5 Dec 2026, 00:03-01:50 IST, for the same day's 11:30 slot; TEST · FACE OR ILLUSION, opening CONTROL;
+the face and illusion queue's fourth line: the sparks still need the owner's iPhone check, the colour test a rethink, and the "hole in your
+phone" was skipped because, as written, the tube eye and the free eye both see the phone, so no hole can open; nothing had been scheduled on
+YouTube since 1 Dec 23:30, so this took the first free slot; tight arm, 62 words -> 26.27 s; hook The Question "Can you see all twelve black
+dots at ONCE?"; answer "Relax. The game's rigged... by your own brain." at 3.64 s; "Stare at one dot. Only that spot is sharp." / "The rest
+is blur... so your brain fills it in with more grid." / "Lose the grid... and BAM. All twelve!" / "That sharp spot? About as wide as your
+thumb at arm's length." / button "Now count them again."; caption question "How many could you see?"; YouTube TS-apzYT_E4 (Your Brain Is Weird; the cover also set in Studio's vertical slot);
+Reel 5 Dec 18:30 IST. Five render rounds (qa.py 24/24 each: a fresh silent reader, then two fresh second looks, asked for the stall's sign, a real roller, a GREY PAINT can, countable rings at "All twelve!" and margins); voice 977 characters (232,436 -> 231,459). Lessons:
+- **An on-screen illusion test is a split screen with the test LOCKED OFF on top** (new): Ninio's extinction illusion drawn to Michael
+  Bach's published geometry (lum-NinioDots OTView.j: pitch 57 px, lines 8 px at 50 % white on 95 %, diagonals through every other
+  crossing, dots 12 px with a 1.25 px white rim, a dot every 4 cells) as cached images (`td_world.js`: `tdInitCard`, `tdCard` composes
+  blur / a sharp circle / painted-over rows / a grey splash / a squeegee wipe per frame, `tdPutCard` puts it above the seam), always at
+  the same screen position, no handheld, no tilt, no grain, the glow layer wiped above the seam (`tdGlowOffCard`: the world's lamps
+  bloomed through the card otherwise), the kit's particles only on the shots where the card is no longer the test. The world moves
+  below the seam (y 1190) with in-scene pushes and punch-ins. qa.py's motion check passed (4.6) from a counting finger and chasing bulbs.
+- **vcheck's cut detector sees only 3 cuts in a split-screen Short**: the card above the seam never changes, so 14 of 17 framings go
+  unseen; read the planned rhythm line instead and say so.
+- **The silent reader catches props that only make sense with the words**: the goat had no reason to be there until it held up a SEE ALL
+  12? WIN! sign; an upright roller read as "a stick with a tiny card" until it had a soaked grey sleeve, a bent wire frame and two hands
+  on the handle; a bucket read as "a grey pot" until it said GREY PAINT with paint running over the rim.
+- **Four shots in a row of one character at one size is the swipe point** (10-15 s, the brain): medium, close, wide, extreme close fixed it.
+- New world files (borrow them): `td_world.js` (the test card; the night-fair lane with a Ferris wheel and its twinkling bulbs, bunting
+  and lanterns, rebuilt from spicy-food's stall; the stall booth with red-and-cream stripes, a prize shelf and bulbs; `tdHero` at the
+  counter; the teddy bear `tdBear`; the painter brain's room `tdBrainRoom`, `tdBeret`, `tdRoller`; `tdBucket` GREY PAINT; `tdSplashPath`,
+  `tdGlob`; `tdThumb` (a POV thumbs-up); `tdCoin`), `td_cast.js` (fist-edge-palm's goat `fpGoat` and blind-spot's `erBrain`, unchanged);
+  in scenes.js `tdGoatSign` (a stall sign held up in the goat's hoof) and `tdBubble` (a guess in a thought bubble).
+- **A fresh second look catches what qa.py and my own sheets passed**: twelve 12-px dots on grey are specks at contact-sheet size, so
+  the payoff read as "nothing" until twelve rings popped in one by one (a count) and held through "All twelve!"; a goat's ear 15 px
+  from the edge passed my eye but not the reader's 60 px rule. Two looks, five rounds, all inside two hours.
+- **The pinky-bend Reel is the channel's biggest Instagram hit since the nostril**: 449K reached, 676K views in 3.5 days (read 5 Dec
+  00:15). Its kin (pinky to thumb alone, the ring-and-pinky drumroll) moved up the hand Queue behind the promised wrist bend.
+- **YouTube had nothing scheduled from 1 Dec 23:30 to 5 Dec 11:30** (no Short was made on 2-4 Dec); this run took the first free slot.
