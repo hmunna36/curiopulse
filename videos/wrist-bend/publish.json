@@ -1,0 +1,65 @@
+{
+  "slug": "wrist-bend",
+  "file": "wrist-bend-short.mp4",
+  "title": "Which Way Does Your Hand Bend FURTHER? ✋",
+  "description": "Keep your arm still. Tip your hand toward your pinky... now toward your THUMB. Stuck already? You hit a bony doorstop. Feel the bump on the thumb side of your wrist: a wrist bone slams into it. On the pinky side, the bone stops short and there's only a cushion, so there's tons of room. Now swing your hand diagonally, like throwing a dart. So smooth: your wrist's favorite move. Stone tools might have shaped it.\n\nWhich side won?\n\nThe science: tipping the hand toward the thumb (radial deviation) is blocked when the wrist's thumb-side bones, the scaphoid's knob, meet the end of the radius, the styloid process you can feel on the thumb side of your wrist (Kenhub, \"Wrist joint\"; the kinesiology chapter \"Structure and Function of the Wrist\"). The ulna, the forearm's pinky-side bone, does not touch the wrist bones directly: a pad of cartilage, the triangular fibrocartilage, fills the gap, and that space lets the hand tip about twice as far toward the pinky (ulnar deviation) (same sources; Wolfe et al., J Hand Surg Am, 2006). How far each side goes varies from person to person. The wrist's biggest everyday swing is diagonal, from back-and-thumb-side to forward-and-pinky-side: the \"dart-thrower's motion\" (Crisco et al., J Bone Joint Surg Am, 2011), the path of hammering, throwing and pouring (Brigstocke et al., J Hand Surg Eur, 2014). Some scientists think tool use shaped it (Wolfe et al. 2006 propose it; Williams, Gordon & Richmond, J Hum Evol, 2014, saw stone knappers use that arc): an idea, not a settled fact. The doorstop, the cushion, the raccoon and the cave painting are cartoons; the bones are simplified.\n\nNext up: can your PINKY touch your thumb alone? 🤙\n\nSubscribe for a new strange question every day.\n\n#Shorts #Science #HumanBody #Hands #Wrist #FunFacts",
+  "look": "cine",
+  "length": {
+    "arm": "tight",
+    "min": 25,
+    "max": 30,
+    "slot": "2026-12-06T11:30:00+05:30"
+  },
+  "subscribe": {
+    "arm": "none",
+    "slot": "2026-12-06T11:30:00+05:30"
+  },
+  "pinnedComment": "Next up: can your PINKY touch your thumb alone? 🤙 Subscribe so you don't miss it!\nWhich side won? ✋",
+  "tags": [
+    "wrist test",
+    "which way does your hand bend",
+    "wrist bend test",
+    "radial deviation",
+    "ulnar deviation",
+    "wrist range of motion",
+    "hand bends further pinky side",
+    "wrist bones",
+    "dart throwers motion",
+    "hand test",
+    "body test",
+    "can you do this with your hand",
+    "human body facts",
+    "anatomy facts",
+    "science facts",
+    "fun facts",
+    "curiopulse"
+  ],
+  "cover": "cover.jpg",
+  "captions": "wrist-bend.srt",
+  "youtube": {
+    "publishAt": "auto",
+    "privacy": "private",
+    "categoryId": "27",
+    "language": "en",
+    "madeForKids": false,
+    "syntheticMedia": false,
+    "notifySubscribers": true,
+    "playlist": "Why Does Your Body Do That?"
+  },
+  "instagram": {
+    "publishAt": "auto",
+    "caption": "Tip your hand toward your pinky... now your THUMB ✋ Stuck already? You hit a bony DOORSTOP: the end of your forearm bone. Pinky side? That bone stops short, with a cushion. Tons of room. Now swing it diagonally, like throwing a dart. SO smooth 🎯 Which side won? Follow @curio_pulse_tv for the next one: can your PINKY touch your thumb alone? 🔔 #science #humanbody #hands #wrist #funfacts #reels",
+    "coverTime": 2.8,
+    "shareToFeed": true
+  },
+  "kind": {
+    "kind": "test",
+    "sub": "hand",
+    "mix": "mix-2026-11",
+    "slot": "2026-12-06T11:30:00+05:30"
+  },
+  "opening": {
+    "arm": "none",
+    "slot": "2026-12-06T11:30:00+05:30"
+  }
+}

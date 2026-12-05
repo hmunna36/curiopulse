@@ -658,8 +658,10 @@
       "title": "Can You See All 12 DOTS at Once? 👀",
       "publishAt": "2026-12-05T06:00:00.000Z",
       "question": "How many could you see? 👀",
-      "status": "queued",
-      "queued": "2026-12-04T19:56:48.284Z"
+      "status": "posted",
+      "queued": "2026-12-04T19:56:48.284Z",
+      "commentId": "UgyVfa_FNAAXhXagcEl4AaABAg",
+      "note": "the channel had commented already"
     }
   ]
 }

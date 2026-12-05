@@ -1,0 +1,22 @@
+voice.py: account 1: free plan (no commercial licence), skipped
+voice.py: account 3: free plan (no commercial licence), skipped
+  synthesized hook (46 chars)
+  synthesized answer (39 chars)
+  synthesized bump (54 chars)
+  synthesized pinky (53 chars)
+  synthesized dart (48 chars)
+  synthesized smooth (48 chars)
+  synthesized tools (33 chars)
+  synthesized button (29 chars)
+ElevenLabs characters spent this run: 350
+block      start    end  wpm  rms   f0  cut
+hook        0.06   2.94  187 -20.5  174 0.76
+answer      3.39   6.95  118 -17.4  203 0.32
+bump        7.35  11.52  144 -21.2  168 0.42
+pinky      11.92  15.56  165 -19.4  172 0.49
+dart       16.01  19.03  159 -18.5  187 0.47
+smooth     19.63  23.54   92 -21.1  172 0.00
+tools      23.94  25.73  201 -19.4  211 0.00
+button     26.18  28.20  149 -19.4  178 0.11
+narration 28.19s, 61 words, events: excited@19.63
+EXIT 0
