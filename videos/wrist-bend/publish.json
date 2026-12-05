@@ -37,20 +37,29 @@
   "cover": "cover.jpg",
   "captions": "wrist-bend.srt",
   "youtube": {
-    "publishAt": "auto",
+    "publishAt": "2026-12-06T11:30:00+05:30",
     "privacy": "private",
     "categoryId": "27",
     "language": "en",
     "madeForKids": false,
     "syntheticMedia": false,
     "notifySubscribers": true,
-    "playlist": "Why Does Your Body Do That?"
+    "playlist": "Why Does Your Body Do That?",
+    "id": "ymgGzBMgZEk",
+    "url": "https://youtube.com/shorts/ymgGzBMgZEk",
+    "uploaded": "2026-12-05T19:03:24.704Z",
+    "thumbnailSet": true,
+    "captionsSet": true,
+    "playlistSet": true
   },
   "instagram": {
-    "publishAt": "auto",
+    "publishAt": "2026-12-06T18:30:00+05:30",
     "caption": "Tip your hand toward your pinky... now your THUMB ✋ Stuck already? You hit a bony DOORSTOP: the end of your forearm bone. Pinky side? That bone stops short, with a cushion. Tons of room. Now swing it diagonally, like throwing a dart. SO smooth 🎯 Which side won? Follow @curio_pulse_tv for the next one: can your PINKY touch your thumb alone? 🔔 #science #humanbody #hands #wrist #funfacts #reels",
     "coverTime": 2.8,
-    "shareToFeed": true
+    "shareToFeed": true,
+    "scheduledVia": "business-suite",
+    "coverSet": true,
+    "postTo": "curio_pulse_tv only (the Facebook Page is paused)"
   },
   "kind": {
     "kind": "test",

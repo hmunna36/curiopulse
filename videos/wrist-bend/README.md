@@ -55,8 +55,8 @@ Directed in [`src/script.txt`](src/script.txt), one take per block. The joke tim
 
 | Platform | Link | Release |
 |---|---|---|
-| YouTube Shorts | (filled in after the upload) | 5 Dec 2026 23:30 IST |
-| Instagram Reels | Business Suite, Instagram only (the Facebook Page is paused) | 6 Dec 2026 18:30 IST |
+| YouTube Shorts | https://youtube.com/shorts/ymgGzBMgZEk (playlist Why Does Your Body Do That?; cover also set in Studio's vertical slot) | 6 Dec 2026 11:30 IST |
+| Instagram Reels | scheduled in Business Suite, Instagram only (the Facebook Page is paused), cover set; listed in Content → Scheduled | 6 Dec 2026 18:30 IST |
 
 **Title:** Which Way Does Your Hand Bend FURTHER? ✋
 
