@@ -404,6 +404,12 @@ class Timeline:
         cues = {k: v for k, v in cues.items() if k not in ("sub_in", "sub_tap", "sub_out")}
         if sub == "pill":
             cues.update(pill_cues(dur))
+        # no caption crosses a cut inside a shot either: captions() only knows the SHOTS bounds, so a chunk still up at a
+        # cut_<name> cue ends there (wrist-bend, 6 Dec 2026: "smooth." ran 0.5 s past cut_ten)
+        for c in caps:
+            for k, v in cues.items():
+                if k.startswith("cut_") and isinstance(v, (int, float)) and c["start"] + 0.05 < v < c["end"]:
+                    c["end"] = round(v, 3)
         n = int(dur * self.sr)
         voice = np.pad(self.audio, (0, max(0, n - len(self.audio))))[:n]
         sf.write(f"{self.work}/voice.wav", voice, self.sr, subtype="FLOAT")

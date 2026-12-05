@@ -117,6 +117,7 @@
 | `one-nostril`: "Can You Flare Just ONE Nostril? 👃" | 29.7 s (tight arm; no pill; TEST · FACE OR ILLUSION; opening DEMO) | https://youtube.com/shorts/FGtu2f29H88 · 1 Dec 2026 11:30 IST | Business Suite, Instagram only, 2 Dec 2026 21:00 IST (cover.jpg as the cover; the Facebook Page paused) |
 | `finger-march`: "Can Your Fingers MARCH in Step? 🥁" | 28.0 s (tight arm; no pill; TEST · HAND) | https://youtube.com/shorts/Gaqv_BV2_0I · 1 Dec 2026 23:30 IST | Business Suite, Instagram only, 3 Dec 2026 18:30 IST (cover.jpg as the cover; the Facebook Page paused) |
 | `twelve-dots`: "Can You See All 12 DOTS at Once? 👀" | 26.3 s (tight arm; no pill; TEST · FACE OR ILLUSION; opening CONTROL) | https://youtube.com/shorts/TS-apzYT_E4 · 5 Dec 2026 11:30 IST | Business Suite, Instagram only, 5 Dec 2026 18:30 IST (cover.jpg as the cover; the Facebook Page paused) |
+| `wrist-bend`: "Which Way Does Your Hand Bend FURTHER? ✋" | 28.6 s (tight arm; no pill; TEST · HAND) | https://youtube.com/shorts/ymgGzBMgZEk · 6 Dec 2026 11:30 IST | Business Suite, Instagram only, cover set, 6 Dec 2026 18:30 IST |
 
 From the first /cp Short on, releases are 23:30 IST (11:30 PM) on YouTube (user correction 2 Oct 2026: brain freeze went out at 11:30 AM by mistake) (Data API) and 18:30 IST on Instagram (scheduled in Business Suite through Chrome, because the user's Facebook account is blocked and no Meta API app can exist). Add a row
 here for every new Short, with its links.
@@ -4661,3 +4662,53 @@ Reel 5 Dec 18:30 IST. Five render rounds (qa.py 24/24 each: a fresh silent reade
 - **The pinky-bend Reel is the channel's biggest Instagram hit since the nostril**: 449K reached, 676K views in 3.5 days (read 5 Dec
   00:15). Its kin (pinky to thumb alone, the ring-and-pinky drumroll) moved up the hand Queue behind the promised wrist bend.
 - **YouTube had nothing scheduled from 1 Dec 23:30 to 5 Dec 11:30** (no Short was made on 2-4 Dec); this run took the first free slot.
+
+**wrist-bend** (the 02:00 second-Short routine of 5 Dec 2026, 02:05-03:20 IST, for the same day's 23:30 slot, cut off by the usage limit
+before its last pass; finished and shipped by the 00:00 run of 6 Dec 2026 for 6 Dec 11:30 IST; TEST · HAND, the hand
+queue's first line, promised by twelve-dots' Next-up; tight arm, 61 words -> 28.57 s, 12 bars at 100.8 BPM; hook The Direct Address as the
+test: "Tip your hand to your pinky... now your THUMB." (frame 0: his left hand up beside his face, already tipped to the pinky side, a green
+wedge and PINKY; the thumb side stops short at 2.66 s: a red wedge, a stop bar, THUMB, a knock); answer "Stuck already? You hit a bony
+DOORSTOP." at 3.42 s (the raccoon judge holds up 3/10; the flash-forward of the bullseye at 4.22 s; his hand turns to glass where it stands:
+the forearm's two bones, the wrist bones; the thumb side's knob, ARM BONE, and the BONK just after the word, a hitstop); "Feel that
+thumb-side bump? A wrist bone slams into it." (his other fingertip on the bump; the cut in on the contact); "Pinky side? The bone there
+stops short. Tons of room." (the short bone glows, a pink CUSHION squishes; 7/10); the second test "Now swing it diagonally... like
+throwing a dart." (the dartboard's view, the held shot 2.73 s, the raccoon hides behind a "?" card, full silence) / "SO smooth." (THUNK,
+BULLSEYE!, the biggest hit) / "Your wrist's favorite move." (10/10 and confetti, a gold DART THROW path); "Stone tools might have shaped
+it." (a cave wall: a painted hunter flicks a stone along the same gold arc, MAYBE?, the mammoth turns round and toots); button "Thumb side?
+Still a doorstop." (BONK, a DOORSTOP stamp, back to frame 0). Kenhub + a kinesiology chapter (the radial styloid blocks radial deviation;
+the ulnocarpal space gives about twice the ulnar range), Wolfe 2006 (the TFCC), Crisco 2011 + Brigstocke 2014 (the dart-thrower's path),
+Wolfe 2006 + Williams 2014 (the tool idea, said as "might"); the apes-not-monkeys story was dropped (Orr 2023 found no link); no range
+numbers said. Caption question "Which side won?"; YouTube ymgGzBMgZEk (Why Does Your Body Do That?; the cover also set in Studio's vertical slot); Instagram 6 Dec 18:30 (Business Suite, Instagram only, cover set). Four render rounds (qa.py 24/24 each) with a
+fresh silent reader after round 1 and a fresh second look after round 3; round 4 moved THUMB and the DOORSTOP stamp off his head
+and ended "smooth." at the cut. Lessons:
+- **World (borrow it): `wb_world.js`:** a wrist that TIPS SIDEWAYS (`wbProj(V, d, th)`: d > 0 toward the thumb, th the bend; `wbDraw`,
+  `wbGlass`, `wbJointOutline`), the bones inside the glass (`wbBones`: radius with the styloid knob that glows, the short ulna, a pink
+  TFCC cushion that squishes with the tip, the carpals as pebbles that move with the hand, faint metacarpals), the range gauge (`wbWedge`
+  behind the hand, `wbArc` / `wbArcPts`, `wbStopBar`, `wbEndLabel` THUMB / PINKY), `wbPokeGeo` / `wbPokeDraw` (his other hand's
+  fingertip on a point of the 3D arm), `wbDartItem` (a 3D dart in the pinch, depth-sorted), `wbDart2D`, `wbBoard` (a full dartboard),
+  `wbBoardRim` (the board's own rim and numbers round the frame: the dartboard's view), `wbCave` (a cave wall in torchlight: hand
+  stencils, a painted hunter, a painted mammoth that turns), `wbStamp`, `wbDoorstopIcon`. pb_world.js's raccoon got score cards
+  (`arms: 'card'`, numbers drawn as "N / 10", `cardLow` to hide behind it) and a 'peek'.
+- **A range test needs a gauge, labelled:** two thin arcs above the hand read as "waving hello" to a silent reader, who then thought the
+  hand bends BACK. Filled wedges from the wrist to the fingertip's path (green the pinky side, red the thumb side) with PINKY / THUMB
+  pills at their ends, a dashed upright line, read as "how far each way" at once.
+- **Score cards need "/ 10":** a bare "3" read as a dart score or nothing; "3 / 10", "7 / 10", "10 / 10" read as a judge.
+- **A hand held beside the face crosses the face when it tips toward the thumb** (palm to camera, the thumb points at his face): the
+  wrist went lower and further out (PB.WR [704, 1306]), the 3D forearm shorter (BWK.L 13.5) so it ends at the elbow on the table, and
+  he leans his head away at the stop.
+- **Close shots and the edges:** at zoom 2+ the raccoon's tail and the sign's last letters peeked in at the frame's edge on frame 0;
+  skip the raccoon above zoom 1.95 and keep set dressing with lettering out of the close framings; keep his face either whole or out.
+- **The flash-forward runs on in time:** its window showed the shot after the later one (the raccoon's 10) because 0.6 s from the chosen
+  moment crossed a cut; choose the later moment so that it plus 0.6 s stays inside one shot.
+- **Paws over eyes read as sunglasses** at contact-sheet size; hiding behind its card with the eyes over the top reads.
+- **A painted mammoth needs its hump, hair, ear, curled trunk and tusk**, or it is a table with legs.
+- Voice: eight takes, 350 characters plus two auditions of the excited line (96): about 446 (231,459 before).
+- **A label pinned above a point can land on his face when the camera moves in:** THUMB sat above the red arc's end, which is beside
+  his head in the two-shots; `wbEndLabel` now takes `o.avoid` (his head on screen, `wbHeadAt(R)`), `o.clear` (another label's box) and
+  `o.near` (px to keep above the point, so the stop bar painted on top never crosses it). Place every screen-space stamp after
+  checking his head and the watermark in the closest framing it appears in.
+- **A cut cue inside a shot does not end a caption:** `T.captions` clips chunks only at SHOTS bounds, so "smooth." ran 0.5 s past
+  cut_ten; since 6 Dec 2026 the template's `T.write` (template/src/timeline_lib.py) ends every chunk at every `cut_*` cue.
+- **A foreground layer can cover a label that moves:** the answer shot's `leaves-tr` sat over THUMB and PINKY once they moved up;
+  when a label moves, check the shot's `CAMERA["fg"]` too (here: `grass-bl`).
+- **A stamp that grows as it fades balloons over everything near it:** `wbStamp(..., fade)` exits with a plain fade.
