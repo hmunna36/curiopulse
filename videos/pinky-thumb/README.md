@@ -35,8 +35,8 @@ Directed in [`src/script.txt`](src/script.txt), one take per block. The joke tim
 
 | Platform | Link | Release |
 |---|---|---|
-| YouTube Shorts | https://youtube.com/shorts/… | 7 Dec 2026 23:30 IST |
-| Instagram Reels | (Business Suite) | … 18:30 or 21:00 IST |
+| YouTube Shorts | https://youtube.com/shorts/fn1WE7KBz7U | 7 Dec 2026 23:30 IST (scheduled; thumbnail, captions, playlist set; cover also in Studio's vertical slot) |
+| Instagram Reels | @curio_pulse_tv (Business Suite, Instagram only, cover set; the Facebook Page paused) | 8 Dec 2026 18:30 IST (scheduled) |
 
 **Title:** Can Your PINKY Touch Your Thumb ALONE? 🤙
 

@@ -1,17 +1,6 @@
 {
   "posts": [
     {
-      "videoId": "SUxhufpS8so",
-      "slug": "sun-8-minutes",
-      "title": "What If the Sun VANISHED Right Now? ☀️",
-      "publishAt": "2026-11-01T06:00:00.000Z",
-      "question": "🌌 Bonus: if you spot the Andromeda galaxy on a dark night, that light left it 2.5 million years ago, long before our species existed.\nPanic or keep sunbathing? ☀️",
-      "status": "posted",
-      "queued": "2026-10-29T05:43:16.801Z",
-      "commentId": "Ugw5cDUzp35eITFQT9d4AaABAg",
-      "note": "the channel had commented already"
-    },
-    {
       "videoId": "JAVcSxxWldY",
       "slug": "tongue-twister",
       "title": "Can You Say MIT's HARDEST Tongue Twister? 👅",
@@ -660,6 +649,15 @@
       "question": "Could you flip him? 🌀",
       "status": "queued",
       "queued": "2026-12-06T19:33:53.553Z"
+    },
+    {
+      "videoId": "fn1WE7KBz7U",
+      "slug": "pinky-thumb",
+      "title": "Can Your PINKY Touch Your Thumb ALONE? 🤙",
+      "publishAt": "2026-12-07T18:00:00.000Z",
+      "question": "Did your ring finger bend? 🤙",
+      "status": "queued",
+      "queued": "2026-12-06T22:10:12.897Z"
     }
   ]
 }

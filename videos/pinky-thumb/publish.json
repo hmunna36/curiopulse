@@ -37,20 +37,29 @@
   "cover": "cover.jpg",
   "captions": "pinky-thumb.srt",
   "youtube": {
-    "publishAt": "auto",
+    "publishAt": "2026-12-07T23:30:00+05:30",
     "privacy": "private",
     "categoryId": "27",
     "language": "en",
     "madeForKids": false,
     "syntheticMedia": false,
     "notifySubscribers": true,
-    "playlist": "Why Does Your Body Do That?"
+    "playlist": "Why Does Your Body Do That?",
+    "id": "fn1WE7KBz7U",
+    "url": "https://youtube.com/shorts/fn1WE7KBz7U",
+    "uploaded": "2026-12-06T22:10:03.220Z",
+    "thumbnailSet": true,
+    "captionsSet": true,
+    "playlistSet": true
   },
   "instagram": {
-    "publishAt": "auto",
+    "publishAt": "2026-12-08T18:30:00+05:30",
     "caption": "Touch your pinky to your thumb. Keep three fingers STRAIGHT 🤙 Ring finger bowing too? It's in a three-legged race with your pinky: one muscle pulls both their cords. Now squeeze HARD and look at your palm's edge. See it CRINKLE? That's a muscle that only moves skin 😳 Did your ring finger bend? Follow @curio_pulse_tv for the next one: can your RING and pinky do a drumroll? 🔔 #science #humanbody #hands #fingers #funfacts #reels",
     "coverTime": 2.2,
-    "shareToFeed": true
+    "shareToFeed": true,
+    "scheduledVia": "business-suite",
+    "coverSet": true,
+    "postTo": "curio_pulse_tv only (the Facebook Page is paused)"
   },
   "kind": {
     "kind": "test",
