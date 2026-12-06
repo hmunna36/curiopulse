@@ -658,8 +658,10 @@
       "title": "Which Way Does Your Hand Bend FURTHER? ✋",
       "publishAt": "2026-12-06T06:00:00.000Z",
       "question": "Which side won? ✋",
-      "status": "queued",
-      "queued": "2026-12-05T19:03:33.959Z"
+      "status": "posted",
+      "queued": "2026-12-05T19:03:33.959Z",
+      "commentId": "UgwrAh_KYITK_-Aayeh4AaABAg",
+      "note": "the channel had commented already"
     }
   ]
 }

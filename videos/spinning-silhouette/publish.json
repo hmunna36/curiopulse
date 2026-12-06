@@ -1,0 +1,65 @@
+{
+  "slug": "spinning-silhouette",
+  "file": "spinning-silhouette-short.mp4",
+  "title": "Can You Make Him Spin the OTHER Way? 🌀",
+  "description": "Make him spin the other way. Just with your eyes. Stuck? Plot twist: he's already spinning both ways. A shadow has no front: see his face, and he turns one way; see his back, and he turns the other. Same shadow. Your brain bets you're looking DOWN on him, so that's the way most people see first. A left-brain, right-brain test? Total myth. Now picture yourself lying UNDER him...\n\nCould you flip him?\n\nThe science: this is the silhouette illusion, best known as Nobuyuki Kayahara's spinning dancer (2003). A silhouette has no shading and nothing in front of anything else, so the same flat shadow fits two 3D figures: one facing you and turning one way, one facing away and turning the other (the kinetic depth effect; Troje & McAdam, \"The viewing-from-above bias and the silhouette illusion\", i-Perception, 2010). Kayahara's camera was about 7 degrees above or below the dancer, and the picture cannot tell which; the visual system prefers the view from above, which is why more people see her go clockwise (their lab numbers predict about 58 % for her camera angle; an online poll found 66 %). Their 24 viewers flipped about 3.7 times a minute while watching. The left-brain/right-brain reading that went round the internet has no evidence behind it (Troje & McAdam 2010; Steven Novella, NeuroLogica, 2010; \"Myth about popular optical illusion debunked\", ScienceDaily, 2010). Our hiker is our own 3D model drawn as a flat silhouette, 7 degrees from above, so he really does turn both ways; the coloured versions are its two 3D readings. The goat is a cartoon. Picturing yourself below him is a trick that works for some people, not a guarantee.\n\nNext up: can your PINKY touch your thumb alone? 🤏\n\nSubscribe for a new strange question every day.\n\n#Shorts #Science #Illusion #OpticalIllusion #SpinningDancer #Brain #FunFacts",
+  "look": "cine",
+  "length": {
+    "arm": "tight",
+    "min": 25,
+    "max": 30,
+    "slot": "2026-12-07T11:30:00+05:30"
+  },
+  "subscribe": {
+    "arm": "none",
+    "slot": "2026-12-07T11:30:00+05:30"
+  },
+  "pinnedComment": "Next up: can your PINKY touch your thumb alone? 🤏 Subscribe so you don't miss it!\nCould you flip him? 🌀",
+  "tags": [
+    "spinning dancer illusion",
+    "which way is he spinning",
+    "spinning silhouette",
+    "can you flip the spinning dancer",
+    "clockwise or counterclockwise",
+    "optical illusion",
+    "brain test",
+    "left brain right brain myth",
+    "silhouette illusion",
+    "kinetic depth effect",
+    "viewing from above bias",
+    "visual illusion explained",
+    "brain facts",
+    "science facts",
+    "fun facts",
+    "curiopulse"
+  ],
+  "cover": "cover.jpg",
+  "captions": "spinning-silhouette.srt",
+  "youtube": {
+    "publishAt": "auto",
+    "privacy": "private",
+    "categoryId": "27",
+    "language": "en",
+    "madeForKids": false,
+    "syntheticMedia": false,
+    "notifySubscribers": true,
+    "playlist": "Your Brain Is Weird"
+  },
+  "instagram": {
+    "publishAt": "auto",
+    "caption": "Make him spin the other way 🌀 Just with your eyes. Stuck? He's ALREADY spinning both ways: a shadow has no front, so your brain picks one, and it bets you're looking DOWN on him. A left-brain, right-brain test? Total myth. Now picture yourself lying UNDER him... Could you flip him? Follow @curio_pulse_tv for the next one: can your PINKY touch your thumb alone? 🔔 #science #illusion #opticalillusion #brain #funfacts #reels",
+    "coverTime": null,
+    "shareToFeed": true
+  },
+  "kind": {
+    "kind": "test",
+    "sub": "face",
+    "mix": "mix-2026-11",
+    "slot": "2026-12-07T11:30:00+05:30"
+  },
+  "opening": {
+    "arm": "demo",
+    "test": "open-2026-11",
+    "slot": "2026-12-07T11:30:00+05:30"
+  }
+}

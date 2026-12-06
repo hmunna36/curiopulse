@@ -1,0 +1,26 @@
+voice.py: account 1: free plan (no commercial licence), skipped
+voice.py: account 3: free plan (no commercial licence), skipped
+  synthesized hook (49 chars)
+  synthesized stuck (6 chars)
+  synthesized answer (46 chars)
+  synthesized picked (43 chars)
+  synthesized face (32 chars)
+  synthesized back (23 chars)
+  synthesized same (12 chars)
+  synthesized payoff (43 chars)
+  synthesized weird (41 chars)
+  synthesized button (53 chars)
+ElevenLabs characters spent this run: 348
+block      start    end  wpm  rms   f0  cut
+hook        0.10   3.43  180 -20.2  170 0.19
+stuck       3.88   4.38  121 -18.9  194 0.00
+answer      4.78   8.58  110 -19.4  180 0.00
+picked      8.88  11.43  212 -20.5  175 0.55
+face       11.68  14.26  163 -20.7  214 0.17
+back       14.51  16.67  139 -19.7  178 0.00
+same       16.97  17.88  133 -19.6  169 0.00
+payoff     18.43  22.20  127 -19.8  170 0.00
+weird      22.60  25.39  150 -19.2  198 0.00
+button     25.80  29.16  107 -21.1  158 0.00
+narration 29.16s, 62 words, events: mischievously@25.80
+EXIT 0
