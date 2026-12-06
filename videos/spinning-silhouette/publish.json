@@ -36,20 +36,29 @@
   "cover": "cover.jpg",
   "captions": "spinning-silhouette.srt",
   "youtube": {
-    "publishAt": "auto",
+    "publishAt": "2026-12-07T11:30:00+05:30",
     "privacy": "private",
     "categoryId": "27",
     "language": "en",
     "madeForKids": false,
     "syntheticMedia": false,
     "notifySubscribers": true,
-    "playlist": "Your Brain Is Weird"
+    "playlist": "Your Brain Is Weird",
+    "id": "Ug6IACojLaU",
+    "url": "https://youtube.com/shorts/Ug6IACojLaU",
+    "uploaded": "2026-12-06T19:33:44.892Z",
+    "thumbnailSet": true,
+    "captionsSet": true,
+    "playlistSet": true,
+    "studioThumbnail": "cover.jpg set in Studio (Changes saved), 7 Dec 2026"
   },
   "instagram": {
-    "publishAt": "auto",
+    "publishAt": "2026-12-07T18:30:00+05:30",
     "caption": "Make him spin the other way 🌀 Just with your eyes. Stuck? He's ALREADY spinning both ways: a shadow has no front, so your brain picks one, and it bets you're looking DOWN on him. A left-brain, right-brain test? Total myth. Now picture yourself lying UNDER him... Could you flip him? Follow @curio_pulse_tv for the next one: can your PINKY touch your thumb alone? 🔔 #science #illusion #opticalillusion #brain #funfacts #reels",
     "coverTime": null,
-    "shareToFeed": true
+    "shareToFeed": true,
+    "scheduledVia": "business-suite",
+    "scheduledNote": "Business Suite, Instagram only (the Facebook Page paused), cover.jpg as the cover, 7 Dec 2026 18:30 IST; read back in Content > Scheduled (caption as the title)"
   },
   "kind": {
     "kind": "test",

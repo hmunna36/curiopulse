@@ -130,7 +130,7 @@ YouTube [@CurioPulseExplains](https://www.youtube.com/@CurioPulseExplains) · In
 | Can Your Fingers MARCH in Step? | 28 s | [`videos/finger-march`](videos/finger-march) | [1 Dec 2026](https://youtube.com/shorts/Gaqv_BV2_0I) |
 | Can You See All 12 DOTS at Once? | 26 s | [`videos/twelve-dots`](videos/twelve-dots) | [5 Dec 2026](https://youtube.com/shorts/TS-apzYT_E4) |
 | Which Way Does Your Hand Bend FURTHER? | 29 s | [`videos/wrist-bend`](videos/wrist-bend) | [6 Dec 2026](https://youtube.com/shorts/ymgGzBMgZEk) |
-| Can You Make Him Spin the OTHER Way? | 29 s | [`videos/spinning-silhouette`](videos/spinning-silhouette) | 7 Dec 2026 |
+| Can You Make Him Spin the OTHER Way? | 29 s | [`videos/spinning-silhouette`](videos/spinning-silhouette) | [7 Dec 2026](https://youtube.com/shorts/Ug6IACojLaU) |
 
 Each folder has:
 - the finished MP4;

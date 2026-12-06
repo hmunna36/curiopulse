@@ -35,8 +35,8 @@ Directed in [`src/script.txt`](src/script.txt), one take per block. The joke tim
 
 | Platform | Link | Release |
 |---|---|---|
-| YouTube Shorts | (after upload) | 7 Dec 2026 11:30 IST |
-| Instagram Reels | (after scheduling) | 7 Dec 2026 18:30 IST (the slot `yt.mjs` writes) |
+| YouTube Shorts | https://youtube.com/shorts/Ug6IACojLaU | 7 Dec 2026 11:30 IST (playlist Your Brain Is Weird; cover also set in Studio's vertical slot) |
+| Instagram Reels | @curio_pulse_tv (scheduled in Business Suite, Instagram only, cover set) | 7 Dec 2026 18:30 IST |
 
 **Title:** Can You Make Him Spin the OTHER Way? 🌀
 
