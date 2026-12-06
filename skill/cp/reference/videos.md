@@ -4712,3 +4712,37 @@ and ended "smooth." at the cut. Lessons:
 - **A foreground layer can cover a label that moves:** the answer shot's `leaves-tr` sat over THUMB and PINKY once they moved up;
   when a label moves, check the shot's `CAMERA["fg"]` too (here: `grass-bl`).
 - **A stamp that grows as it fades balloons over everything near it:** `wbStamp(..., fade)` exits with a plain fade.
+
+**spinning-silhouette** (7 Dec 2026, the 00:00 routine, 00:03-01:20 IST, for the same day's 11:30 slot): "Can You Make Him Spin the
+OTHER Way? 🌀", the silhouette illusion (Kayahara's spinning dancer) told as a test: TEST · FACE OR ILLUSION, opening DEMO (frame 0 is
+the illusion alone, already running: his black silhouette pirouetting on a rock spire against the sun, the swinging foot ringed, FLIP /
+HIS SPIN, spoken from 0.11 s "Make him spin the other way. Just with your EYES."). Tight arm, 29.17 s, 62 words; answer "Plot
+twist... he's ALREADY spinning both ways." at 4.68 s; button "Now picture yourself lying UNDER him." into the hook. Sundown Spire above
+a pink cloud sea (summit.js); a white mountain goat as the running device (watches, flips its pick at will, eats the BRAIN TEST card,
+lies on its back to look up). Troje & McAdam 2010 (i-Perception; the viewing-from-above bias, 3.7 flips a minute), the left/right-brain
+myth stamped (ScienceDaily 2010, Novella). Caption question "Could you flip him?"; YouTube Ug6IACojLaU (Your Brain Is Weird; the cover
+also set in Studio's vertical slot); Instagram 7 Dec 18:30 (Business Suite, Instagram only, cover set). Three rounds; qa.py 24/24 final,
+the rebuild reproduced the mix bit for bit. Lessons:
+- **World (borrow it): `spin3d.js` + `summit.js`:** a figure as 3D capsules and spheres (`SP_PRIMS`), drawn by `spDraw(c, {x, y, s, th,
+  el, mir, col})`: `col: 0` is an EXACT orthographic silhouette (a capsule's outline is a round-capped line, a sphere a circle), `col: 1`
+  the coloured figure depth-sorted with a face that blinks; `mir: true` draws the other 3D reading of the same silhouette (z -> -z,
+  th -> -th, el -> -el gives the same picture, front and back swapped). `spRing` (a ring round him in his own projection, far half
+  before him, near half after, arrows running round), `spSpinIcon` (a round arrow, cw or ccw), `spFacePh(t)` (a per-shot phase that puts
+  his face, or reading B's backpack, square to the camera at t). summit.js: `smScene(V, t, o)` (sky, sun, far range, cloud sea with
+  glitter, flock, prayer flags, his spire and cairn, him, the glow-layer occluder), `smGoat` (a side-view goat: head tilt, a goat's
+  sideways pupil that looks anywhere, squint, blink, chew, roll onto its back), `smEye` (a giant eye), `smQuizCard`, `smBlinkK`.
+- **A silhouette in front of the sun washes out unless it is in the shape map and black in the glow layer:** drawn as `paint` the
+  sun's rays and bloom ran over it (dark grey); drawn as a plain prop, with the same figure drawn black into `gctx`, it stays black.
+  A big sun with rays at 1.0 blew out whole frames (the pair shot, the card): 0.42 x s radius and rays 0.3-0.45 kept the sky rich.
+- **v3 can align a short first word before its vowel:** both "See"s ("See his face?", "See his back?") held only the "s" (above the
+  speech band) in their windows, so qa.py read them at -18.8 and -1.5 dB though nothing masked them. `T.retime` could not split
+  "See his" (one burst); moving each "See" to 0.04 s before its first speech-band burst (`T.bursts`) fixed it: 24/24.
+- **Since the template ends captions at `cut_*` cues, a chunk must not run across one:** "your EYES." lost EYES to `cut_goat` (qa.py:
+  "never shows"); split chunks at every `cut_*` cue as at the SHOTS.
+- **A cut whoosh 0.2 s before a cut touches a first word that starts 0.05 s after it:** check its window against the words with
+  0.12 s of slack and keep only its top (above 4.5 kHz) when it touches one.
+- **The coloured readings need their own camera height:** at the illusion's 7 degrees a ring round him is a flat line; 16 degrees
+  (and the world's horizon flipped for reading B, seen from below) made the rings and the readings legible.
+- **A music box (his motif) in the speech band masked 18 words;** two octaves up (3.5-6.3 kHz, high-passed at 3 kHz) it turns
+  under her words; the score still stops dead 7 times.
+- Voice: ten takes, 348 characters (224,129 before; about 223,780 after).
