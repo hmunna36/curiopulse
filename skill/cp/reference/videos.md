@@ -118,6 +118,7 @@
 | `finger-march`: "Can Your Fingers MARCH in Step? 🥁" | 28.0 s (tight arm; no pill; TEST · HAND) | https://youtube.com/shorts/Gaqv_BV2_0I · 1 Dec 2026 23:30 IST | Business Suite, Instagram only, 3 Dec 2026 18:30 IST (cover.jpg as the cover; the Facebook Page paused) |
 | `twelve-dots`: "Can You See All 12 DOTS at Once? 👀" | 26.3 s (tight arm; no pill; TEST · FACE OR ILLUSION; opening CONTROL) | https://youtube.com/shorts/TS-apzYT_E4 · 5 Dec 2026 11:30 IST | Business Suite, Instagram only, 5 Dec 2026 18:30 IST (cover.jpg as the cover; the Facebook Page paused) |
 | `wrist-bend`: "Which Way Does Your Hand Bend FURTHER? ✋" | 28.6 s (tight arm; no pill; TEST · HAND) | https://youtube.com/shorts/ymgGzBMgZEk · 6 Dec 2026 11:30 IST | Business Suite, Instagram only, cover set, 6 Dec 2026 18:30 IST |
+| `pinky-thumb`: "Can Your PINKY Touch Your Thumb ALONE? 🤙" | 29.5 s (tight arm; no pill; TEST · HAND) | https://youtube.com/shorts/fn1WE7KBz7U · 7 Dec 2026 23:30 IST | Business Suite, Instagram only, cover set, 8 Dec 2026 18:30 IST |
 
 From the first /cp Short on, releases are 23:30 IST (11:30 PM) on YouTube (user correction 2 Oct 2026: brain freeze went out at 11:30 AM by mistake) (Data API) and 18:30 IST on Instagram (scheduled in Business Suite through Chrome, because the user's Facebook account is blocked and no Meta API app can exist). Add a row
 here for every new Short, with its links.
@@ -4746,3 +4747,47 @@ the rebuild reproduced the mix bit for bit. Lessons:
 - **A music box (his motif) in the speech band masked 18 words;** two octaves up (3.5-6.3 kHz, high-passed at 3 kHz) it turns
   under her words; the score still stops dead 7 times.
 - Voice: ten takes, 348 characters (224,129 before; about 223,780 after).
+
+**pinky-thumb** (the 02:00 second-Short routine of 7 Dec 2026, 02:05-03:55 IST, for the same day's 23:30 slot; TEST · HAND, the hand
+Queue's first line, promised by wrist-bend's Next-up; tight arm, 57 words -> 29.47 s, 12 bars at 97.7 BPM; hook The Question as the test:
+"Can your pinky touch your thumb... ALONE? Keep three fingers STRAIGHT." (frame 0: his left hand up beside his straining face, the pinky
+curling to the thumb, PINKY TO THUMB pointing at where they meet; the ring finger bows at 1.88 s on "ALONE?"); answer "Ring finger bowing
+too? It's in a three-legged race... with your pinky." at 4.89 s (✓ ✓ ✗ over the fingers; the flash-forward of the crinkle; a red camp
+bandana ties ring finger and pinky side by side, then the pinky drags the ring finger down: 3-LEGGED RACE); "Slowly now. ONE muscle pulls
+both their cords." (the glass hand: one striped muscle with two cords, RING + PINKY lit); the second test "Now squeeze pinky and thumb
+HARD." / the held shot (full silence, PALM EDGE, folds that grow) / "See your palm's edge... CRINKLE?" (the biggest hit); the weirdest
+fact "That's a tiny muscle... that only moves your SKIN." (palmaris brevis as a spindle in the palm's edge); button "Your pinky never goes
+anywhere... ALONE." (the raccoon's own ring finger bows; it ties its own bandana) into the hook. Häger-Ross & Schieber 2000, Lang & Schieber
+2004 (ring and little the least independent), WUSTL nerve-surgery notes + an FDP review (one belly), Elsevier/Standring 2016 + Moore &
+Rice 2017 (the palmaris brevis wrinkles the hypothenar skin on opposition); no share of people said. Caption question "Did your ring
+finger bend?"; YouTube fn1WE7KBz7U (Why Does Your Body Do That?; cover also in Studio's vertical slot); Reel 8 Dec 18:30 (Business Suite,
+Instagram only, cover set). Six render rounds (qa.py 24/24 each), a fresh silent reader before render 1 and three fresh second looks
+(each ONE MORE PASS, the last fixed and checked on crops); the rebuild reproduced the MP4 byte for byte. Lessons:
+- **World (borrow it): `pt_world.js`** (on wrist-bend's `pb_world.js`, sign-seven's `s7_world.js`, camp.js): `ptBandana` (two cloth rings
+  round two fingers of the 3D hand, a strip and a knot with flapping tails; it flies in with `k`, `cinch`), `ptMuscle` (ONE striped red
+  spindle in the glass forearm with white tendon caps and two cords to the ring and little fingertips; `pull` shortens and lights it),
+  `ptCrinkle` (soft uneven skin creases on the palm's pinky edge, each ONE tapered shape with a faint lit edge, clipped to the palm's hull,
+  growing with `k`), `ptSkinMuscle` (the palmaris brevis as a short striped spindle across the heel of the palm, clipped to the palm,
+  `tug`), the raccoon's `arms: 'six'` in pbRaccoon (one paw up, its pinky folding to its thumb; `ringBow`, `crinkle`, `band`), `ptMark`
+  (a ✓ or ✗ in a dark disc), `ptPennants` (camp-games pennants). scenes.js: one state `ptS(tt)`, `ptAimCam` (a camera aimed at any hand
+  point), hand-only close-ups.
+- **A hand test needs its instruction in the picture:** the first silent reader read "lift one finger" (the pose with the ring finger
+  bowing looked like the instruction). PINKY TO THUMB at frame 0 (and the loop), a tap flash when the pinky meets the thumb, and ✓ ✓ ✗
+  over the fingers in the answer made the test and the fail read without sound.
+- **Close-ups of the hand: draw the hand alone.** His face kept landing cut at the frame's edge (an eye at the left, a chin at the top)
+  in the hand's close-ups; drawing no hero there (and the forearm long, `BWK.L` 30, so it runs out of the frame instead of standing on the
+  table as a stump) fixed both. Hide the second character in close shots too: its paw poked in at the left edge.
+- **The hand nearer his face:** wrist-bend's `PB.WR` [704, 1306] put the pinky-thumb loop in the phone's right strip in the tight
+  framings; [652, 1296] with the cameras re-aimed kept the loop and his face in the key zone.
+- **The face's `squeeze` draws creases at the eye corners: on an effort face they read as cat whiskers.** Effort = annoyed brows,
+  `blink` 0.5-0.8 (lids half down), gritted teeth; wide eyes over gritted teeth read as fear.
+- **Skin creases drawn as short segments read as stitches, a regular ladder as a zipper:** one smooth tapered shape per crease, uneven
+  length, tilt and depth, clipped to the outline, and growing over the held shot (a reviewer: "folds inside the outline that grow").
+- **Bristles round the raccoon read as hedgehog spines; a red pill with white dots as a "typing..." bubble:** it jumps instead, and its
+  band is a plain red band with a knot.
+- **Labels that sit at a fixed screen place must end before the cut:** PINKY TO THUMB carried across the 1.7 s cut into the side shot.
+- **vcheck counts a small flash at the contact point as "nothing changes"** (14 of 16 key words); the words line still read "ok" once the
+  random baseline fell. Advice, kept.
+- Voice: seven takes, 368 characters, no retakes (223,976 before).
+- **The repo is 5.5 GB on GitHub** (publish-short.sh): past the 3.5 GB mark; moving old MP4s to GitHub Releases is the owner's call.
+
