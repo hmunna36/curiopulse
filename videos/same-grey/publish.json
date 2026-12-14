@@ -1,0 +1,64 @@
+{
+  "slug": "same-grey",
+  "file": "same-grey-short.mp4",
+  "title": "Which Square Is DARKER: A or B? ♟️",
+  "description": "Which square looks darker to you: A or B? Almost everyone says A. But A and B are the exact same grey. Your brain sees the thermos's shadow over B, and lightens B to make up for it. Slide B out of the shadow, next to A... twins. Slide it back, and it looks lighter again. Good thing, too: in shadow, a white shirt can send your eyes less light than a black one under a lamp, and it still looks white. Knowing doesn't help. Look again.\n\nDid you say A or B?\n\nThe science: this is the checker-shadow illusion, first published by Edward Adelson (MIT Perceptual Science Group, 1995). Our board is drawn new, but it works the same way: in every frame A and B are the exact same pixel value (sRGB 120,120,120, drawn after all the lighting). Your visual system isn't a light meter: it works out the colour of the \"paint\" by discounting shadows. A check that's lighter than its neighbours is probably light (B sits among darker checks in the shadow; A among light checks), and a soft-edged shadow from a visible object gets discounted. As Adelson puts it, the effect shows the success, not the failure, of the visual system. The same trick is why a white surface in shadow, which can reflect less light than a black surface in full light, still looks white (Adelson's checker-shadow page; Heeger's NYU perception notes on lightness constancy).\n\nNext up: can your RING and pinky drumroll? 🥁\nSubscribe to CurioPulse for a new body test or mind-bending fact twice a day.\n\n#Shorts #Science #Illusion #OpticalIllusion #Brain #Eyes #FunFacts",
+  "look": "cine",
+  "length": {
+    "arm": "tight",
+    "min": 25,
+    "max": 30,
+    "slot": "2026-12-15T11:30:00+05:30"
+  },
+  "subscribe": {
+    "arm": "none",
+    "slot": "2026-12-15T11:30:00+05:30"
+  },
+  "pinnedComment": "Next up: can your RING and pinky drumroll? 🥁 Subscribe so you don't miss it!\nDid you say A or B? ♟️",
+  "tags": [
+    "which square is darker",
+    "checker shadow illusion",
+    "same color illusion",
+    "a and b same color",
+    "adelson checker shadow",
+    "optical illusion",
+    "brain test",
+    "eye test",
+    "brain trick",
+    "lightness constancy",
+    "visual illusion explained",
+    "shadow illusion",
+    "brain facts",
+    "science facts",
+    "fun facts",
+    "curiopulse"
+  ],
+  "cover": "cover.jpg",
+  "captions": "same-grey.srt",
+  "youtube": {
+    "publishAt": "auto",
+    "privacy": "private",
+    "categoryId": "27",
+    "language": "en",
+    "madeForKids": false,
+    "syntheticMedia": false,
+    "notifySubscribers": true,
+    "playlist": "Your Brain Is Weird"
+  },
+  "instagram": {
+    "publishAt": "auto",
+    "caption": "Which square looks darker: A or B? ♟️ Almost everyone says A... but they're the exact same grey. Your brain sees B's shadow and secretly lightens it. Slide B into the light: twins 🤯 Knowing doesn't help. Did you say A or B? Follow @curio_pulse_tv for the next one: can your RING and pinky drumroll? 🔔 #science #brain #illusion #opticalillusion #funfacts #reels",
+    "coverTime": null,
+    "shareToFeed": true
+  },
+  "kind": {
+    "kind": "test",
+    "sub": "face",
+    "mix": "mix-2026-11",
+    "slot": "2026-12-15T11:30:00+05:30"
+  },
+  "opening": {
+    "arm": "none",
+    "slot": "2026-12-15T11:30:00+05:30"
+  }
+}

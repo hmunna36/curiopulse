@@ -647,8 +647,10 @@
       "title": "Can You Make Him Spin the OTHER Way? 🌀",
       "publishAt": "2026-12-07T06:00:00.000Z",
       "question": "Could you flip him? 🌀",
-      "status": "queued",
-      "queued": "2026-12-06T19:33:53.553Z"
+      "status": "posted",
+      "queued": "2026-12-06T19:33:53.553Z",
+      "commentId": "UgxiJxl25cjaaTMCObh4AaABAg",
+      "note": "the channel had commented already"
     },
     {
       "videoId": "fn1WE7KBz7U",
@@ -656,8 +658,10 @@
       "title": "Can Your PINKY Touch Your Thumb ALONE? 🤙",
       "publishAt": "2026-12-07T18:00:00.000Z",
       "question": "Did your ring finger bend? 🤙",
-      "status": "queued",
-      "queued": "2026-12-06T22:10:12.897Z"
+      "status": "posted",
+      "queued": "2026-12-06T22:10:12.897Z",
+      "commentId": "UgxPHdKzCnfHrtjmuQR4AaABAg",
+      "note": "the channel had commented already"
     }
   ]
 }
