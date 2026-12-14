@@ -36,20 +36,28 @@
   "cover": "cover.jpg",
   "captions": "same-grey.srt",
   "youtube": {
-    "publishAt": "auto",
+    "publishAt": "2026-12-15T11:30:00+05:30",
     "privacy": "private",
     "categoryId": "27",
     "language": "en",
     "madeForKids": false,
     "syntheticMedia": false,
     "notifySubscribers": true,
-    "playlist": "Your Brain Is Weird"
+    "playlist": "Your Brain Is Weird",
+    "id": "h0p5Buc6KkI",
+    "url": "https://youtube.com/shorts/h0p5Buc6KkI",
+    "uploaded": "2026-12-14T19:39:34.258Z",
+    "thumbnailSet": true,
+    "captionsSet": true,
+    "playlistSet": true
   },
   "instagram": {
-    "publishAt": "auto",
+    "publishAt": "2026-12-15T18:30:00+05:30",
     "caption": "Which square looks darker: A or B? ♟️ Almost everyone says A... but they're the exact same grey. Your brain sees B's shadow and secretly lightens it. Slide B into the light: twins 🤯 Knowing doesn't help. Did you say A or B? Follow @curio_pulse_tv for the next one: can your RING and pinky drumroll? 🔔 #science #brain #illusion #opticalillusion #funfacts #reels",
     "coverTime": null,
-    "shareToFeed": true
+    "shareToFeed": true,
+    "scheduledVia": "business-suite",
+    "scheduledNote": "Business Suite, Instagram only (the Facebook Page paused), cover.jpg as the cover, 15 Dec 2026 18:30 IST; read back in the Planner (Tue 15, 18:30, Instagram badge, the caption as its text)"
   },
   "kind": {
     "kind": "test",

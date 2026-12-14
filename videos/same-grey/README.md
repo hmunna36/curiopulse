@@ -54,8 +54,8 @@ sits in the gaps between blocks.
 
 | Platform | Link | Release |
 |---|---|---|
-| YouTube Shorts | (after upload) | 15 Dec 2026 11:30 IST (playlist Your Brain Is Weird) |
-| Instagram Reels | (Business Suite, Instagram only; the Facebook Page paused) | (after scheduling) |
+| YouTube Shorts | https://youtube.com/shorts/h0p5Buc6KkI | 15 Dec 2026 11:30 IST (playlist Your Brain Is Weird; cover also set in Studio's vertical slot) |
+| Instagram Reels | (Business Suite, Instagram only; the Facebook Page paused) | 15 Dec 2026 18:30 IST, cover.jpg as the cover |
 
 **Title:** Which Square Is DARKER: A or B? ♟️
 
