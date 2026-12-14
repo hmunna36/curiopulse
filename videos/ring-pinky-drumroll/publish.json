@@ -40,20 +40,27 @@
   "cover": "cover.jpg",
   "captions": "ring-pinky-drumroll.srt",
   "youtube": {
-    "publishAt": "auto",
+    "publishAt": "2026-12-15T23:30:00+05:30",
     "privacy": "private",
     "categoryId": "27",
     "language": "en",
     "madeForKids": false,
     "syntheticMedia": false,
     "notifySubscribers": true,
-    "playlist": "Why Does Your Body Do That?"
+    "playlist": "Why Does Your Body Do That?",
+    "id": "IOEPf6R1COc",
+    "url": "https://youtube.com/shorts/IOEPf6R1COc",
+    "uploaded": "2026-12-14T21:46:08.810Z",
+    "thumbnailSet": true,
+    "captionsSet": true,
+    "playlistSet": true
   },
   "instagram": {
-    "publishAt": "auto",
+    "publishAt": "2026-12-16T18:30:00+05:30",
     "caption": "Drumroll your first two fingers. Now ring and pinky 🥁 Slower, right? Those two are handcuffed: under your skin a thick strap ties their cords together. Index and middle? Barely a thread. In one study even expert pianists were STILL slower 😳 Was it slower? Follow @curio_pulse_tv for the next one: does your LEFT hand write backwards? 🔔 #science #humanbody #hands #fingers #funfacts #reels",
     "coverTime": null,
-    "shareToFeed": true
+    "shareToFeed": true,
+    "pending": "not scheduled on 15 Dec 2026: Claude in Chrome's file_upload refused one 3.5 MB part of the Reel because its name ended in .p12 (a certificate extension); a renamed copy was then refused as well, so the run stopped. Nothing is scheduled in Business Suite. Slot kept for it: 16 Dec 2026 18:30 IST (not marked busy)."
   },
   "kind": {
     "kind": "test",

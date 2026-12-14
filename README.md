@@ -133,7 +133,7 @@ YouTube [@CurioPulseExplains](https://www.youtube.com/@CurioPulseExplains) · In
 | Can You Make Him Spin the OTHER Way? | 29 s | [`videos/spinning-silhouette`](videos/spinning-silhouette) | [7 Dec 2026](https://youtube.com/shorts/Ug6IACojLaU) |
 | Can Your PINKY Touch Your Thumb ALONE? | 29 s | [`videos/pinky-thumb`](videos/pinky-thumb) | [7 Dec 2026](https://youtube.com/shorts/fn1WE7KBz7U) |
 | Which Square Is DARKER: A or B? | 28 s | [`videos/same-grey`](videos/same-grey) | [15 Dec 2026](https://youtube.com/shorts/h0p5Buc6KkI) |
-| Can Your RING and Pinky Do a Drumroll? | 29 s | [`videos/ring-pinky-drumroll`](videos/ring-pinky-drumroll) | 15 Dec 2026 (scheduled) |
+| Can Your RING and Pinky Do a Drumroll? | 29 s | [`videos/ring-pinky-drumroll`](videos/ring-pinky-drumroll) | [15 Dec 2026](https://youtube.com/shorts/IOEPf6R1COc) |
 
 Each folder has:
 - the finished MP4;

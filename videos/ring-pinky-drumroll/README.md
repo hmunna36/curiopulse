@@ -34,8 +34,8 @@ Directed in [`src/script.txt`](src/script.txt), one take per block. The joke tim
 
 | Platform | Link | Release |
 |---|---|---|
-| YouTube Shorts | https://youtube.com/shorts/… | 15 Dec 2026 23:30 IST |
-| Instagram Reels | @curio_pulse_tv (Business Suite, Instagram only; the Facebook Page paused) | 16 Dec 2026 18:30 IST |
+| YouTube Shorts | https://youtube.com/shorts/IOEPf6R1COc | 15 Dec 2026 23:30 IST (scheduled; thumbnail, captions, playlist set; cover also in Studio's vertical slot) |
+| Instagram Reels | @curio_pulse_tv (Business Suite, Instagram only; the Facebook Page paused) | PENDING for 16 Dec 2026 18:30 IST: not scheduled (the browser's file guard refused a part named `.p12`; see publish.json `instagram.pending`) |
 
 **Title:** Can Your RING and Pinky Do a Drumroll? 🥁
 
