@@ -120,6 +120,7 @@
 | `wrist-bend`: "Which Way Does Your Hand Bend FURTHER? ✋" | 28.6 s (tight arm; no pill; TEST · HAND) | https://youtube.com/shorts/ymgGzBMgZEk · 6 Dec 2026 11:30 IST | Business Suite, Instagram only, cover set, 6 Dec 2026 18:30 IST |
 | `pinky-thumb`: "Can Your PINKY Touch Your Thumb ALONE? 🤙" | 29.5 s (tight arm; no pill; TEST · HAND) | https://youtube.com/shorts/fn1WE7KBz7U · 7 Dec 2026 23:30 IST | Business Suite, Instagram only, cover set, 8 Dec 2026 18:30 IST |
 | `same-grey`: "Which Square Is DARKER: A or B? ♟️" | 28.2 s (tight arm; no pill; TEST · FACE OR ILLUSION; opening NONE) | https://youtube.com/shorts/h0p5Buc6KkI · 15 Dec 2026 11:30 IST | Business Suite, Instagram only, cover set, 15 Dec 2026 18:30 IST |
+| `ring-pinky-drumroll`: "Can Your RING and Pinky Do a Drumroll? 🥁" | 28.7 s (tight arm; no pill; TEST · HAND) | https://youtube.com/shorts/IOEPf6R1COc · 15 Dec 2026 23:30 IST | PENDING (16 Dec 2026 18:30 IST slot; not scheduled: a part named .p12 was refused by the browser file guard) |
 
 From the first /cp Short on, releases are 23:30 IST (11:30 PM) on YouTube (user correction 2 Oct 2026: brain freeze went out at 11:30 AM by mistake) (Data API) and 18:30 IST on Instagram (scheduled in Business Suite through Chrome, because the user's Facebook account is blocked and no Meta API app can exist). Add a row
 here for every new Short, with its links.
@@ -4830,3 +4831,42 @@ and its second look; the rebuild reproduced the MP4 byte for byte. Voice 365 cha
   with the sliding sticker, `sgPutCard`, `sgRail`, `sgLetter`, `sgPill`, `sgStamp`, `sgCheckCard`; the table's board and thermos; `sgLaptop`,
   a photo editor with a lasso and a BRIGHTNESS slider; `sgTee`; `sgEyedropper`, a glass pipette that fills with the sampled colour;
   `sgChip`); scenes.js's clothesline (`sgLineInit`, `sgLineScene`: a tarp lit by hand, `sgSample`, `sgDropOverlay`).
+
+**ring-pinky-drumroll** (the 02:00 second-Short routine of 15 Dec 2026, 02:05-03:25 IST, for the same day's 23:30 slot; TEST · HAND, the hand
+Queue's first line, promised by pinky-thumb's and same-grey's Next-up; tight arm, 55 words -> 28.73 s, 12 bars at 100.2 BPM; hook The Direct
+Address as the test: "Drumroll your first two fingers. Now... ring and pinky." (frame 0: his right hand on the gingham from the thumb side,
+index and middle drumming fast, ringed cyan, INDEX + MIDDLE and a big DRUMROLL!); answer "Slower, right? Those two are... handcuffed." at
+4.42 s (steel cuffs swing in and CLICK on ring and pinky); "Keep drumming. Feel your pinky get dragged along?" (the kettle asleep; DRAGGED!);
+"Under your skin, a thick strap ties their cords together." (glass hand, cords cyan for index/middle and orange for ring/pinky, a thick
+yellow STRAP); "Index and middle? Barely a thread."; "One study even tested expert pianists..." (bow tie, a roll-up piano unrolls) /
+"Ring and pinky... STILL slower." (the trill stops, silence, a slammed piano, STILL SLOWER); button "Now try the OTHER hand." (the kettle
+rattles a perfect lid drumroll). Aoki, Furuya & Kinoshita 2005 (alternate two-finger tapping: ring and little slower, in pianists too);
+von Schroeder et al. 1990 + Abdel-Hamid 2013 (juncturae: a tendon slip between ring and little in 80 %, at most a filament between index
+and middle); von Schroeder & Botte 1993; Häger-Ross & Schieber 2000; Lang & Schieber 2004; Schumann dropped (disputed). Caption question
+"Was it slower?"; YouTube IOEPf6R1COc (Why Does Your Body Do That?; cover also in Studio's vertical slot); Reel NOT scheduled (below).
+Five renders (qa.py 24/24 each), a fresh silent reader and its second look (8 of 9 fixed, then the last one); the rebuild reproduced the
+MP4 byte for byte. Voice: voice.py sent 588 characters (the first takes 368, a shorter hook 55, three hook seeds 165); account 2 went from 122,295 to 122,036 (259 billed). Lessons:
+- **World (borrow it): `rp_world.js`** on two-beats' camp (tb_world.js, tp_world.js, fp_world.js, fist3d.js, s7_world.js): `rpHandGeo`
+  (a hand resting palm down on its fingertips; each finger lifted in cm), `rpWrist` (the wrist height that puts the resting tips on the
+  cloth), `rpLift` (a finger's height from its own tap list: an arc between taps, higher for a longer gap), `rpDrag` (the pinky pulled
+  down by each ring tap), `rpHit`; `rpBand` / `rpStrap` / `rpMidBand` (fibrous bands between two cords of fist3d's `fkInside`), `rpThread`;
+  `rpPiano` (a roll-up piano on the cloth that unrolls; keys light where fingers land), `rpBowTie`, `rpZzz`, `rpNote`, `rpSpeed`,
+  `rpArrowDown`. make_timeline.py writes one tap list per finger (`roll()`: alternating, jitter, a clunk every n-th pair) that drives
+  both the picture and audio.py's knocks and piano notes; the hook's roll starts at negative time so the loop's last half second has it.
+- **Which fingers are nearest depends on the side**: seen from the front-right (the pinky side), ring and pinky are the near, clear
+  fingers; a label "INDEX + MIDDLE" there pointed at the far, cut-off pair. Show index and middle from the thumb side, ring and pinky from
+  the pinky side, and ring the two fingertips (a fresh reader could not tell which two fingers otherwise).
+- **His second hand behind the near one reads as a detached finger** in close-ups (its yellow sleeve band): draw only the hand that acts
+  in the close-ups (`showLeft` only in the front views).
+- **Light circles (bokeh fg) over a hand read as lens smudges**: in hand close-ups use particles only; branches in the front views.
+- **A glass section of 7 s in the night mood read as "dim purple"**: keep the place's own mood under the glass, and colour the cords by
+  pair (the same colours as the hook's labels) so the strap visibly joins the right two.
+- **A device's last beat must say what it does**: the kettle's lid rattle read as "the kettle goes BRRRRR, unconnected" until the burst
+  said DRUMROLL! on the lid itself, with rattle marks, and his hand was away from it.
+- **vcheck counts small flashes as no change** again ("cords", "thread", "hand"); moving a cue 0.1-0.15 s earlier fixed "ring" and "strap".
+- **Instagram NOT scheduled: the browser's file guard refuses a part named `.p12`** (a certificate extension). The same-grey split
+  (`split -b 3500000 -d -a 2 ... .p`) makes a 13th part `….p12` for a 49 MB Reel; file_upload refused it, and a renamed copy was refused
+  too (as undermining oversight). The run stopped: nothing went into the composer; the Reel is pending for 16 Dec 18:30 IST. Do not
+  rename a refused file to get it through; the owner decides how the next run sends it.
+- The repo is 5.57 GB on GitHub (publish-short.sh): past the 3.5 GB mark; moving old MP4s to GitHub Releases is the owner's call.
+

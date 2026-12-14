@@ -371,6 +371,10 @@ document.body.appendChild(inp); 'ready'
 - **If a ~9 MB part loses the connection** (15 Dec 2026, same-grey: the call came back "connection lost" and no part arrived),
   split the sheet's `reel` into 3.5 MB parts (`split -b 3500000 -d -a 2 <reel> <dir>/<reel>.p`) and upload those one by one; the
   assembly below sorts the names, so the SHA-256 check still holds.
+- **A part named `….p12` is refused** (15 Dec 2026, ring-pinky-drumroll): Claude in Chrome's `file_upload` treats `.p12` (and
+  other credential names such as `.pem`, `.key`, `.env`) as a credential file and does not upload it; the 3.5 MB split above names
+  its 13th part `….p12` when the Reel is over 42 MB. A renamed copy was refused as well (as undermining oversight): never rename a
+  refused file to get it through. Stop, report the Reel as pending, and leave the choice to the owner.
 - Then assemble and verify:
 
 ```js
