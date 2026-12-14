@@ -119,6 +119,7 @@
 | `twelve-dots`: "Can You See All 12 DOTS at Once? 👀" | 26.3 s (tight arm; no pill; TEST · FACE OR ILLUSION; opening CONTROL) | https://youtube.com/shorts/TS-apzYT_E4 · 5 Dec 2026 11:30 IST | Business Suite, Instagram only, 5 Dec 2026 18:30 IST (cover.jpg as the cover; the Facebook Page paused) |
 | `wrist-bend`: "Which Way Does Your Hand Bend FURTHER? ✋" | 28.6 s (tight arm; no pill; TEST · HAND) | https://youtube.com/shorts/ymgGzBMgZEk · 6 Dec 2026 11:30 IST | Business Suite, Instagram only, cover set, 6 Dec 2026 18:30 IST |
 | `pinky-thumb`: "Can Your PINKY Touch Your Thumb ALONE? 🤙" | 29.5 s (tight arm; no pill; TEST · HAND) | https://youtube.com/shorts/fn1WE7KBz7U · 7 Dec 2026 23:30 IST | Business Suite, Instagram only, cover set, 8 Dec 2026 18:30 IST |
+| `same-grey`: "Which Square Is DARKER: A or B? ♟️" | 28.2 s (tight arm; no pill; TEST · FACE OR ILLUSION; opening NONE) | https://youtube.com/shorts/h0p5Buc6KkI · 15 Dec 2026 11:30 IST | Business Suite, Instagram only, cover set, 15 Dec 2026 18:30 IST |
 
 From the first /cp Short on, releases are 23:30 IST (11:30 PM) on YouTube (user correction 2 Oct 2026: brain freeze went out at 11:30 AM by mistake) (Data API) and 18:30 IST on Instagram (scheduled in Business Suite through Chrome, because the user's Facebook account is blocked and no Meta API app can exist). Add a row
 here for every new Short, with its links.
@@ -4791,3 +4792,41 @@ Instagram only, cover set). Six render rounds (qa.py 24/24 each), a fresh silent
 - Voice: seven takes, 368 characters, no retakes (223,976 before).
 - **The repo is 5.5 GB on GitHub** (publish-short.sh): past the 3.5 GB mark; moving old MP4s to GitHub Releases is the owner's call.
 
+**same-grey** (15 Dec 2026, the 00:00 routine, 00:03-01:25 IST, for the same day's 11:30 slot; TEST · FACE OR ILLUSION, the face and
+illusion queue's fourth line (the sparks still need the owner's iPhone check, the colour test and the "hole in your phone" a rethink);
+opening NONE (the opening test is over); nothing had been scheduled on YouTube since 7 Dec 23:30 (no Shorts 8-14 Dec), so it took the
+first free slot): "Which Square Is DARKER: A or B? ♟️", Adelson's checker-shadow illusion drawn new. Tight arm, 63 words -> 28.23 s, 12 bars
+at 102.0 BPM; hook The Question "Which square looks darker to you... A, or B?"; answer "A, right? Same exact grey... your brain
+PHOTOSHOPPED it." at 4.22 s; "Slide B out of the shadow... twins." / "Slide it back... your brain sees the shadow, and lightens it." /
+"Good thing: a white shirt in shadow can send less light than a black one under a lamp... and still look white." / button "Knowing doesn't
+help. Look again."; caption question "Did you say A or B?"; YouTube h0p5Buc6KkI (Your Brain Is Weird; cover also set in Studio's vertical
+slot); Reel 15 Dec 18:30 (Business Suite, Instagram only, cover set). Seven render rounds (qa.py 24/24 from round 2), a fresh silent reader
+and its second look; the rebuild reproduced the MP4 byte for byte. Voice 365 characters, first takes (122,295 left on account 2). Lessons:
+- **A "same pixel" illusion goes on the screen AFTER every light** (new): the card is drawn in `post.overlay` (main.js runs it after the
+  light stage, the glow, the vignette, the lens and the grade, before grain and captions; `grain: 0` on those shots), so nothing on screen
+  changes A's or B's pixels. Read them back twice: from the stills (120 and 120) and from the decoded MP4 (118.0 and 118.0: yuv moves both
+  alike). A flash-forward window over the card must be drawn again inside the overlay (main.js draws it before).
+- **The checker-shadow board needs room** (new, `sg_world.js`): on a 5 x 5 board A's neighbours sat in the penumbra, B was half under the
+  flask and the illusion was weak; a 7 x 7 board turned 45 degrees with A five checks from B (all four of A's neighbours lit, all four of
+  B's in the umbra; light checks 220, dark 120, the shadow passing 139/255 so 220 -> 120) made it strong. Pick the layout with a quick
+  search over the shadow's direction, width and the two cells (distance of every corner to the shadow's capsule) before drawing.
+- **B as a sticker sliding along the board** (`sgCard({slide, lift})`): its four corners follow the perspective as it slides onto the
+  light check beside A; the empty slot is wood; the flask is its own layer drawn last, or the slot cuts into it.
+- **A punch-in scales the whole frame from the centre:** a panel that starts at the seam (the brain room) left an unpainted band under the
+  divider. Every panel under a split card fills the whole frame.
+- **A second demonstration must show the same trick** (the silent reader would swipe at 18 s on "a blue and a brown shirt", "a second,
+  weaker topic"): rebuilt as the board again: a tarp half in the tent's shadow, half in the lamp's light, the white shirt's sleeve poking into
+  the light (so it reads WHITE in shade), the black shirt in the pool, and the brain's eyedropper sampling both off the FINISHED frame
+  (`ctx.getImageData` in the overlay): the WHITE chip comes out darker than the BLACK one, so the claim is shown, not told. A cool, blue
+  shadow tint turns a white shirt navy: keep shadows neutral. Clip hand-made light and shadow (multiply, lighter) to the surface they fall
+  on, or they draw a box over the sky.
+- **pb_world's raccoon holds its 'card' in front of its face while cardK is near 0:** use arms 'rest' while the card is down.
+- **The acting kit blinks just after most cuts:** a still in a shot's first 0.2 s can catch closed eyes; it is nothing in motion.
+- **Captions end at every cut, SHOTS and `cut_*` alike:** a chunk that crosses one loses its last words (qa.py fails them); re-chunk at the
+  cut or move the cut to the gap before the chunk.
+- **Business Suite: `file_upload` of a 9 MB part lost the connection** (the part never arrived); 3.5 MB parts (`split -b 3500000`) went
+  through one by one, and the reassembled file's SHA-256 matched the sheet.
+- New world files (borrow them): `sg_world.js` (the checker-shadow card: `sgP` ground projection, `sgCellPts`, the shadow capsule, `sgCard`
+  with the sliding sticker, `sgPutCard`, `sgRail`, `sgLetter`, `sgPill`, `sgStamp`, `sgCheckCard`; the table's board and thermos; `sgLaptop`,
+  a photo editor with a lasso and a BRIGHTNESS slider; `sgTee`; `sgEyedropper`, a glass pipette that fills with the sampled colour;
+  `sgChip`); scenes.js's clothesline (`sgLineInit`, `sgLineScene`: a tarp lit by hand, `sgSample`, `sgDropOverlay`).
