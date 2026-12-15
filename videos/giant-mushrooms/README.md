@@ -52,8 +52,8 @@ Directed in [`src/script.txt`](src/script.txt), one take per block. The joke tim
 
 | Platform | Link | Release |
 |---|---|---|
-| YouTube Shorts | https://youtube.com/shorts/… | … IST |
-| Instagram Reels | Business Suite | … IST |
+| YouTube Shorts | https://youtube.com/shorts/xOtIYEr2nPI | 16 Dec 2026 23:30 IST (playlist Strange Nature; cover also set in Studio's Shorts thumbnail slot) |
+| Instagram Reels | scheduled in Meta Business Suite (Instagram only, cover.jpg as the cover) | 17 Dec 2026 18:30 IST |
 
 **Title:** Before Trees, Earth Grew 8-Metre MUSHROOMS 🍄
 

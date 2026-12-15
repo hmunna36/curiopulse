@@ -36,20 +36,28 @@
   "cover": "cover.jpg",
   "captions": "giant-mushrooms.srt",
   "youtube": {
-    "publishAt": "auto",
+    "publishAt": "2026-12-16T23:30:00+05:30",
     "privacy": "private",
     "categoryId": "27",
     "language": "en",
     "madeForKids": false,
     "syntheticMedia": false,
     "notifySubscribers": true,
-    "playlist": "Strange Nature"
+    "playlist": "Strange Nature",
+    "id": "xOtIYEr2nPI",
+    "url": "https://youtube.com/shorts/xOtIYEr2nPI",
+    "uploaded": "2026-12-15T21:45:52.306Z",
+    "thumbnailSet": true,
+    "captionsSet": true,
+    "playlistSet": true
   },
   "instagram": {
-    "publishAt": "auto",
+    "publishAt": "2026-12-17T18:30:00+05:30",
     "caption": "Tree or mushroom? 🍄 You've got two seconds. It's a mushroom-like giant, 8 metres tall, when plants barely reached your knees and trees were 30 million years away. And now it might not even be a fungus... Tree or mushroom: what did you guess?\nFollow @curio_pulse_tv for the next one: there's a HOLE in your phone 👀 #science #nature #fossils #funfacts #reels",
     "coverTime": 5.6,
-    "shareToFeed": true
+    "shareToFeed": true,
+    "scheduledVia": "business-suite",
+    "scheduledNote": "Business Suite, Instagram only (the Page paused), cover.jpg as the cover; \"Reel scheduled ... 17 Dec 2026\", 18:30 IST read back before Schedule"
   },
   "kind": {
     "kind": "curious",

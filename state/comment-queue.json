@@ -1,17 +1,6 @@
 {
   "posts": [
     {
-      "videoId": "OoeBkzXongc",
-      "slug": "glass-rain",
-      "title": "The Planet Where It Rains GLASS Sideways ☔",
-      "publishAt": "2026-11-03T06:00:00.000Z",
-      "question": "🌍 Bonus: a year on HD 189733b lasts just 2.2 Earth days, and one side probably always faces its star, so it never gets dark there.\nUmbrella or helmet? ☔",
-      "status": "posted",
-      "queued": "2026-10-29T11:03:14.066Z",
-      "commentId": "UgxycSjQYViQldQJR8d4AaABAg",
-      "note": "the channel had commented already"
-    },
-    {
       "videoId": "1Y1AgF4LMnE",
       "slug": "thumb-finger",
       "title": "Does Your Finger Move When You Bend Your THUMB? 👍",
@@ -660,6 +649,15 @@
       "question": "b or d?",
       "status": "queued",
       "queued": "2026-12-15T19:47:41.396Z"
+    },
+    {
+      "videoId": "xOtIYEr2nPI",
+      "slug": "giant-mushrooms",
+      "title": "Before Trees, Earth Grew 8-Metre MUSHROOMS 🍄",
+      "publishAt": "2026-12-16T18:00:00.000Z",
+      "question": "🍄 Bonus: Prototaxites means \"first yew\": the man who named it in 1859 thought it was a rotten tree.\nTree or mushroom: what did you guess? 🌲",
+      "status": "queued",
+      "queued": "2026-12-15T21:46:03.865Z"
     }
   ]
 }
