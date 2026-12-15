@@ -1,0 +1,33 @@
+# Narration for "Before Trees, Earth Grew 8-Metre MUSHROOMS 🍄" (CURIOUS, short arm 30-35 s, 66-76 words; no pill; the loop)
+# Voice: ElevenLabs eleven_v3, Jessica (cgSgspJ2msm6clMCkdW9), stability 0 ("creative"): the channel narrator.
+# One "## <id> gap=<s>" block per take. gap = silence held BEFORE the block; the comedic timing lives there.
+# Hook formula: The Comparison, put to "you" as a two-second guess (the last three were The Direct Address, The Direct
+# Address, The Question). The button runs into the hook: "...Neither. Probably. / Tree or MUSHROOM? You've got two seconds."
+# The answer block's long gap is the viewer's two seconds (a ticking clock on screen).
+
+## hook gap=0.10 tighten=0.30 tempo=1.00
+Tree or MUSHROOM? You've got two seconds.
+
+## answer gap=1.15 tighten=0.32 tempo=1.00
+[deadpan] Mushroom. Eight metres tall... taller than a giraffe.
+
+## knees gap=0.40 tighten=0.28 tempo=1.05
+Back then, the tallest plants barely reached your KNEES.
+
+## everywhere gap=0.25 tighten=0.28 tempo=1.03
+And these things were EVERYWHERE.
+
+## trees gap=0.35 tighten=0.30 tempo=1.03
+Trees? Thirty million years away.
+
+## ate gap=0.40 tighten=0.32 tempo=1.04
+Plants eat sunlight. This one ate... the rot in the mud.
+
+## twist gap=0.45 tighten=0.30 tempo=1.05
+Now some scientists think it wasn't even a fungus...
+
+## gone gap=0.08 tighten=0.40 tempo=1.00
+but a whole branch of life that's just... GONE.
+
+## button gap=0.45 tighten=0.38 tempo=1.00
+So... tree or mushroom? [deadpan] Neither. Probably.

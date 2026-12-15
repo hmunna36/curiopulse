@@ -135,6 +135,7 @@ YouTube [@CurioPulseExplains](https://www.youtube.com/@CurioPulseExplains) · In
 | Which Square Is DARKER: A or B? | 28 s | [`videos/same-grey`](videos/same-grey) | [15 Dec 2026](https://youtube.com/shorts/h0p5Buc6KkI) |
 | Can Your RING and Pinky Do a Drumroll? | 29 s | [`videos/ring-pinky-drumroll`](videos/ring-pinky-drumroll) | [15 Dec 2026](https://youtube.com/shorts/IOEPf6R1COc) |
 | Does Your Left Hand Write BACKWARDS? | 28 s | [`videos/left-hand-backwards`](videos/left-hand-backwards) | [16 Dec 2026](https://youtube.com/shorts/Av3cOJIkUkg) |
+| Before Trees, Earth Grew 8-Metre MUSHROOMS | 33 s | [`videos/giant-mushrooms`](videos/giant-mushrooms) | 16 Dec 2026 |
 
 Each folder has:
 - the finished MP4;
