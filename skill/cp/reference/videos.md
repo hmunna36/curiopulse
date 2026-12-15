@@ -122,6 +122,7 @@
 | `same-grey`: "Which Square Is DARKER: A or B? ♟️" | 28.2 s (tight arm; no pill; TEST · FACE OR ILLUSION; opening NONE) | https://youtube.com/shorts/h0p5Buc6KkI · 15 Dec 2026 11:30 IST | Business Suite, Instagram only, cover set, 15 Dec 2026 18:30 IST |
 | `ring-pinky-drumroll`: "Can Your RING and Pinky Do a Drumroll? 🥁" | 28.7 s (tight arm; no pill; TEST · HAND) | https://youtube.com/shorts/IOEPf6R1COc · 15 Dec 2026 23:30 IST | PENDING (16 Dec 2026 18:30 IST slot; not scheduled: a part named .p12 was refused by the browser file guard) |
 | `left-hand-backwards`: "Does Your Left Hand Write BACKWARDS? ✍️" | 28.5 s (tight arm; no pill; TEST · HAND) | https://youtube.com/shorts/Av3cOJIkUkg · 16 Dec 2026 11:30 IST | Business Suite, Instagram only, cover set, 16 Dec 2026 21:00 IST |
+| `giant-mushrooms`: "Before Trees, Earth Grew 8-Metre MUSHROOMS 🍄" | 33.4 s (short arm; no pill; CURIOUS) | https://youtube.com/shorts/xOtIYEr2nPI · 16 Dec 2026 23:30 IST | Business Suite, Instagram only, cover set, 17 Dec 2026 18:30 IST |
 
 From the first /cp Short on, releases are 23:30 IST (11:30 PM) on YouTube (user correction 2 Oct 2026: brain freeze went out at 11:30 AM by mistake) (Data API) and 18:30 IST on Instagram (scheduled in Business Suite through Chrome, because the user's Facebook account is blocked and no Meta API app can exist). Add a row
 here for every new Short, with its links.
@@ -4911,3 +4912,39 @@ Reel 16 Dec 21:00 (Business Suite, Instagram only, cover set; 18:30 left to ring
   finger dropped out of the button's close-up (two empty frames before the cut). The loop shot is frame 0's own state, so hold the pose
   to the cut.
 - **Business Suite took the standard 9 MB `.partNN` parts tonight** (six parts, no connection loss; SHA-256 checked in the page).
+
+**giant-mushrooms** (the 02:00 second-Short routine of 16 Dec 2026, 02:04-03:35 IST, for the same day's Wednesday 23:30 CURIOUS slot;
+the fourth curious Short under the 17 Nov mix, so the stop rule's count of six is at four with none over 5K yet; the Curious queue's
+THIRD line, because the first two failed the 17 Nov rule: "drive to space" is a one-number fact without a nature picture, the Greenland
+shark a fact about one animal; Prototaxites is the closest kin of the tree hits). Short arm, 69 words -> 33.40 s; hook formula The
+Comparison as a two-second guess (the two tree hits' formula): "Tree or MUSHROOM? You've got two seconds." over him nailing a TREE sign
+onto a pale 8 m column, a stopwatch counting 2, 1, 0 and a buzzer; answer "Mushroom. Eight metres tall... taller than a giraffe." at
+4.16 s; button "So... tree or mushroom? Neither. Probably." into the hook. Beats: the cap's burst + hitstop, the sign spins to MUSHROOM, an
+8 M bracket, a giraffe tops out two thirds up (double take), 400 MILLION YEARS AGO, a plant tip taps his KNEE, the plain pops with
+columns on "EVERYWHERE", TREES / COMING SOON / ETA 30,000,000 YRS, a plant in sunglasses, the mud cut open (white threads drink ROT), the
+tree of life signpost (a mushroom shoves the column icon off FUNGI, a branch of its own catches it, creaks, SNAPS on "GONE", dust), his
+sign goes ???, he tosses it, the millipede shrugs. Sources: UChicago Chronicle 2007 (Boyce et al., Geology), NBC News 2010, Wikipedia,
+Cardiff/Cambridge/NHM 2024 (the 390-million-year Somerset forest), Loron et al., Science Advances 2026 (hedged: "some scientists think",
+"Probably."), Save Giraffes Now + National Geographic. YouTube xOtIYEr2nPI (Strange Nature; cover also set in Studio's vertical slot);
+Reel 17 Dec 18:30 (Business Suite, Instagram only, cover set; 7 standard .partNN parts). Round 0 on stills, three full renders: qa.py
+22/23 (three caption chunks cut by shot changes) -> 23/23 -> 23/23; the rebuild from cached takes byte-identical. Voice: 433 characters,
+no retakes. Lessons:
+- **World (borrow it): `gm_world.js`**, a Devonian river plain: four depth bands of Prototaxites (`gmColumn`: a flared foot, fibres,
+  growth bands, lichen, a rounded cap a little wider than the trunk; `popT` pops a band's columns up from the middle out), knee-high
+  forked plants (`gmSprig`: dichotomous stems with spore knobs, `grow`, `sun` to turn the tips), mesas, a braided river with glints, a
+  sign that is nailed, held or staked and spins between two words (`gmSign` with `flip`), a mallet, a millipede character (`gmMillipede`:
+  walk, look, blink, a shrug that raises its front legs like arms), a side-on giraffe with a stretching neck and a double take
+  (`gmGiraffe`), the mud cut open with threads that grow out to rot and pulse food back (`gmCutaway`), COMING SOON with an ETA plaque,
+  a stopwatch (`gmClock`); scenes.js has the tree of life signpost (`gmLife`, `gmPlacard`, `gmShroomChar`, `gmMiniCol`, a lob across a
+  cut `gmIconLob`).
+- **Caption chunks die at cuts:** a chunk that starts before a cut is ended at the cut, so the words spoken after it never show (qa.py
+  fails it). Plan chunks so a cut falls between chunks ("taller" | "than a giraffe.", "barely" | "reached your KNEES.", "but a whole" |
+  "branch of life"), or move the cut onto a chunk's first word.
+- **A flash-forward eats the shot it sits in:** at 0.5-0.8 s inside a 1.5 s shot it hid the sign flip and the 8 M bracket. Put the flash
+  where the shot's own event is already done, and let it end on the next cut (its length set from the cut: 0.63 s here).
+- **Things that grow toward the frame's right below y 1000 meet the buttons:** the tree of life's new branch, its ??? sign and the FUNGI
+  label all fell under x 870; mirroring the post (new branch to the left) and moving the hero to the other side fixed both the safe
+  area and the branch hiding behind his head.
+- **A bright sun in the glow layer washes out a cream world:** a 420 px bloom at 0.55 over pale columns turned whole frames white;
+  230 px at 0.28 with a 100 px core at 0.55, and the sun moved higher, kept it vivid.
+- **A four-word caption on one line shrinks:** "Now some scientists think" was drawn small to fit; give it two lines.
