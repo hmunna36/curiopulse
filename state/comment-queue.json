@@ -647,8 +647,10 @@
       "title": "Which Square Is DARKER: A or B? ♟️",
       "publishAt": "2026-12-15T06:00:00.000Z",
       "question": "Did you say A or B? ♟️",
-      "status": "queued",
-      "queued": "2026-12-14T19:39:44.743Z"
+      "status": "posted",
+      "queued": "2026-12-14T19:39:44.743Z",
+      "commentId": "UgyLkrgGHjPsTPpgAvx4AaABAg",
+      "note": "the channel had commented already"
     },
     {
       "videoId": "IOEPf6R1COc",
@@ -656,8 +658,10 @@
       "title": "Can Your RING and Pinky Do a Drumroll? 🥁",
       "publishAt": "2026-12-15T18:00:00.000Z",
       "question": "Was it slower? 🥁",
-      "status": "queued",
-      "queued": "2026-12-14T21:46:21.120Z"
+      "status": "posted",
+      "queued": "2026-12-14T21:46:21.120Z",
+      "commentId": "UgxuJug1kHthk5dCV4R4AaABAg",
+      "note": "the channel had commented already"
     }
   ]
 }

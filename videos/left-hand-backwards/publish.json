@@ -1,0 +1,62 @@
+{
+  "slug": "left-hand-backwards",
+  "file": "left-hand-backwards-short.mp4",
+  "title": "Does Your Left Hand Write BACKWARDS? ✍️",
+  "description": "Draw a b in the air with BOTH pointer fingers at the same time. Did your left one make a d?\n\nIt isn't broken: your brain likes to move your two hands as mirror images, and your left hand is a flipped copy of your right. Ask them for two real b's and the left one jams, because breaking the mirror is hard work for your brain. Leonardo da Vinci, a lefty, wrote his private notes in mirror script, right to left.\n\nb or d?\n\nSubscribe to CurioPulse for a new test you can try on yourself every day.\n\nSources: Schott, J Neurol Neurosurg Psychiatry 2007 (mirror writing); Swinnen & Wenderoth, Trends Cogn Sci 2004; Mechsner et al., Nature 2001; McIntosh et al., Cogn Neuropsychol 2014; Royal Collection Trust (Leonardo's notebooks).\n\n#Shorts #Science #Brain #MirrorWriting #LeonardoDaVinci",
+  "look": "cine",
+  "length": {
+    "arm": "tight",
+    "min": 25,
+    "max": 30,
+    "slot": "2026-12-16T11:30:00+05:30"
+  },
+  "subscribe": {
+    "arm": "none",
+    "slot": "2026-12-16T11:30:00+05:30"
+  },
+  "pinnedComment": "Next up: you could DRIVE to space in about an hour 🚗🚀 Subscribe so you don't miss it!\nb or d?",
+  "tags": [
+    "mirror writing",
+    "left hand",
+    "write backwards",
+    "b or d",
+    "both hands",
+    "brain test",
+    "hand coordination",
+    "Leonardo da Vinci",
+    "mirror image",
+    "brain",
+    "science shorts",
+    "try this",
+    "body test",
+    "CurioPulse"
+  ],
+  "cover": "cover.jpg",
+  "captions": "left-hand-backwards.srt",
+  "youtube": {
+    "publishAt": "auto",
+    "privacy": "private",
+    "categoryId": "27",
+    "language": "en",
+    "madeForKids": false,
+    "syntheticMedia": false,
+    "notifySubscribers": true,
+    "playlist": "Your Brain Is Weird"
+  },
+  "instagram": {
+    "publishAt": "auto",
+    "caption": "Draw a b in the air with BOTH pointer fingers ✍️ Did your left one make a d? Your brain moves your hands like mirror images, so the left one flips it. Leonardo da Vinci wrote his notes backwards too.\n\nb or d? 👇\n\nFollow @curio_pulse_tv for the next one: you could drive to space in about an hour 🚗🚀\n#science #brain #mirrorwriting #leonardodavinci #funfacts #reels",
+    "coverTime": null,
+    "shareToFeed": true
+  },
+  "kind": {
+    "kind": "test",
+    "sub": "hand",
+    "mix": "mix-2026-11",
+    "slot": "2026-12-16T11:30:00+05:30"
+  },
+  "opening": {
+    "arm": "none",
+    "slot": "2026-12-16T11:30:00+05:30"
+  }
+}
