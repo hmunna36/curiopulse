@@ -78,6 +78,8 @@ SC.burst = (lt, t, shot) => {              // lt = time in the shot, t = video t
   position, on the hero's tree). Under `applyCam` it carries the camera as well: world coordinates.
 - lib.js's `mixHex` returns `rgb(...)`, not hex: never feed it to `rgba()` (it parses hex and gives black; jupiter-no-ground's far
   cloud sea came out as a black band). Use fx.js's `mixH`, which returns hex.
+- **`T.W(word)` finds the word's FIRST use** (left-hand-backwards, 16 Dec 2026: `W("ONE")` matched "Left one" and a whole beat's
+  cues landed 5 s early). Anchor a word that is said twice with a phrase (`W("ONE move")`) or a start index (`W(w, 0, find(...))`).
 - `initScenes2()` runs once before frame 0. Build static layers (tiles, cities, star fields) there with seeded
   `mulberry32`. Never use `Math.random`: frames must render identically every time.
 - The x-ray, bone, heart and nerve drawings exist in kit.js and character.js (`drawBones`, `drawHeart`,

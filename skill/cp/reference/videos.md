@@ -121,6 +121,7 @@
 | `pinky-thumb`: "Can Your PINKY Touch Your Thumb ALONE? 🤙" | 29.5 s (tight arm; no pill; TEST · HAND) | https://youtube.com/shorts/fn1WE7KBz7U · 7 Dec 2026 23:30 IST | Business Suite, Instagram only, cover set, 8 Dec 2026 18:30 IST |
 | `same-grey`: "Which Square Is DARKER: A or B? ♟️" | 28.2 s (tight arm; no pill; TEST · FACE OR ILLUSION; opening NONE) | https://youtube.com/shorts/h0p5Buc6KkI · 15 Dec 2026 11:30 IST | Business Suite, Instagram only, cover set, 15 Dec 2026 18:30 IST |
 | `ring-pinky-drumroll`: "Can Your RING and Pinky Do a Drumroll? 🥁" | 28.7 s (tight arm; no pill; TEST · HAND) | https://youtube.com/shorts/IOEPf6R1COc · 15 Dec 2026 23:30 IST | PENDING (16 Dec 2026 18:30 IST slot; not scheduled: a part named .p12 was refused by the browser file guard) |
+| `left-hand-backwards`: "Does Your Left Hand Write BACKWARDS? ✍️" | 28.5 s (tight arm; no pill; TEST · HAND) | https://youtube.com/shorts/Av3cOJIkUkg · 16 Dec 2026 11:30 IST | Business Suite, Instagram only, cover set, 16 Dec 2026 21:00 IST |
 
 From the first /cp Short on, releases are 23:30 IST (11:30 PM) on YouTube (user correction 2 Oct 2026: brain freeze went out at 11:30 AM by mistake) (Data API) and 18:30 IST on Instagram (scheduled in Business Suite through Chrome, because the user's Facebook account is blocked and no Meta API app can exist). Add a row
 here for every new Short, with its links.
@@ -4870,3 +4871,43 @@ MP4 byte for byte. Voice: voice.py sent 588 characters (the first takes 368, a s
   rename a refused file to get it through; the owner decides how the next run sends it.
 - The repo is 5.57 GB on GitHub (publish-short.sh): past the 3.5 GB mark; moving old MP4s to GitHub Releases is the owner's call.
 
+**left-hand-backwards** (the 00:00 routine of 16 Dec 2026, 00:00-01:40 IST, for the same day's 11:30 slot; TEST · HAND, the hand
+Queue's first line, promised by ring-pinky-drumroll's Next-up; tight arm, 60 words -> 28.50 s, 12 bars at 101.1 BPM; hook The Direct
+Address as the test: "Draw a b in the air... with BOTH pointer fingers." (frame 0: through his own eyes, his two hands up over the dusk
+camp table, a light cap on each pointer finger, the stems half drawn, DRAW A b / BOTH FINGERS); the d (orange, left) and the b (cyan,
+right) are finished by 1.56 s; answer "Left one made a d? It's not broken... it's a MIRROR." at 3.73 s (a mirror line drops between
+them: ting, hitstop, punch-in); "Your brain sends both hands ONE move," (a move-card falls from his head, splits at the line, the left
+copy flips to a d, both land on the fingertips and both fingers redraw it); "but your left hand is FLIPPED." (a b sticker on his right
+hand jumps over the line, turning over, and lands on his left hand as a d); "Now make two real b's." (dashed target b's; the left
+finger stalls: STUCK!, kinks the d way, crawls round); "Jammed?" (his straining face; the firefly knots its own trail); "Your brain
+HATES breaking the mirror." (CRACK: shards); "Leonardo da Vinci, a lefty, wrote whole notebooks..." (a page: flying screw, his
+doodle, cursive mirror script writing itself right to left; silence) / "BACKWARDS." (the stamp lands mirror-written, then flips);
+button "Your left hand? Secretly Leonardo." (his finger gets a dark beret, long white hair, a beard and a face; the firefly brings a
+tiny Mona Lisa and bows). Schott 2007 + Swinnen & Wenderoth 2004 (both hands -> mirror writing), Swinnen 2002 + Mechsner 2001 (mirror
+coupling; the cause debated, so only "one move" is said), Kelso 1984, Royal Collection Trust + V&A (Leonardo's mirror notes); no share
+of people claimed. Caption question "b or d?"; YouTube Av3cOJIkUkg (Your Brain Is Weird; cover also set in Studio's vertical slot);
+Reel 16 Dec 21:00 (Business Suite, Instagram only, cover set; 18:30 left to ring-pinky-drumroll's pending Reel). Four renders (qa.py
+24/24 each), a fresh silent reader and its second look; rounds 3 and 4 rebuilt byte for byte. Voice: 373 characters first takes + about
+330 in auditions (hook, button, onemove reworded for length). Lessons:
+- **World (borrow it): `lh_world.js`** on two-beats' camp (tb_world.js) + thumb-pinky-swap's two hands (tpXf) + s7Geo: letters as paths in
+  cm (`lhBuildB`, mirrored for d, a forced 'try' with a stall and a kink), `lhStrokeAt` / `lhTip` (a fingertip on its stroke, resting
+  between strokes), `lhXf` (a pointing hand placed by its fingertip), `lhTrail` (a stroke's glowing trail), `lhCap`, `lhMirrorLine` (drops,
+  flares, glows red, cracks into falling shards), `lhMirrorArrows`, `lhCard` (a move-card that flips), `lhStencil` (dashed target letters),
+  `lhSticker` (a letter badge that flips: a b turned over reads d), `lhPage` (parchment, a flying screw, a bearded doodle, cursive mirror
+  script that writes itself right to left), `lhQuill`, `lhStamp` (lands mirror-written, flips), `lhBeret`, `lhBeard`, `lhHair`,
+  `lhFingerFace`, `lhMona` (a tiny framed Mona Lisa); fireflies-glow's `firefly.js` (ffBug) works with today's engine.
+- **A cue on a single word finds its FIRST use:** `W("ONE")` matched "Left one" at 4.0 s, so the move-card never drew (its whole window
+  was in the past). Anchor single words with a phrase (`W("ONE move")`) or a start index whenever the word is said twice.
+- **A hand seen from behind hides its own letter:** at rest the pointing finger stood on the stem and the fist covered the bowl. Rest
+  each fingertip below and outside its letter (`home` in `lhTip`), so the finished letter shows whole.
+- **Light writing reads mirrored from the front:** draw the trails only in the shots through his eyes; the front shots show his face.
+- **Captions are capitals:** timeline_lib uppercases every word, and a capital B and D are not mirror images. Keep letters lowercase with
+  DISPLAY on that line part (`{"draw a b": ["DRAW", "A", "b"]}`).
+- **What a fresh silent reader could not read:** a translucent glass copy of the right hand flipping onto the left (twice), a flash
+  window of a stamp with text or a CRACK burst ("a tiny circle"), a red flat beret on a finger ("a mushroom or a gnome"). What it read:
+  a letter sticker that jumps over the mirror and lands turned over (b -> d), dashed target letters for the retry, LEONARDO = LEFTY at
+  his portrait, long white hair + a dark beret + a tiny Mona Lisa. The flash-forward was taken out after its two tries (rule 4).
+- **A held pose that drifts back before the loop empties the close-up:** the left hand's lift eased back over the last 0.25 s and the
+  finger dropped out of the button's close-up (two empty frames before the cut). The loop shot is frame 0's own state, so hold the pose
+  to the cut.
+- **Business Suite took the standard 9 MB `.partNN` parts tonight** (six parts, no connection loss; SHA-256 checked in the page).
