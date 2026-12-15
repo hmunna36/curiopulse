@@ -46,8 +46,8 @@ Directed in [`src/script.txt`](src/script.txt), one take per block. The joke tim
 
 | Platform | Link | Release |
 |---|---|---|
-| YouTube Shorts | (after upload) | 16 Dec 2026 11:30 IST |
-| Instagram Reels | (scheduled in Business Suite) | 18:30 or 21:00 IST, after the YouTube release |
+| YouTube Shorts | https://youtube.com/shorts/Av3cOJIkUkg | 16 Dec 2026 11:30 IST (playlist Your Brain Is Weird; cover also set in Studio) |
+| Instagram Reels | scheduled in Business Suite (@curio_pulse_tv only, cover set) | 16 Dec 2026 21:00 IST (18:30 left to ring-pinky-drumroll's pending Reel) |
 
 **Title:** Does Your Left Hand Write BACKWARDS? ✍️ (39 characters)
 

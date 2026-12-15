@@ -34,20 +34,32 @@
   "cover": "cover.jpg",
   "captions": "left-hand-backwards.srt",
   "youtube": {
-    "publishAt": "auto",
+    "publishAt": "2026-12-16T11:30:00+05:30",
     "privacy": "private",
     "categoryId": "27",
     "language": "en",
     "madeForKids": false,
     "syntheticMedia": false,
     "notifySubscribers": true,
-    "playlist": "Your Brain Is Weird"
+    "playlist": "Your Brain Is Weird",
+    "id": "Av3cOJIkUkg",
+    "url": "https://youtube.com/shorts/Av3cOJIkUkg",
+    "uploaded": "2026-12-15T19:47:32.235Z",
+    "thumbnailSet": true,
+    "captionsSet": true,
+    "playlistSet": true,
+    "studioThumbnail": "cover.jpg set in Studio (16 Dec 2026)"
   },
   "instagram": {
-    "publishAt": "auto",
+    "publishAt": "2026-12-16T21:00:00+05:30",
     "caption": "Draw a b in the air with BOTH pointer fingers ✍️ Did your left one make a d? Your brain moves your hands like mirror images, so the left one flips it. Leonardo da Vinci wrote his notes backwards too.\n\nb or d? 👇\n\nFollow @curio_pulse_tv for the next one: you could drive to space in about an hour 🚗🚀\n#science #brain #mirrorwriting #leonardodavinci #funfacts #reels",
     "coverTime": null,
-    "shareToFeed": true
+    "shareToFeed": true,
+    "slotNote": "18:30 left to ring-pinky-drumroll, whose Reel is still pending at that slot (the owner decides how it is sent)",
+    "scheduledVia": "business-suite",
+    "scheduledAt": "2026-12-16T01:35+05:30",
+    "coverSet": true,
+    "postTo": "curio_pulse_tv only (the Facebook Page is paused)"
   },
   "kind": {
     "kind": "test",
