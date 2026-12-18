@@ -49,8 +49,8 @@ Directed in [`src/script.txt`](src/script.txt), one take per block. The joke tim
 
 | Platform | Link | Release |
 |---|---|---|
-| YouTube Shorts | YT_LINK | 19 Dec 2026 11:30 IST (playlist Your Brain Is Weird) |
-| Instagram Reels | IG_STATUS | 19 Dec 2026 18:30 IST |
+| YouTube Shorts | https://youtube.com/shorts/piqFYStr-zg | 19 Dec 2026 11:30 IST (playlist Your Brain Is Weird) |
+| Instagram Reels | @curio_pulse_tv, scheduled in Meta Business Suite (Instagram only, cover set) | 19 Dec 2026 18:30 IST |
 
 **Title:** There's a HOLE in Your Phone 🕳️ (31 characters)
 

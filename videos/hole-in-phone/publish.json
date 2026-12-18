@@ -36,20 +36,27 @@
   "cover": "cover.jpg",
   "captions": "hole-in-phone.srt",
   "youtube": {
-    "publishAt": "auto",
+    "publishAt": "2026-12-19T11:30:00+05:30",
     "privacy": "private",
     "categoryId": "27",
     "language": "en",
     "madeForKids": false,
     "syntheticMedia": false,
     "notifySubscribers": true,
-    "playlist": "Your Brain Is Weird"
+    "playlist": "Your Brain Is Weird",
+    "id": "piqFYStr-zg",
+    "url": "https://youtube.com/shorts/piqFYStr-zg",
+    "uploaded": "2026-12-18T20:21:55.399Z",
+    "thumbnailSet": true,
+    "captionsSet": true,
+    "playlistSet": true
   },
   "instagram": {
-    "publishAt": "auto",
+    "publishAt": "2026-12-19T18:30:00+05:30",
     "caption": "Peek through your fist with one eye 👀 Phone in front of the OTHER eye, look far away, keep both eyes open... there's a hole in your phone 🕳️ Relax, the hole's in your head: each eye sends its own picture, and your brain cuts and pastes them into ONE. Shut the fist eye and it's fixed. And hello, nose 👃\n\nHole or no hole? 👇\n\nFollow @curio_pulse_tv for the next one: can both your fingers circle the SAME way? 🔄\n#science #brain #opticalillusion #illusion #funfacts #reels",
     "coverTime": null,
-    "shareToFeed": true
+    "shareToFeed": true,
+    "scheduledVia": "business-suite"
   },
   "kind": {
     "kind": "test",
