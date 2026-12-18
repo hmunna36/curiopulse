@@ -647,8 +647,10 @@
       "title": "Does Your Left Hand Write BACKWARDS? ✍️",
       "publishAt": "2026-12-16T06:00:00.000Z",
       "question": "b or d?",
-      "status": "queued",
-      "queued": "2026-12-15T19:47:41.396Z"
+      "status": "posted",
+      "queued": "2026-12-15T19:47:41.396Z",
+      "commentId": "Ugwm3WizXypwlQ9WHAl4AaABAg",
+      "note": "the channel had commented already"
     },
     {
       "videoId": "xOtIYEr2nPI",
@@ -656,8 +658,10 @@
       "title": "Before Trees, Earth Grew 8-Metre MUSHROOMS 🍄",
       "publishAt": "2026-12-16T18:00:00.000Z",
       "question": "🍄 Bonus: Prototaxites means \"first yew\": the man who named it in 1859 thought it was a rotten tree.\nTree or mushroom: what did you guess? 🌲",
-      "status": "queued",
-      "queued": "2026-12-15T21:46:03.865Z"
+      "status": "posted",
+      "queued": "2026-12-15T21:46:03.865Z",
+      "commentId": "UgzLeKMOe-aBaRFch3x4AaABAg",
+      "note": "the channel had commented already"
     }
   ]
 }

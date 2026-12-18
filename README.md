@@ -136,6 +136,7 @@ YouTube [@CurioPulseExplains](https://www.youtube.com/@CurioPulseExplains) · In
 | Can Your RING and Pinky Do a Drumroll? | 29 s | [`videos/ring-pinky-drumroll`](videos/ring-pinky-drumroll) | [15 Dec 2026](https://youtube.com/shorts/IOEPf6R1COc) |
 | Does Your Left Hand Write BACKWARDS? | 28 s | [`videos/left-hand-backwards`](videos/left-hand-backwards) | [16 Dec 2026](https://youtube.com/shorts/Av3cOJIkUkg) |
 | Before Trees, Earth Grew 8-Metre MUSHROOMS | 33 s | [`videos/giant-mushrooms`](videos/giant-mushrooms) | [16 Dec 2026](https://youtube.com/shorts/xOtIYEr2nPI) |
+| There's a HOLE in Your Phone | 28 s | [`videos/hole-in-phone`](videos/hole-in-phone) | YT_LINK |
 
 Each folder has:
 - the finished MP4;

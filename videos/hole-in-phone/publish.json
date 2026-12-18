@@ -1,0 +1,64 @@
+{
+  "slug": "hole-in-phone",
+  "file": "hole-in-phone-short.mp4",
+  "title": "There's a HOLE in Your Phone 🕳️",
+  "description": "Make a fist like a little telescope and peek through it with one eye. Hold your phone in front of the OTHER eye, right next to the far end of your fist. Look far away, keep both eyes open... and there's a hole in your phone.\n\nRelax. The hole's in your head. One eye is looking across the room, the other one sees your phone, and your brain wants ONE picture. So it cuts a piece out of one and pastes it into the other. Shut the fist eye and your phone is fixed. And hello, nose! It's always in the picture: your brain just edits it out.\n\nNo hole? Swap eyes, and look at something far away, not at the phone.\n\nHole or no hole?\n\nNext up: can both your fingers circle the SAME way? 🔄\nSubscribe to CurioPulse for a new test you can try on yourself.\n\nThe science: this is the old \"hole in your hand\" illusion, done with a fist and a phone instead of a paper tube and a hand. Each eye sends its own picture and the brain combines them into one (American Academy of Ophthalmology, Museum of the Eye; US National Eye Institute; Scientific American). Your nose blocks part of each eye's view all the time, and the brain normally leaves it out (Live Science, with Michael Webster, University of Nevada, Reno; IFLScience on Elio Quiroga Rodríguez's review).\n\n#Shorts #Science #OpticalIllusion #Illusion #Brain #Eyes #FunFacts",
+  "look": "cine",
+  "length": {
+    "arm": "tight",
+    "min": 25,
+    "max": 30,
+    "slot": "2026-12-19T11:30:00+05:30"
+  },
+  "subscribe": {
+    "arm": "none",
+    "slot": "2026-12-19T11:30:00+05:30"
+  },
+  "pinnedComment": "Next up: can both your fingers circle the SAME way? 🔄 Subscribe so you don't miss it!\nHole or no hole? 🕳️",
+  "tags": [
+    "hole in your hand illusion",
+    "hole in your phone",
+    "hole in hand trick",
+    "optical illusion",
+    "illusion you can try",
+    "eye test",
+    "eye trick",
+    "brain test",
+    "brain trick",
+    "binocular vision",
+    "why can't you see your nose",
+    "two eyes one picture",
+    "try this",
+    "science facts",
+    "fun facts",
+    "curiopulse"
+  ],
+  "cover": "cover.jpg",
+  "captions": "hole-in-phone.srt",
+  "youtube": {
+    "publishAt": "auto",
+    "privacy": "private",
+    "categoryId": "27",
+    "language": "en",
+    "madeForKids": false,
+    "syntheticMedia": false,
+    "notifySubscribers": true,
+    "playlist": "Your Brain Is Weird"
+  },
+  "instagram": {
+    "publishAt": "auto",
+    "caption": "Peek through your fist with one eye 👀 Phone in front of the OTHER eye, look far away, keep both eyes open... there's a hole in your phone 🕳️ Relax, the hole's in your head: each eye sends its own picture, and your brain cuts and pastes them into ONE. Shut the fist eye and it's fixed. And hello, nose 👃\n\nHole or no hole? 👇\n\nFollow @curio_pulse_tv for the next one: can both your fingers circle the SAME way? 🔄\n#science #brain #opticalillusion #illusion #funfacts #reels",
+    "coverTime": null,
+    "shareToFeed": true
+  },
+  "kind": {
+    "kind": "test",
+    "sub": "face",
+    "mix": "mix-2026-11",
+    "slot": "2026-12-19T11:30:00+05:30"
+  },
+  "opening": {
+    "arm": "none",
+    "slot": "2026-12-19T11:30:00+05:30"
+  }
+}

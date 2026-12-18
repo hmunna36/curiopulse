@@ -1,0 +1,33 @@
+# Narration for "There's a HOLE in Your Phone 🕳️"
+# Voice: ElevenLabs eleven_v3, Jessica (cgSgspJ2msm6clMCkdW9), stability 0 ("creative"): the channel narrator.
+# One "## <id> gap=<s>" block per take. gap = silence held BEFORE the block; the comedic timing lives there.
+# The loop: the last line is unfinished on purpose ("So never pay a raccoon who says...") and the first line finishes
+# it ("There's a hole in your phone."). The button's take is the first half of one read of the whole sentence
+# (seed 22), so its last word hangs the way a quote is introduced. Nobody says "subscribe"; nothing comes after it.
+
+## claim gap=0.06 tighten=0.22 tempo=1.00
+There's a hole in your phone.
+
+## hook gap=0.12 tighten=0.22 tempo=1.06
+Peek through your fist. Phone over the OTHER eye.
+
+## answer gap=0.26 tighten=0.32 tempo=1.00
+Relax. The hole's in your HEAD.
+
+## eyes gap=0.62 tighten=0.26 tempo=1.05
+One eye looks across the room. The other sees your phone.
+
+## paste gap=0.26 tighten=0.24 tempo=1.04
+Your brain wants ONE picture, so it cuts and pastes.
+
+## fixed gap=0.45 tighten=0.50 tempo=1.00
+Shut the fist eye... fixed!
+
+## nose gap=0.80 tighten=0.30 hold=0.44 tempo=1.00
+And hello, NOSE!
+
+## edits gap=0.42 tighten=0.32 tempo=1.02
+It's always there. Your brain edits it out.
+
+## button gap=1.05 tighten=0.30 tempo=1.00
+So never pay a raccoon who says...
