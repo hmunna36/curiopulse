@@ -281,8 +281,9 @@ Instagram is back:
    - **Then look at the Short's own thumbnail in Studio** (hiccups 6 Oct 2026: grey; spicy-food 7 Oct: an automatic
      frame). The API's `thumbnails.set` does not fill the vertical slot Studio's Shorts list shows, and the public
      `i.ytimg.com/vi/<id>/mq2.jpg` serves a placeholder for every private video, so it cannot tell. In Claude in
-     Chrome open `https://studio.youtube.com/video/<id>/edit` (the direct URL opens the right channel; never use the
-     channel switcher), copy cover.jpg into the scratchpad, `find` the Thumbnail section's file input, `file_upload`
+     Chrome open CurioPulse's own Shorts list, `https://studio.youtube.com/channel/UCcHytrm7gyF5kshq-5cSaWA/videos/short?authuser=0`,
+     and click the Short's title (19 Dec 2026: the bare `/video/<id>/edit` address, and the list without `?authuser=0`,
+     opened an "Oops" page, because this Chrome's default is another channel; never use the channel switcher), copy cover.jpg into the scratchpad, `find` the Thumbnail section's file input, `file_upload`
      it, wait for "Uploading..." to end, click `ytcp-button#save` from JavaScript and wait for "Changes saved". If
      Chrome is not connected or Studio opens another channel, leave it and report it as pending.
    - **The captions can fail on quota** (29 Oct 2026, wombat-cubes): the 10,000 units a day are shared with Visual Algo

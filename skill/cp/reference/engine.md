@@ -265,6 +265,9 @@ CAMERA["flash"] = [[cues["ff"], 0.6, cues["click"] + 0.3, {"win": [770, 690, 190
   and last frame and the frames either side, and Read them: the later picture must read in half a second.
 - Never hold a Short for it: if the flash still reads badly after two tries (another moment of the later shot, another
   place or size for the window), take it out, say why in `NOTES.md` (rule 4) and in the report, and ship.
+- **Plan a window only for ONE big shape on a plain ground, over a moment when nothing else happens** (19 Dec 2026: it failed
+  both tries with fresh viewers on left-hand-backwards and on hole-in-phone; a scene 250 px wide cannot be read in half a
+  second and it pulls the eye off the joke under it). Otherwise write "none" in `NOTES.md` from the start.
 - **The rhythm** (direction.md rule 11): timeline_lib prints `rhythm: N shots, average X s, longest Y s` from the shots,
   every cue named `cut_*` (a hard change of framing inside one shot) and a full-frame flash, and says so when the
   average is over 2.2 s or a shot over 3.2 s. A new framing of the same world is one line:

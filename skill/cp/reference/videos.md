@@ -123,6 +123,7 @@
 | `ring-pinky-drumroll`: "Can Your RING and Pinky Do a Drumroll? 🥁" | 28.7 s (tight arm; no pill; TEST · HAND) | https://youtube.com/shorts/IOEPf6R1COc · 15 Dec 2026 23:30 IST | PENDING (16 Dec 2026 18:30 IST slot; not scheduled: a part named .p12 was refused by the browser file guard) |
 | `left-hand-backwards`: "Does Your Left Hand Write BACKWARDS? ✍️" | 28.5 s (tight arm; no pill; TEST · HAND) | https://youtube.com/shorts/Av3cOJIkUkg · 16 Dec 2026 11:30 IST | Business Suite, Instagram only, cover set, 16 Dec 2026 21:00 IST |
 | `giant-mushrooms`: "Before Trees, Earth Grew 8-Metre MUSHROOMS 🍄" | 33.4 s (short arm; no pill; CURIOUS) | https://youtube.com/shorts/xOtIYEr2nPI · 16 Dec 2026 23:30 IST | Business Suite, Instagram only, cover set, 17 Dec 2026 18:30 IST |
+| `hole-in-phone`: "There's a HOLE in Your Phone 🕳️" | 28.1 s (tight arm; no pill; TEST · FACE OR ILLUSION; opening NONE) | https://youtube.com/shorts/piqFYStr-zg · 19 Dec 2026 11:30 IST | Business Suite, Instagram only, cover set, 19 Dec 2026 18:30 IST |
 
 From the first /cp Short on, releases are 23:30 IST (11:30 PM) on YouTube (user correction 2 Oct 2026: brain freeze went out at 11:30 AM by mistake) (Data API) and 18:30 IST on Instagram (scheduled in Business Suite through Chrome, because the user's Facebook account is blocked and no Meta API app can exist). Add a row
 here for every new Short, with its links.
@@ -4948,3 +4949,46 @@ no retakes. Lessons:
 - **A bright sun in the glow layer washes out a cream world:** a 420 px bloom at 0.55 over pale columns turned whole frames white;
   230 px at 0.28 with a 100 px core at 0.55, and the sun moved higher, kept it vivid.
 - **A four-word caption on one line shrinks:** "Now some scientists think" was drawn small to fit; give it two lines.
+
+**hole-in-phone** (the 00:00 routine of 19 Dec 2026, 00:02-about 02:10 IST, for the same day's 11:30 slot; TEST · FACE OR ILLUSION, the face
+queue's first line, opening NONE; tight arm, 65 words -> 28.10 s, 12 bars at 102.5 BPM; hook The Impossible Claim, told to the viewer:
+"There's a hole in your phone." (frame 0: a phone clinic at night, him close on the counter already doing the test, a fist on one eye,
+the phone on the other, his eye staring out of a hole in the phone, a raccoon doctor pointing at it); "Peek through your fist. Phone
+over the OTHER eye." (LOOK FAR AWAY, then BOTH EYES OPEN in the same place; POP, a dark hole, then his eye in it); answer "Relax. The
+hole's in your HEAD." at 4.89 s (the raccoon peels the hole off like a sticker, holds it up by its rim, leaps and slaps it on his
+forehead: the brain looks out and waves); "One eye looks across the room. The other sees your phone." (through the fist: a lucky cat;
+through the other eye: the phone playing this very Short); "Your brain wants ONE picture, so it cuts and pastes." (the brain under two
+round windows with eyelids, his own nose between them with a note: IGNORE; scissors, the cat pasted on the phone); "Shut the fist
+eye... fixed!" (the raccoon: NOOO!; the hole zips shut); "And hello, NOSE!" (a pink tip, 0.38 s of silence, the nose; HONK); "It's
+always there. Your brain edits it out." (three photos with the same nose; a nose-shaped patch, ACHOO!); button "So never pay a raccoon
+who says..." (his coat full of holes, $5 to $99; a fresh one goes on the phone) straight into the hook: one sentence over the loop.
+Sources: AAO Museum of the Eye, US National Eye Institute, Scientific American, Science Buddies, Live Science (Michael Webster),
+IFLScience. Nobody tried the fist-and-phone version on a person (said in the README and the report). Caption question "Hole or no
+hole?"; YouTube piqFYStr-zg (Your Brain Is Weird; cover also set in Studio's vertical slot, which showed an automatic frame); Reel 19 Dec 18:30 (Business Suite, Instagram only, cover set; 5 standard .partNN parts). Six full renders (qa.py 24/24 on every one), a fresh silent
+reader, two more fresh viewers; voice: 1,553 characters with the retakes (100,340 left). Lessons:
+- **World (borrow it): `hp_cast.js` + `hp_world.js`**: the phone clinic (`hpClinic`: a neon sign, shelves of tiny phones in beds
+  `hpBed`, rain on the window, a counter and a first-aid box), a raccoon doctor (`hpRac` / `hpRacAt`: moods bored, focus, grin, shock,
+  laugh, sad, curious, deadpan; arms to targets, pointing or flat paws, a coat that opens on rows of holes), a cartoon portable hole
+  (`hpHole` with a jig and anything drawn inside, `hpPeel` the sticker's fold, `hpEye` an eye in it), his fist as a telescope
+  (`hpFist`), the phone from behind and from his side (`hpPhoneBack`, `hpScreen`: this very Short playing on it, `hpOwnHand`), the
+  view through a fist (`hpTunnel`) and eyelids as a transition (`hpLids`), a lucky cat on a far wall (`hpFarWall`, `hpCat`), the inside
+  of his head with two eye windows (`hpHeadBack`, `hpWindow`), the brain (`hpBrain`: dithering, waving, scissors), his own nose at the
+  edge of the picture (`hpNose`: sniff, squash; `hpNosePath`), photos on a line (`hpPrint`, `hpPeg`), shouts and tags (`hpShout`, `hpTag`).
+- **The half-second preview window failed its two tries again** (as on left-hand-backwards): a scene 250 px wide cannot be read in
+  0.5 s, and it pulls the eye off the joke that runs under it. Plan it only for one big shape on a plain ground, over a moment when
+  nothing else happens; else write "none" from the start. Without it the peel (that second's joke) could start 0.19 s sooner.
+- **A picture inside the picture obeys the trick too:** on the phone's screen the little him kept his fist eye open after "shut the
+  fist eye", the opposite of the trick. Every copy of the hero follows the same cue.
+- **The same thing in two shots carries on across the cut:** the hole had shrunk to half in one shot and was big again in the next.
+- **What fresh viewers misread, and what worked:** a hole held on one arm = a frying pan, low over his ears = a hat (both paws, by the
+  rim, clear of the ears); the covered nose = a party hat (a plain nose with a note on it); a square patch hid the cat (a patch in the
+  nose's own shape); the patch jumped for no reason (ACHOO! at the nostril); three orders in two places (one tag at a time, same place).
+- **The trick solved = the Short looks over:** at 19.5 s the fresh reader would have swiped. Let the next surprise show before the
+  pause (the pink tip slides in and sniffs on "hello", and the second character sees it first).
+- **A character who changes sides needs an exit and an entrance** (he drops out on the left, hops in on the right).
+- **A whip right after a gag eats its reaction:** a hard cut after "fixed!", and a smash cut INTO the punchline ("in your / HEAD").
+- **A held beat inside a take:** `hold=<seconds>` on a block in script.txt (new in voice.py) opens the pause before its last word.
+- **One too-hot hit pushes every other gag down** (the limiter): set the biggest hit first (NOSE), then bring the others up to it.
+- **Studio opened the wrong channel:** the bare `/video/<id>/edit` address said "Oops" (this Chrome's default is now another
+  channel); CurioPulse's own Shorts list with `?authuser=0`, then a click on the title, works (publish.md, step 2).
+- **The full MP4 is too big for the owner's phone** (41 MB against a 30 MB limit on sent files): send a smaller copy too.

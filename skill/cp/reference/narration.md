@@ -22,7 +22,7 @@
 ## script.txt
 
 ```
-## <id> gap=<seconds> [tighten=0|<seconds>] [tempo=1.0x]
+## <id> gap=<seconds> [tighten=0|<seconds>] [hold=<seconds>] [tempo=1.0x]
 [tag] The line, written the way a person says it... with pauses as "..." and emphasis in CAPS.
 ```
 
@@ -36,6 +36,11 @@
 - **`tighten=0`** keeps the take's own pauses (jokes, whispers, reveals). Otherwise pauses longer than 0.42 s are
   cut to 0.30 s. **`tighten=0.45`** (any number, since 2 Oct 2026) keeps pauses but caps them at that length: the
   comic beat stays, shorter. It is free (no API call), so it is the first tool when a Short runs long.
+- **`hold=0.44`** (since 19 Dec 2026, hole-in-phone) opens the pause before the block's LAST word to that length by
+  putting silence in the middle of the pause the take already has: the held beat before a punch word ("And hello...
+  NOSE!") without a new take. `tighten` can only shorten a pause; Jessica often lets the word before it ring into the
+  gap, so measure the true silence in `voice.wav` afterwards, not the stamps. It stops with a message when the take has
+  no pause there.
 - **`tempo`:** 1.03–1.06 for explanation blocks, 1.00 for jokes, whispers and reveals. Never above 1.08: Jessica
   starts to sound rushed.
 - **A performed yawn (yawning-contagious, 2 Oct 2026):** `and then... [yawning] yoooou.` made Jessica yawn the word

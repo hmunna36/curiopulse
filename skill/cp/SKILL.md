@@ -389,7 +389,8 @@ Read each reference file when you reach its phase. They are short; don't skip th
     - put the YouTube link, both release times and the queue status into the README and the root table;
     - commit and push again with publish-short.sh. Nothing may stay uncommitted, or the cleanup refuses.
 18. **Deliver** (keep it short):
-    - `SendUserFile` the MP4 and `cover.jpg` (`display: "render"`);
+    - `SendUserFile` the MP4 and `cover.jpg` (`display: "render"`); files over 30 MB do not reach the owner's phone, so also
+      send a smaller copy made in the scratchpad (H.264 main, crf 22, about 15 MB);
     - a message that starts with what nobody could verify (direction.md rule 21: nobody heard the mix, nobody
       watched it at speed on a phone), then the title, length and length arm, loudness, the YouTube link and release time, the Instagram
       release time, the story in one line, the test the viewer does, when the answer starts (seconds), the QA rounds
