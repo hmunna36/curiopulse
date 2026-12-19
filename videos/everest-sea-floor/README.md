@@ -55,8 +55,8 @@ Directed in [`src/script.txt`](src/script.txt), one take per block. The joke tim
 
 | Platform | Link | Release |
 |---|---|---|
-| YouTube Shorts | https://youtube.com/shorts/… | 20 Dec 2026 23:30 IST |
-| Instagram Reels | … | 21 Dec 2026 18:30 IST |
+| YouTube Shorts | https://youtube.com/shorts/tB9b4WB22AQ | 20 Dec 2026 23:30 IST (playlist Strange Nature; cover also set in Studio's Shorts thumbnail slot) |
+| Instagram Reels | scheduled in Meta Business Suite (Instagram only, cover.jpg as the cover) | 21 Dec 2026 18:30 IST |
 
 **Title:** The Top of EVEREST Is the Bottom of a SEA 🌊
 
@@ -169,6 +169,9 @@ words, a caption that flashed by, no caption over the flash-forward, confetti ke
 1 mm bar and ASIA clear of the app's buttons after the punch-in, a jolt as he lands on "floor", richer rock; round 3 dust that hides
 his legs, louder ice axes; round 4 ASIA's name rides in with its land, YEP in green on the orange bug. Nobody heard the mix by ear or
 watched it at speed on a phone.
+
+Rebuild proof: `src/build.sh` in a clean copy, from the cached takes, gave the same sound and the same captions, and 1,001 of 1,003
+identical frames (`film-diff.py`; the two others differ by a mean of 0.1 of 255, which cannot be seen).
 
 ## Rebuild
 

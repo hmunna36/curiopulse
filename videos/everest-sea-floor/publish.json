@@ -38,20 +38,27 @@
   "cover": "cover.jpg",
   "captions": "everest-sea-floor.srt",
   "youtube": {
-    "publishAt": "auto",
+    "publishAt": "2026-12-20T23:30:00+05:30",
     "privacy": "private",
     "categoryId": "27",
     "language": "en",
     "madeForKids": false,
     "syntheticMedia": false,
     "notifySubscribers": true,
-    "playlist": "Strange Nature"
+    "playlist": "Strange Nature",
+    "id": "tB9b4WB22AQ",
+    "url": "https://youtube.com/shorts/tB9b4WB22AQ",
+    "uploaded": "2026-12-19T22:09:42.765Z",
+    "thumbnailSet": true,
+    "captionsSet": true,
+    "playlistSet": true
   },
   "instagram": {
-    "publishAt": "auto",
+    "publishAt": "2026-12-21T18:30:00+05:30",
     "caption": "The top of Everest is the bottom of a sea 🌊🏔️ The rock up there is an old sea floor, from before trees existed. Then India crashed into Asia and pushed it 8,849 metres up. And it's still pushing, about as fast as your fingernails grow 💅 So a sea bug got to the top first 🥇\n\nClimb or elevator? 👇\n\nFollow @curio_pulse_tv for the next one: stare at one X and our hiker VANISHES 👻\n#everest #geology #mountains #science #funfacts #reels",
     "coverTime": 0,
-    "shareToFeed": true
+    "shareToFeed": true,
+    "scheduledVia": "business-suite"
   },
   "kind": {
     "kind": "curious",
