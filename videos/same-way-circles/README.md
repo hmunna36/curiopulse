@@ -49,8 +49,8 @@ Directed in [`src/script.txt`](src/script.txt), one take per block. The joke tim
 
 | Platform | Link | Release |
 |---|---|---|
-| YouTube Shorts | https://youtube.com/shorts/YTID | 20 Dec 2026 11:30 IST (playlist Your Brain Is Weird) |
-| Instagram Reels | IGLINK | 20 Dec 2026 18:30 IST |
+| YouTube Shorts | https://youtube.com/shorts/3hVyBFwPz-I | 20 Dec 2026 11:30 IST (playlist Your Brain Is Weird) |
+| Instagram Reels | @curio_pulse_tv, scheduled in Meta Business Suite (Instagram only, cover set) | 20 Dec 2026 18:30 IST |
 
 **Title:** Can You Circle Both Fingers the SAME Way? 🔄 (43 characters)
 
@@ -163,6 +163,9 @@ a fresh viewer after the third (stills, the spoken words and the list of earlier
 | 10 | Packaging | 9 | a 43-character question; the cover reads small; caption and description end on "Left or right?" |
 | 11 | The loop | 9 | 0.67 s after the last word; the last frame is one step of the ring before frame 0 |
 | 12 | Direction record | 8 | all 21 rules answered; rule 4 (flash-forward) declined with its reason, rule 6 held at 2.63 s instead of 3 |
+
+**Rebuild proof:** `src/build.sh`, run on a separate copy of `src/` with the saved voice takes, gave the same film: 845 of 845
+frames, the sound and the captions are identical.
 
 **Not verified by anyone:** nobody heard the mix (its levels are measured), nobody watched it at full speed on a phone, and nobody tried
 the test on a person for this Short.

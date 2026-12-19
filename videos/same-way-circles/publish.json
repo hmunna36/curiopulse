@@ -37,20 +37,27 @@
   "cover": "cover.jpg",
   "captions": "same-way-circles.srt",
   "youtube": {
-    "publishAt": "auto",
+    "publishAt": "2026-12-20T11:30:00+05:30",
     "privacy": "private",
     "categoryId": "27",
     "language": "en",
     "madeForKids": false,
     "syntheticMedia": false,
     "notifySubscribers": true,
-    "playlist": "Your Brain Is Weird"
+    "playlist": "Your Brain Is Weird",
+    "id": "3hVyBFwPz-I",
+    "url": "https://youtube.com/shorts/3hVyBFwPz-I",
+    "uploaded": "2026-12-19T19:27:38.699Z",
+    "thumbnailSet": true,
+    "captionsSet": true,
+    "playlistSet": true
   },
   "instagram": {
-    "publishAt": "auto",
+    "publishAt": "2026-12-20T18:30:00+05:30",
     "caption": "Circle both your pointer fingers the SAME way 🔄 Now faster... did one flip? Your brain runs your hands like an eggbeater: one crank, two whisks, OPPOSITE ways 🥚 Touch your fingertips together and it's suddenly easy: two fingers just became ONE. And when doctors cut the bridge between the two halves of the brain to calm severe seizures, one hand could lap the other 🏁\n\nWhich one flipped? Left or right? 👇\n\nFollow @curio_pulse_tv for the next one: can your thumb reach your pinky UNTWISTED? 🤙\n#science #brain #braintest #trythis #funfacts #reels",
     "coverTime": 0,
-    "shareToFeed": true
+    "shareToFeed": true,
+    "scheduledVia": "business-suite"
   },
   "kind": {
     "kind": "test",

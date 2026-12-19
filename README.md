@@ -137,7 +137,7 @@ YouTube [@CurioPulseExplains](https://www.youtube.com/@CurioPulseExplains) · In
 | Does Your Left Hand Write BACKWARDS? | 28 s | [`videos/left-hand-backwards`](videos/left-hand-backwards) | [16 Dec 2026](https://youtube.com/shorts/Av3cOJIkUkg) |
 | Before Trees, Earth Grew 8-Metre MUSHROOMS | 33 s | [`videos/giant-mushrooms`](videos/giant-mushrooms) | [16 Dec 2026](https://youtube.com/shorts/xOtIYEr2nPI) |
 | There's a HOLE in Your Phone | 28 s | [`videos/hole-in-phone`](videos/hole-in-phone) | [19 Dec 2026](https://youtube.com/shorts/piqFYStr-zg) |
-| Can You Circle Both Fingers the SAME Way? | 28 s | [`videos/same-way-circles`](videos/same-way-circles) | 20 Dec 2026 |
+| Can You Circle Both Fingers the SAME Way? | 28 s | [`videos/same-way-circles`](videos/same-way-circles) | [20 Dec 2026](https://youtube.com/shorts/3hVyBFwPz-I) |
 
 Each folder has:
 - the finished MP4;
