@@ -658,8 +658,10 @@
       "title": "There's a HOLE in Your Phone 🕳️",
       "publishAt": "2026-12-19T06:00:00.000Z",
       "question": "Hole or no hole? 🕳️",
-      "status": "queued",
-      "queued": "2026-12-18T20:22:04.183Z"
+      "status": "posted",
+      "queued": "2026-12-18T20:22:04.183Z",
+      "commentId": "Ugx3kIWy24z8ZgcTezZ4AaABAg",
+      "note": "the channel had commented already"
     }
   ]
 }

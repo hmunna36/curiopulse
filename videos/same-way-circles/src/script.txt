@@ -1,0 +1,33 @@
+# Narration for "Can You Circle Both Fingers the SAME Way? 🔄"
+# Voice: ElevenLabs eleven_v3, Jessica (cgSgspJ2msm6clMCkdW9), stability 0 ("creative"): the channel narrator.
+# One "## <id> gap=<s>" block per take. gap = silence held BEFORE the block; the comedic timing lives there.
+# The loop: the last line sends the viewer back into the test ("Now let GO.") and the first line is that test
+# ("Circle both your fingers the same way."). Nobody says "subscribe"; nothing comes after the last line.
+# 56 words (the tight arm, 25-30 s: 55-64 words). Takes: hook seed 8, answer seed 3, button seed 1 (auditioned).
+
+## hook gap=0.05 tighten=0.22 tempo=1.04
+Circle both your fingers the same way, now FASTER!
+
+## answer gap=0.38 tighten=0.24 tempo=1.04
+One flipped? Your brain is an eggbeater!
+
+## mech gap=0.50 tighten=0.26 tempo=1.03
+One crank... two whisks... OPPOSITE ways.
+
+## touch gap=0.38 tighten=0.24 tempo=1.05
+Now touch your fingertips together, and circle.
+
+## easy gap=0.48 tighten=0.28 tempo=1.00
+[excited] Same way? EASY!
+
+## one gap=0.30 tighten=0.24 tempo=1.04
+Two fingers just became ONE whisk.
+
+## cut gap=0.62 tighten=0.26 tempo=1.05
+[curious] When doctors cut that gear to calm seizures...
+
+## lapped gap=0.62 tighten=0.28 tempo=1.00
+one hand LAPPED the other!
+
+## button gap=0.50 tighten=0.26 tempo=1.03
+Still circling? Now let GO.
