@@ -1,0 +1,35 @@
+# Narration for "The Top of EVEREST Is the Bottom of a SEA 🌊" (CURIOUS, short arm 30-35 s, 66-76 words; no pill; the loop)
+# Voice: ElevenLabs eleven_v3, Jessica (cgSgspJ2msm6clMCkdW9), stability 0 ("creative"): the channel narrator.
+# One "## <id> gap=<s>" block per take. gap = silence held BEFORE the block; the comedic timing lives there.
+# Hook formula: The Impossible Claim, said to "you". A chain of short surprising lines, each a new picture; the only
+# "how" is one picture (India pushes the sea floor up). The running device: a sunbathing sea bug (a trilobite) that never
+# changes its pose for 450 million years. The button runs into the hook: "It took the elevator. / You climb Everest..."
+# The long gap before `first` is the elevator ride (muzak, the metres counting up, DING). The answer's held pause before
+# "before TREES existed" is where the flash-forward sits.
+
+## hook gap=0.10 tighten=0.34 tempo=1.03
+[excited] You climb Everest and you're standing on the sea floor!
+
+## answer gap=0.42 hold=0.62@before tempo=1.00
+Yep! This was a warm, sunny sea, before TREES existed.
+
+## bugs gap=0.35 tighten=0.34 tempo=1.00
+Its sea bugs? [whispers] Still in the ROCK.
+
+## crash gap=0.35 tighten=0.34 tempo=1.04
+Then India CRASHED into Asia!
+
+## still gap=0.50 tighten=0.40 tempo=1.00
+[deadpan] It's STILL crashing. About as fast as your fingernails grow.
+
+## up gap=0.35 tighten=0.60 tempo=1.00
+And the sea floor had nowhere to go... but UP!
+
+## first gap=3.00 tighten=0.34 tempo=1.00
+So who reached the top of Everest first?
+
+## bug gap=0.55 tighten=0 tempo=1.00
+A sea BUG.
+
+## button gap=0.45 tighten=0.34 tempo=1.00
+It took the elevator.

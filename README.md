@@ -138,6 +138,7 @@ YouTube [@CurioPulseExplains](https://www.youtube.com/@CurioPulseExplains) · In
 | Before Trees, Earth Grew 8-Metre MUSHROOMS | 33 s | [`videos/giant-mushrooms`](videos/giant-mushrooms) | [16 Dec 2026](https://youtube.com/shorts/xOtIYEr2nPI) |
 | There's a HOLE in Your Phone | 28 s | [`videos/hole-in-phone`](videos/hole-in-phone) | [19 Dec 2026](https://youtube.com/shorts/piqFYStr-zg) |
 | Can You Circle Both Fingers the SAME Way? | 28 s | [`videos/same-way-circles`](videos/same-way-circles) | [20 Dec 2026](https://youtube.com/shorts/3hVyBFwPz-I) |
+| The Top of EVEREST Is the Bottom of a SEA | 33 s | [`videos/everest-sea-floor`](videos/everest-sea-floor) | 20 Dec 2026 |
 
 Each folder has:
 - the finished MP4;

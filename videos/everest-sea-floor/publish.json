@@ -1,0 +1,64 @@
+{
+  "slug": "everest-sea-floor",
+  "file": "everest-sea-floor-short.mp4",
+  "title": "The Top of EVEREST Is the Bottom of a SEA 🌊",
+  "description": "Climb to the very top of Mount Everest and you're standing on a sea floor. 🌊🏔️ The rock at the summit is limestone from a warm, shallow sea about 450 million years old. That's older than trees. Then India crashed into Asia (it still is, about as fast as your fingernails grow) and pushed the sea floor 8,849 metres into the sky.\n\nSo a sea bug got to the top long before any climber did. 🥇\n\nClimb or elevator? 👇\n\nSubscribe for a new strange question every day.\n\nThe science: the summit limestone is Ordovician, and it holds tiny broken pieces of trilobites, sea lilies and other sea creatures, only about a millimetre across, so you need a microscope (Sakai and colleagues, Island Arc, 2005; IUGS Geological Heritage Sites; Montana State University). The oldest fossil trees we know are about 390 million years old (Cardiff University, 2024). India still pushes into Asia at roughly 4 to 5 cm a year (USGS); fingernails grow about 3.5 mm a month, so about 4 cm a year (Yaemsiri and colleagues, 2010). The big fossils in the drawn rock, the cocktail and the elevator are jokes. The first climbers known to reach the summit were Tenzing Norgay and Edmund Hillary, on 29 May 1953.\n\n#Shorts #Everest #Geology #Science #Mountains #Nature #FunFacts",
+  "look": "cine",
+  "length": {
+    "arm": "short",
+    "min": 30,
+    "max": 35,
+    "slot": "2026-12-20T23:30:00+05:30"
+  },
+  "subscribe": {
+    "arm": "none",
+    "slot": "2026-12-20T23:30:00+05:30"
+  },
+  "pinnedComment": "Next up: stare at one X and our hiker VANISHES 👻 Subscribe so you don't miss it!\nBonus fact: Everest is still growing, by a few millimetres a year. Climb or elevator? 🏔️",
+  "tags": [
+    "mount everest",
+    "everest",
+    "everest sea floor",
+    "everest fossils",
+    "trilobite",
+    "himalayas",
+    "how mountains form",
+    "india asia collision",
+    "plate tectonics",
+    "geology",
+    "ancient ocean",
+    "older than trees",
+    "earth facts",
+    "nature facts",
+    "mind blowing facts",
+    "science facts",
+    "fun facts",
+    "curiopulse"
+  ],
+  "cover": "cover.jpg",
+  "captions": "everest-sea-floor.srt",
+  "youtube": {
+    "publishAt": "auto",
+    "privacy": "private",
+    "categoryId": "27",
+    "language": "en",
+    "madeForKids": false,
+    "syntheticMedia": false,
+    "notifySubscribers": true,
+    "playlist": "Strange Nature"
+  },
+  "instagram": {
+    "publishAt": "auto",
+    "caption": "The top of Everest is the bottom of a sea 🌊🏔️ The rock up there is an old sea floor, from before trees existed. Then India crashed into Asia and pushed it 8,849 metres up. And it's still pushing, about as fast as your fingernails grow 💅 So a sea bug got to the top first 🥇\n\nClimb or elevator? 👇\n\nFollow @curio_pulse_tv for the next one: stare at one X and our hiker VANISHES 👻\n#everest #geology #mountains #science #funfacts #reels",
+    "coverTime": 0,
+    "shareToFeed": true
+  },
+  "kind": {
+    "kind": "curious",
+    "slot": "2026-12-20T23:30:00+05:30"
+  },
+  "opening": {
+    "arm": "none",
+    "slot": "2026-12-20T23:30:00+05:30"
+  }
+}
