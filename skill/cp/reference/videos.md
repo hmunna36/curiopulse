@@ -124,6 +124,7 @@
 | `left-hand-backwards`: "Does Your Left Hand Write BACKWARDS? ✍️" | 28.5 s (tight arm; no pill; TEST · HAND) | https://youtube.com/shorts/Av3cOJIkUkg · 16 Dec 2026 11:30 IST | Business Suite, Instagram only, cover set, 16 Dec 2026 21:00 IST |
 | `giant-mushrooms`: "Before Trees, Earth Grew 8-Metre MUSHROOMS 🍄" | 33.4 s (short arm; no pill; CURIOUS) | https://youtube.com/shorts/xOtIYEr2nPI · 16 Dec 2026 23:30 IST | Business Suite, Instagram only, cover set, 17 Dec 2026 18:30 IST |
 | `hole-in-phone`: "There's a HOLE in Your Phone 🕳️" | 28.1 s (tight arm; no pill; TEST · FACE OR ILLUSION; opening NONE) | https://youtube.com/shorts/piqFYStr-zg · 19 Dec 2026 11:30 IST | Business Suite, Instagram only, cover set, 19 Dec 2026 18:30 IST |
+| `same-way-circles`: "Can You Circle Both Fingers the SAME Way? 🔄" | 28.2 s (tight arm; no pill; TEST · HAND; opening NONE) | https://youtube.com/shorts/3hVyBFwPz-I · 20 Dec 2026 11:30 IST | Business Suite, Instagram only, cover set, 20 Dec 2026 18:30 IST |
 
 From the first /cp Short on, releases are 23:30 IST (11:30 PM) on YouTube (user correction 2 Oct 2026: brain freeze went out at 11:30 AM by mistake) (Data API) and 18:30 IST on Instagram (scheduled in Business Suite through Chrome, because the user's Facebook account is blocked and no Meta API app can exist). Add a row
 here for every new Short, with its links.
@@ -4992,3 +4993,38 @@ reader, two more fresh viewers; voice: 1,553 characters with the retakes (100,34
 - **Studio opened the wrong channel:** the bare `/video/<id>/edit` address said "Oops" (this Chrome's default is now another
   channel); CurioPulse's own Shorts list with `?authuser=0`, then a click on the title, works (publish.md, step 2).
 - **The full MP4 is too big for the owner's phone** (41 MB against a 30 MB limit on sent files): send a smaller copy too.
+
+**same-way-circles** (the 00:00 routine of 20 Dec 2026, finishing the Short that the 02:00 run of 19 Dec had started; for the
+20 Dec 11:30 slot; TEST · HAND, the closest kin of left-hand-backwards, whose Reel passed 220K views; opening NONE; tight arm, 56 words ->
+28.17 s, 14 bars at 119.3 BPM; hook The Direct Address as a test: "Circle both your fingers the same way, now FASTER!" (frame 0: a
+snowed-in cabin kitchen at night, him close in an apron, both pointer fingers on glowing rings with arrows; through his own eyes the left
+ring turns pink, OOPS!); answer "One flipped? Your brain is an eggbeater!" at 3.30 s (the lid of his head rattles and pops open, a hamster
+in there cranks a gear, two whisks pop onto his fingers, cream everywhere); "One crank... two whisks... OPPOSITE ways" (inside his head;
+a drop to the bowl; the bowl from above is a dizzy face); "Now touch your fingertips together, and circle. Same way? EASY!" (a green
+ring round the joined tips; the crank snaps off with the hamster on it); "Two fingers just became ONE whisk" (a yellow and a pink whisk
+become a green one, a tower of cream, then an operating lamp snaps on over the kitchen); "When doctors cut that gear to calm
+seizures... one hand LAPPED the other!" (another man asleep, his own hamster in a purple hat will not let go of the gear; a snip; two
+hands race on a cake: HAND 1, +1 LAP, +2 LAPS, SEEN IN 3 PATIENTS); button "Still circling? Now let GO." springs the fingers apart into
+frame 0. Sources: Kennerley and colleagues 2002 (Nature Neuroscience), Carson 1997, Ryu and Buchanan 2004, Franz 2001, Rueda-Delgado
+2014. Caption question "Which one flipped? Left or right?". YT 3hVyBFwPz-I 20 Dec 11:30 IST (Your Brain Is Weird; cover also in Studio's vertical slot), Reel 20 Dec 18:30 IST
+(Business Suite, Instagram only, cover set). Four full renders (qa.py 24/24 on each), a cold viewer and a
+fresh second look. New world files `sw_world.js` + `sw_cast.js`:
+- **Reusable:** the snowed-in kitchen (front and own-eyes views: `swBack`, `swTable`, `swBowl`, `swProps`), circle rings with a comet
+  and two riding arrowheads (`swRing`; `ink: 1` = a solid ring with a dark edge, the one that reads over skin and cream), spin arrows
+  (`swSpinAt`), whisks (`swWhisk`; `tint` = a solid, inked balloon), his head as a hatch (`swHeadOpen`, `swOnHead`), the hamster
+  (`swHam`: nine faces, crank, hat colours), a hand that runs on its two fingers (`swRunner`), another patient from the hero's rig
+  (`swAs(fn)`: skin, hair, gown, hat), a cake racetrack.
+- **An arrow that shows a spin must be MIRRORED for the other hand, left-right, not up-down:** both arrows pointed the same way in every
+  still, and the Short is about opposite ways. Check a pair of arrows on ONE still.
+- **The viewer copies the screen:** when the camera goes behind his eyes, clockwise becomes anticlockwise. Mirror the phases there.
+- **A patient must visibly be somebody else** (moustache, hair, another hat): the hero with his head open on a table is in poor taste, and
+  the gear that was taken out of "him" is back two shots later.
+- **No red or ginger mass at the bottom of an operation shot:** hair under the skull's rim read as flesh. Brown reads as hair.
+- **Freeze a pass just AFTER it, not on it** (the hitstop on LAPPED sits 0.1 s after the runners cross): on it they are one lump.
+- **Count for somebody:** "+1 LAP" needs an owner; "1 +1 LAP" reads as a sum; HAND 1 in a bib works.
+- **Thin wires are a scribble on a phone:** a whisk, a net or a spring needs a solid body, a dark edge and a colour, above all on the key
+  line. Yellow + pink = green told the merge without a word.
+- **Whatever is on his face or head at the end of a shot must be there at the start of the next** (or be seen leaving): the hamster's
+  landing shakes the cream off.
+- **A colour jump needs a reason on screen:** an operating lamp snapping on over the cream tower (0.3 s) carries the cut to surgery.
+- **`CAMERA["act"]["noblink"]`** (new in the template's acting.js): [from, to] spans where he must not blink; he blinked on GO.

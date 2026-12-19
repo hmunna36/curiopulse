@@ -513,6 +513,7 @@ own level, which in a routine run is medium. So:
 - `bin/render-gate.sh`: the render gate for /cp (wait until no other pipeline is rendering; an idle open Blender does not count)
 - `bin/scene-smoke.js`: run a Short's shots in Node with a mock canvas while the gate is shut (no picture, no browser: it finds
   crashes and bad cues before the first stills; `pipeline.md`)
+- `bin/film-diff.py`: are two renders the same film, frame by frame, sound included (the rebuild proof of step 12, about 10 s)
 - `bin/cleanup.sh`: back to the light checkout (`skill/` + top-level files) once everything is on GitHub
 - `bin/yt.mjs`: YouTube Data API (auth · whoami · upcoming · next-free · next-slot · upload · reschedule · unschedule (a replaced upload: private, no publish time) · status · stats ·
   comments-due · queue-comment · comments-inbox · comments-mine · comment-reply · comment-hide · channel-info · playlists · playlist-create ·

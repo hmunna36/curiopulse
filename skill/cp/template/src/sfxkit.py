@@ -1913,3 +1913,108 @@ def twang(f0=196.0, dur=0.6, seed=0, bend=-0.06):
     y = sum(np.sin(k * ph) * (0.8 ** k) for k in range(1, 9))
     y = filt(y, "lowpass", 2600) * expdecay(n, dur * 0.45)
     return fade(y / (np.abs(y).max() + 1e-9), 0.002, 0.06)
+
+
+# ================================================================= a kitchen and a race (same-way-circles, 19 Dec 2026)
+def eggbeater(dur, rate0=9.0, rate1=13.0, seed=0, edges=False, whirr=1.0):
+    """a hand-cranked eggbeater: gear teeth ticking in pairs (`rate` pairs a second, gliding rate0 -> rate1) over a
+    wiry whirr that swells once a turn (mono). edges=True keeps what is above 5.2 kHz, so it runs under a line."""
+    n = int(dur * SR)
+    t = ar(n)
+    y = np.zeros(n)
+    r = np.random.default_rng(seed)
+    x, i, m = 0.0, 0, int(0.02 * SR)
+    while x < dur - 0.03:
+        f = (2300.0 if i % 2 else 1750.0) * (1 + 0.05 * r.standard_normal())
+        k = np.sin(2 * np.pi * f * ar(m)) * expdecay(m, 0.004) + 0.5 * white(m, seed + i) * expdecay(m, 0.0016)
+        a = int(x * SR)
+        y[a:a + m] += k * (0.75 + 0.25 * r.random()) * (1.0 if i % 2 else 0.7)
+        x += 0.5 / (rate0 + (rate1 - rate0) * x / dur) * (1.12 if i % 2 else 0.88)
+        i += 1
+    rate = rate0 + (rate1 - rate0) * t / dur
+    ph = np.cumsum(rate) / SR / 4.5
+    w = filt(filt(white(n, seed + 900), "highpass", 2600), "lowpass", 8200) * (0.45 + 0.55 * np.sin(np.pi * ph) ** 2)
+    w += 0.12 * np.sin(2 * np.pi * np.cumsum(820 + 160 * np.sin(2 * np.pi * ph)) / SR)
+    y = y / (np.abs(y).max() + 1e-9) + 0.22 * whirr * w / (np.abs(w).max() + 1e-9)
+    y = filt(y, "highpass", 5200 if edges else 500)
+    return fade(y / (np.abs(y).max() + 1e-9), 0.005, 0.03)
+
+
+def whisk_beat(dur, rate=7.0, seed=0, edges=False):
+    """cream being whisked: soft wet swishes, two a turn (`rate` swishes a second), with a wire tick on the bowl now and
+    then (mono). edges=True keeps what is above 5.2 kHz."""
+    n = int(dur * SR)
+    t = ar(n)
+    sw = 0.5 - 0.5 * np.cos(2 * np.pi * rate * t)
+    y = filt(filt(pink(n, seed), "highpass", 900), "lowpass", 6500) * sw ** 2
+    y += 0.5 * filt(filt(white(n, seed + 1), "highpass", 4800), "lowpass", 10500) * sw ** 4
+    y = y / (np.abs(y).max() + 1e-9)
+    r = np.random.default_rng(seed)
+    m = int(0.05 * SR)
+    for k in range(1, int(dur * rate), 3):
+        a = int((k + 0.5) / rate * SR)
+        if a + m < n:
+            y[a:a + m] += 0.3 * np.sin(2 * np.pi * (3300 + 500 * r.random()) * ar(m)) * expdecay(m, 0.01)
+    if edges:
+        y = filt(y, "highpass", 5200)
+    return fade(y / (np.abs(y).max() + 1e-9), 0.02, 0.05)
+
+
+def snip(seed=0, edges=False):
+    """scissors closing: two blades sliding (shhk) and the click where they meet (mono, 0.16 s)"""
+    n = int(0.16 * SR)
+    t = ar(n)
+    up = np.clip(t / 0.07, 0, 1)
+    y = filt(white(n, seed), "highpass", 3200) * up ** 2 * (t < 0.075)
+    m = int(0.08 * SR)
+    a = int(0.072 * SR)
+    for f, g in ((3900.0, 1.0), (5600.0, 0.7), (7900.0, 0.5)):
+        y[a:a + m] += 1.5 * g * np.sin(2 * np.pi * f * ar(m)) * expdecay(m, 0.012)
+    y[a:a + m] += 1.2 * white(m, seed + 1) * expdecay(m, 0.002)
+    y = filt(y, "highpass", 5200 if edges else 1500)
+    return fade(y / (np.abs(y).max() + 1e-9), 0.002, 0.03)
+
+
+def patter(dur, rate=8.0, seed=0, edges=False):
+    """small quick feet in sneakers: a soft thud and a rubber tick for each step (`rate` steps a second; mono)"""
+    n = int(dur * SR)
+    y = np.zeros(n)
+    m = int(0.06 * SR)
+    for k in range(int(dur * rate)):
+        a = int((k + 0.15) / rate * SR)
+        if a + m >= n:
+            break
+        s = np.sin(2 * np.pi * (230.0 if k % 2 else 190.0) * ar(m)) * expdecay(m, 0.014)
+        s += 0.55 * filt(white(m, seed + k), "bandpass", [1800, 6000]) * expdecay(m, 0.006)
+        s += 0.25 * filt(white(m, seed + k + 50), "highpass", 6000) * expdecay(m, 0.004)
+        y[a:a + m] += s
+    if edges:
+        y = filt(y, "lowpass", 260) * 0.9 + filt(y, "highpass", 5200)
+    return fade(y / (np.abs(y).max() + 1e-9), 0.002, 0.02)
+
+
+def tiny_crowd(dur, seed=0, edges=False, up=0.06, down=0.2):
+    """a small high crowd going 'yaaay' (gingerbread men, mice): eighteen little voices and some clapping (mono).
+    It lives in the speech band: whole in a pause; edges=True leaves only its air above 5.2 kHz, for under a line."""
+    n = int(dur * SR)
+    t = ar(n)
+    r = np.random.default_rng(seed)
+    y = np.zeros(n)
+    for k in range(18):
+        f0 = 420 * 2 ** (r.uniform(-0.45, 0.75)) * (1 + 0.05 * np.sin(2 * np.pi * r.uniform(4, 7) * t + r.uniform(0, 6)) + 0.10 * np.exp(-t / 0.12))
+        ph = 2 * np.pi * np.cumsum(f0) / SR
+        v = sum(np.sin(h * ph) / h for h in range(1, 7))
+        a = r.uniform(0, 0.08)
+        y += v * np.clip((t - a) / up, 0, 1) * r.uniform(0.6, 1.0)
+    y = filt(y, "bandpass", [650, 3600]) + 0.6 * filt(y, "bandpass", [950, 1700])
+    y = y / (np.abs(y).max() + 1e-9)
+    cl = np.zeros(n)
+    m = int(0.03 * SR)
+    for k in range(int(dur * 42)):
+        a = int(r.uniform(0.02, max(0.03, dur - 0.04)) * SR)
+        cl[a:a + m] += filt(white(m, seed + 100 + k), "highpass", 1500)[:max(0, min(m, n - a))] * expdecay(m, 0.005)[:max(0, min(m, n - a))] * r.uniform(0.4, 1)
+    y = y + 0.4 * cl / (np.abs(cl).max() + 1e-9)
+    if edges:
+        y = filt(y, "highpass", 5200)
+    y *= np.minimum(1, (dur - t) / down)
+    return fade(y / (np.abs(y).max() + 1e-9), 0.01, 0.04)

@@ -299,7 +299,8 @@ approved. Most of it is automatic; the rest is one line in the plan.
   has its eyes shut or squinting (`blink` or `squeeze` over 0.3), dizzy (`cross`) or wide in shock (`eyeOpen` over 1.25).
   A blink a shot places by hand still works (the larger one wins). **Brow beats** are planned: `CAMERA["act"]["brow"]`
   = the cue times where he finds something out (the answer's turn, "Feel your...", "Now swing..."): up in 3 frames, held,
-  eased down.
+  eased down. **No blink on the key frame:** `CAMERA["act"]["noblink"]` = a list of `[from, to]` spans in seconds where he must
+  not blink (same-way-circles, 20 Dec 2026: he blinked on "GO"; put one round the button and every punchline his face carries).
 - **Snap on the big moves:** `snapRamp(t, a, b, {pre, ant, over})` in place of `ramp()` gives a move a small wind-up the
   other way and an overshoot that settles (what the Cartoon Animation Filter does). Use it on his reaches, swings, grabs
   and tosses and on props that land (a stamp, a pin); never on fades, colours or camera keys.

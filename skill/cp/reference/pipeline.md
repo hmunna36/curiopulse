@@ -39,7 +39,9 @@ $PYTHON qa.py ../.work ../<slug>-short.mp4
 rebuild and to prove the folder rebuilds.
 For the proof, `WORK=../.work-build bash src/build.sh` from `src/` (a fresh folder; `videos/*/.work-*/` is ignored since
 30 Oct 2026: before that rule a sibling `.work-build` was committed with the Short). Compare its timeline.json and mix.wav
-with `.work`'s, then run qa.py on it with that folder.
+with `.work`'s, then run qa.py on it with that folder. Surer and quicker (20 Dec 2026): copy `src/` and `publish.json` into the
+scratchpad, run `src/build.sh` there in the background while the Reel is being scheduled (4.5 min), then
+`$PYTHON ~/.claude/skills/cp/bin/film-diff.py <shipped.mp4> <rebuilt.mp4>`: it compares every frame and the sound.
 
 ## The numbers, the length, the test, the answer and the loop in the order of work (rules of 15 Oct 2026)
 
@@ -87,6 +89,8 @@ with `.work`'s, then run qa.py on it with that folder.
   - **It also passes when every match is hung** (18 Oct 2026): a wojak-story `remotion still` sat at 0 % CPU for five
     hours and held the gate shut. If none of the matching processes uses any CPU time over a 20 s sample, the gate says
     "idle (hung?)", names the PIDs and lets the render go. It never stops them: they belong to another session.
+    Since 19 Dec 2026 each idle match is allowed its timer ticks (0.02 s of CPU in the 20 s sample): twelve browsers left
+    idle for 17 hours ticked 0.07-0.10 s between them and held the gate shut for 15 minutes with nothing rendering.
   - Print PIDs, not command lines, when you look at what is running (`pgrep -f`, not `pgrep -fl`): a shell that
     was started with a long here-document prints all of it.
   - **While another pipeline holds the gate, smoke-test the shots in Node** (29 Oct 2026, wombat-cubes: History

@@ -31,7 +31,8 @@ function actBlinkTimes() {
     if (!out.some((b) => Math.abs(b - tb) < 0.9)) out.push(tb);
   }
   for (const b of ACT_CFG.blink || []) if (b > 0.7 && b < D - 0.8) out.push(b);  // a blink the plan asks for
-  return (ACT_BLINKS = out.sort((a, b) => a - b));
+  const no = ACT_CFG.noblink || [];             // spans [from, to] where he must not blink (a punchline, the loop's GO)
+  return (ACT_BLINKS = out.filter((b) => !no.some(([p, q]) => b + 0.2 > p && b < q)).sort((a, b) => a - b));
 }
 function actBlinkAt(t) {
   let k = 0;

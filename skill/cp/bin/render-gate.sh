@@ -6,6 +6,9 @@
 # Since 18 Oct 2026, a match that is HUNG does not count either: when none of the matching processes uses any CPU time
 # over a 20 s sample, nothing is rendering (a wojak-story `remotion still` sat at 0 % CPU for five hours that night and
 # held this gate shut). Those processes are only ignored and named, never stopped.
+# Since 19 Dec 2026 "no CPU time" allows each idle match its timer ticks: 0.02 s per process in the 20 s sample (0.1 % of a
+# core), at least 0.05 s in all. Twelve browsers left idle for 17 hours ticked 0.07-0.10 s between them and held the gate shut
+# with nothing rendering; a real render uses 10 s and more.
 # usage: render-gate.sh [max_minutes=180]      exit 0 = nothing rendering (go), 3 = still busy at the deadline
 PAT='render-chunks|remotion|chrome-headless|puppeteer|playwright|mlx_audio'
 MAX="${1:-180}"
@@ -29,8 +32,9 @@ while :; do
   if [ -n "$BUSY" ]; then   # hung? no CPU time at all in 20 s across every match
     PIDS=$(echo "$BUSY" | tr ' ' '\n' | sed 's/^blender://' | tr '\n' ' ')
     c0=$(cpu_total $PIDS); sleep 20; c1=$(cpu_total $PIDS)
-    if [ "$(echo "$c1 - $c0 < 0.05" | bc)" = "1" ]; then
-      echo "renders: the matches are idle (no CPU in 20 s; hung?), so nothing is rendering; go. Ignored PIDs: $BUSY"; exit 0
+    n=$(echo "$PIDS" | wc -w | tr -d ' ')
+    if [ "$(echo "($c1 - $c0 < 0.05) || ($c1 - $c0 < 0.02 * $n)" | bc)" = "1" ]; then
+      echo "renders: the matches are idle ($(echo "$c1 - $c0" | bc) s of CPU in 20 s across $n; hung?), so nothing is rendering; go. Ignored PIDs: $BUSY"; exit 0
     fi
   fi
   if [ -z "$BUSY" ]; then echo "renders: nothing running; go ($(date '+%H:%M %Z'))"; exit 0; fi
