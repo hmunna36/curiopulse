@@ -40,7 +40,8 @@
   putting silence in the middle of the pause the take already has: the held beat before a punch word ("And hello...
   NOSE!") without a new take. `tighten` can only shorten a pause; Jessica often lets the word before it ring into the
   gap, so measure the true silence in `voice.wav` afterwards, not the stamps. It stops with a message when the take has
-  no pause there.
+  no pause there. **`hold=0.62@before`** (20 Dec 2026, everest-sea-floor) does it before any other word of the block: the
+  pause inside the answer line that the flash-forward sits in.
 - **`tempo`:** 1.03–1.06 for explanation blocks, 1.00 for jokes, whispers and reveals. Never above 1.08: Jessica
   starts to sound rushed.
 - **A performed yawn (yawning-contagious, 2 Oct 2026):** `and then... [yawning] yoooou.` made Jessica yawn the word

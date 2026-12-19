@@ -10,6 +10,7 @@ Each take is trimmed at the edges; pauses inside it longer than TIGHT_MAX are cu
 TIGHT_KEEP (unless the block says tighten=0), and the blocks are laid end to end with their
 own gap before each one. A block's `hold=<seconds>` opens the pause before its LAST word to that length (silence put
 in the middle of the pause the take already has): the held beat before a punch word, without a new take.
+`hold=<seconds>@<word>` (20 Dec 2026, everest-sea-floor) does it before any other word of the block ("hold=0.62@before").
 Writes <work>/narration.wav (48 kHz mono) and <work>/words.json:
   {"words": [{"word", "start", "end", "block"}], "blocks": [...], "events": [{"type", "t", "end", "block"}]}
 """
@@ -56,7 +57,8 @@ def parse(path):
             bid, *opts = line[3:].split()
             o = dict(x.split("=") for x in opts)
             cur = {"id": bid, "gap": float(o.get("gap", 0.4)), "tighten": tight_of(o.get("tighten", "1")),
-                   "tempo": float(o.get("tempo", 1.0)), "trim_db": float(o.get("trim", SIL_DB)), "hold": float(o.get("hold", 0)), "text": ""}
+                   "tempo": float(o.get("tempo", 1.0)), "trim_db": float(o.get("trim", SIL_DB)), "hold": float(o.get("hold", "0").split("@")[0]),
+                   "hold_word": re.sub(r"[^a-z0-9']", "", o.get("hold", "").partition("@")[2].lower()), "text": ""}
             blocks.append(cur)
         elif line.startswith("#") or not line.strip():
             continue
@@ -315,14 +317,15 @@ def main():
 
         hold_at, hold_s = None, 0.0
         if b["hold"] and len(ws) > 1:
-            lw = ws[-1]["start"] - a / SR
+            hw = next((w for w in ws if b["hold_word"] and re.sub(r"[^a-z0-9']", "", w["word"].lower()) == b["hold_word"]), ws[-1])
+            lw = hw["start"] - a / SR
             lw -= sum((c1 - c0) if lw >= c1 else max(0.0, lw - c0) for c0, c1 in cuts)
             db, hop = frame_db(x)
             q = np.where(db < SIL_DB)[0]
             runs = [r for r in np.split(q, np.where(np.diff(q) > 1)[0] + 1) if len(r) and r[0] > 0 and r[-1] < len(db) - 1]
             near = [r for r in runs if abs((r[0] + r[-1] + 1) / 2 * hop / SR - lw) < 0.35]
             if not near:
-                sys.exit(f"{b['id']}: hold={b['hold']} needs a pause before the last word; the take has none near {lw:.2f} s")
+                sys.exit(f"{b['id']}: hold={b['hold']} needs a pause before {hw['word']!r}; the take has none near {lw:.2f} s")
             r = max(near, key=len)
             hold_s = max(0.0, b["hold"] - len(r) * hop / SR)
             hold_at = (r[0] + r[-1] + 1) / 2 * hop / SR

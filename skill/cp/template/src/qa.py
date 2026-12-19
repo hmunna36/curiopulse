@@ -293,7 +293,9 @@ SPELL = {"kilometers": "kilometres", "kilometer": "kilometre", "chili": "chilli"
          "10": "ten", "11": "eleven", "12": "twelve", "20": "twenty", "30": "thirty", "40": "forty", "50": "fifty",
          "100": "hundred", "1000": "thousand", "smelier": "smellier",
          # whisper drops a possessive's apostrophe, or its s before an s ("thumb's string" -> "thumb string"): one word
-         "thumb's": "thumb", "pointer's": "pointers"}
+         "thumb's": "thumb", "pointer's": "pointers",
+         # the same sound ("Its sea bugs" came back as "It's sea bugs", 20 Dec 2026)
+         "it's": "its"}
 
 
 def _num_words(n):
@@ -344,6 +346,15 @@ def _same(a, b):
     return len(a) > 3 and len(b) > 3 and st(a) == st(b)
 
 
+def _split_compounds(hyp, ref):
+    """whisper writes two words as one compound ("sea floor" -> "seafloor"; everest-sea-floor, 20 Dec 2026: twice, 6 % WER
+    for words it heard right): split a heard word that is two neighbouring words of the script"""
+    rs, pairs, out = set(ref), {a + b: (a, b) for a, b in zip(ref, ref[1:])}, []
+    for w in hyp:
+        out.extend(pairs[w] if w not in rs and w in pairs else [w])
+    return out
+
+
 def _join_compounds(hyp, ref):
     """whisper splits a compound the script writes as one word ("seatbelt" -> "seat belt", "sidekick" -> "side kick"):
     join two heard words when together they are a word of the script and apart they are not"""
@@ -379,7 +390,7 @@ if TRANSCRIBE and whisper and os.path.exists(MODEL):
         text.append(open(os.path.join(QA, "_piece.txt")).read().strip())
     os.remove(w16); os.remove(os.path.join(QA, "_piece.txt"))
     open(os.path.join(QA, "transcript.txt"), "w").write("\n".join(text) + "\n")
-    hyp = _join_compounds(_spell(norm(" ".join(text)).split(), " ".join(ref)), ref)
+    hyp = _split_compounds(_join_compounds(_spell(norm(" ".join(text)).split(), " ".join(ref)), ref), ref)
     # word error rate (Levenshtein over words)
     D = np.zeros((len(ref) + 1, len(hyp) + 1), int)
     D[:, 0], D[0, :] = range(len(ref) + 1), range(len(hyp) + 1)

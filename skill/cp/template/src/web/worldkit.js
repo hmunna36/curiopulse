@@ -9,6 +9,8 @@
 //   wkLensDrops             water beads on the lens; planned as CAMERA["lens"] in make_timeline.py they stay across a cut
 //   wkFlock                 a flock crossing the sky in a loose V (birds by default; any flyer through `draw`)
 //   wkCrowd                 a row of small background figures: waders on a far shore, people on a beach, a crowd at a fence
+//   wkGlowAt / wkGlowCut / wkGl   a light in a MOVED frame (a car, a panel), and solid things cut out of the glow layer
+//   wkCloud                 a cloud as one shape (its bumps never show through each other)
 //   CAMERA["flash"]         the flash-forward of reference/direction.md (rule 4): a later shot for half a second, full frame or in a window
 // Everything is a pure function of time on loop-safe clocks (the last frame lines up with frame 0), deterministic
 // (seeded), and drawn with the engine's own helpers, so it works in both looks and in the weekly film's wide frame
@@ -29,6 +31,19 @@ function wkLoopW(w) {
 // paint: see-through things are not shapes for the light (look.js); a plain call where the look is not loaded
 function wkPaint(fn) { return typeof paint === 'function' ? paint(fn) : fn(); }
 function wkDef(v, d) { return v === undefined || v === null ? d : v; }
+
+// Light in a moved frame (20 Dec 2026, everest-sea-floor). applyCam() moves ctx and the glow layer together, but ctx.translate /
+// rotate / scale move ctx ONLY: softDot(gctx, x, y, ...) inside a moved frame lands somewhere else in the picture (a green cliff that
+// glowed, a hot corner). wkGl(fn) runs fn(g) on the glow layer in ctx's CURRENT frame; wkGlowAt puts a light there; what wkGlowCut(fn)
+// draws is cut OUT of the glow layer, so a sun behind a solid thing does not shine through it.
+function wkGl(fn) { const m = ctx.getTransform(); gctx.save(); gctx.setTransform(m.a / 2, m.b / 2, m.c / 2, m.d / 2, m.e / 2, m.f / 2); fn(gctx); gctx.restore(); }
+function wkGlowAt(x, y, r, col, a) { wkGl((g) => softDot(g, x, y, r, col, a)); }
+function wkGlowCut(fn) { wkGl((g) => { g.globalCompositeOperation = 'destination-out'; fn(g); }); }
+// a cloud as ONE shape: (x, y) = the middle of its base, 220 px wide at s 1; o.flat squashes it, o.shade = its underside
+function wkCloud(c, x, y, s, a = 1, o = {}) {
+  const shape = (dx, dy) => { c.beginPath(); for (const [cx, cy, rx, ry] of [[-74, -14, 46, 27], [-22, -34, 52, 40], [42, -24, 50, 33], [92, -10, 34, 21], [6, -8, 118, 19]]) { const X = x + dx + cx * s, Y = y + dy + cy * s * (o.flat || 1); c.moveTo(X + rx * s, Y); c.ellipse(X, Y, rx * s, ry * s * (o.flat || 1), 0, 0, Math.PI * 2); } };
+  wkPaint(() => { if (a > 0.95) { shape(0, 8 * s); c.fillStyle = o.shade || '#CFE4FA'; c.fill(); } shape(0, 0); c.fillStyle = rgba('#FFFFFF', a); c.fill(); });
+}
 
 // ---------------------------------------------------------------- depth layers
 // The camera of a layer at depth p: 0 = glued to the screen (the sky), 1 = the hero's plane (the scene's own camera).

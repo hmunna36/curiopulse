@@ -125,6 +125,7 @@
 | `giant-mushrooms`: "Before Trees, Earth Grew 8-Metre MUSHROOMS 🍄" | 33.4 s (short arm; no pill; CURIOUS) | https://youtube.com/shorts/xOtIYEr2nPI · 16 Dec 2026 23:30 IST | Business Suite, Instagram only, cover set, 17 Dec 2026 18:30 IST |
 | `hole-in-phone`: "There's a HOLE in Your Phone 🕳️" | 28.1 s (tight arm; no pill; TEST · FACE OR ILLUSION; opening NONE) | https://youtube.com/shorts/piqFYStr-zg · 19 Dec 2026 11:30 IST | Business Suite, Instagram only, cover set, 19 Dec 2026 18:30 IST |
 | `same-way-circles`: "Can You Circle Both Fingers the SAME Way? 🔄" | 28.2 s (tight arm; no pill; TEST · HAND; opening NONE) | https://youtube.com/shorts/3hVyBFwPz-I · 20 Dec 2026 11:30 IST | Business Suite, Instagram only, cover set, 20 Dec 2026 18:30 IST |
+| `everest-sea-floor`: "The Top of EVEREST Is the Bottom of a SEA 🌊" | 33.4 s (short arm; no pill; CURIOUS; opening NONE) | https://youtube.com/shorts/tB9b4WB22AQ · 20 Dec 2026 23:30 IST | Business Suite, Instagram only, cover set, 21 Dec 2026 18:30 IST |
 
 From the first /cp Short on, releases are 23:30 IST (11:30 PM) on YouTube (user correction 2 Oct 2026: brain freeze went out at 11:30 AM by mistake) (Data API) and 18:30 IST on Instagram (scheduled in Business Suite through Chrome, because the user's Facebook account is blocked and no Meta API app can exist). Add a row
 here for every new Short, with its links.
@@ -5028,3 +5029,37 @@ fresh second look. New world files `sw_world.js` + `sw_cast.js`:
   landing shakes the cream off.
 - **A colour jump needs a reason on screen:** an operating lamp snapping on over the cream tower (0.3 s) carries the cut to surgery.
 - **`CAMERA["act"]["noblink"]`** (new in the template's acting.js): [from, to] spans where he must not blink; he blinked on GO.
+
+**everest-sea-floor** (the 02:00 second-Short routine of 20 Dec 2026, 02:01-03:47 IST, for the same day's Sunday 23:30 CURIOUS slot;
+the fifth curious Short under the 17 Nov mix, so the stop rule's count of six is at five with none over 5K yet (Pando 1.3K, galaxy
+1.6K, cloud-elephants 1.0K, giant-mushrooms 1.3K); the Curious queue's THIRD line again: the first two, "drive to space" and the
+Greenland shark, still fail the 17 Nov rule and wait for the owner's eye). Short arm, 67 words -> 33.43 s; hook formula: the impossible
+place, told to "you": "You climb Everest and you're standing on the sea floor!" over him hauling himself over the last ledge, nose to nose
+with a fossil sea bug in a deck chair; answer "Yep! This was a warm, sunny sea, before TREES existed." at 4.27 s; button "It took the
+elevator." into the hook. Beats: the sea climbs the mountain, he lands on the sea floor with his cheeks full, the bug drops its
+sunglasses, 450 MILLION YEARS AGO with a nautiloid, the palms of his hammock go to dashes (TREES LOADING 0%), five thumps of mud bury
+the bug still sipping, his magnifier finds it in the summit rock (1 mm), INDIA surfs into ASIA and he hits our glass, they are still
+crashing (a long grey beard, cobwebs), a fingernail races India along a ruler for a year (a tie at 4 cm), the sea floor is squeezed, a
+thin leg presses the UP button, the fold shoots up, the bug rides past him in an elevator with muzak, DING, 8,849 m; he plants a 1ST!
+flag with his own confetti; SLUUURP; "A sea BUG." with the gold medal; the doors close and he topples off the ledge into frame 0.
+Sources: IUGS Geological Heritage (Ordovician rocks of Mount Everest), Sakai et al. 2005 (Island Arc), Montana State University, Eos,
+USGS This Dynamic Earth, Cardiff University 2024 (the first trees), Yaemsiri et al. 2010 (nail growth). YouTube https://youtube.com/shorts/tB9b4WB22AQ 20 Dec 23:30 IST
+(Strange Nature; cover also in Studio's vertical slot); Reel 21 Dec 18:30 IST (Business Suite, Instagram only, cover set). Round 0 on stills, a silent test by a fresh reader, five full renders, a fresh second look after the third (ten of ten problems FIXED, SHIP; it found ASIA's name afloat on the sea before its land had come and YEP in orange on the orange bug, fixed in the fifth); final qa 23/23, rebuild 1,001 of 1,003 frames identical (the other two invisible), sound identical. Voice: about 2,000 characters with
+the auditions. Lessons:
+- **World (borrow it): `ev_world.js` + `ev_rock.js` + `scenes.js`** (the row in engine.md): a sunbathing trilobite who keeps one pose
+  through 450 million years, a summit, an ancient sea, rock in section, land blocks that squeeze, an elevator up a cliff.
+- **The running device carried the film:** one very relaxed animal in every age (alive, buried, in the rock, in the car, with the medal)
+  made a plate-tectonics story a race with a winner. Give a "how it got there" fact a passenger.
+- **`ctx.translate/scale/rotate` does not move the glow layer** (`gctx` only follows the camera): a lamp drawn in an object's own frame
+  shines somewhere else, and a light behind a solid thing shines through it. The template's worldkit.js now has `wkGlowAt` (a light in
+  ctx's current frame) and `wkGlowCut` (cut a solid thing out of the glow), and `wkCloud` (a cloud as one shape, no overlaps showing).
+- **Dust in front of him is not `paint()`:** paint is marked as lying ON the thing below, so the edge light of his legs shone through the
+  landing dust. Drawn plainly (one colour, circle after circle) the puff is one cloud that covers him (visual.md has the rule).
+- **A punch-in moves the labels too:** the "1 mm" bar was inside the key zone before the punch and under the app's buttons after it. Put
+  the safe-area mask on the frame AFTER each punch-in and at the start of each squeeze, not only on the calm ones.
+- **Start a beat so its PEAK is on the word:** a bump of 0.3 s started on the word peaks 0.15 s late, and vcheck says "after the word".
+  Start it about half its length early (the sign on "Everest", the landing on "floor", the confetti on "first").
+- **A proud pose held for two stills reads as a stall** in the silent test: give it an event of its own (his own confetti, a punch-in).
+- **No caption over a flash-forward:** end the running chunk at the flash (make_timeline.py here has the three lines).
+- **voice.py `hold=<s>@<word>`** (now in the template): a longer breath BEFORE one word inside a block (here 0.62 s before "before", the flash-forward's room), without a retake.
+- **qa.py splits compounds** ("seafloor" for "sea floor" had cost 6 % WER for words it heard right) and treats its / it's as one word.

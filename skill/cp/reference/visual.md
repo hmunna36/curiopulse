@@ -86,6 +86,9 @@ as drawn. Captions, the subscribe cue and the watermark are drawn afterwards and
   canvas before him it is set: dim, and out of focus in a close shot (why-we-cry, 10 Oct 2026).
 - Shapes of the same colour drawn straight after each other are one thing (the two segments of a limb, the puffs
   of a cloud): the light puts no line between them. To part two things of one colour, draw something between them.
+- **Dust, snow or a splash in front of him is not `paint`** (everest-sea-floor, 20 Dec 2026). Paint belongs to the surface
+  under it, so the light keeps his outline and draws his legs' edge light straight through the cloud. Draw the puff plainly,
+  its circles in one colour straight after each other: one cloud that hides what is behind it and gets its own soft light.
 - **A window drawn over the hero needs one opaque fill of its shape first, outside any clip** (two-noses, 17 Oct 2026).
   Drawing inside `clip()` is left out of the shape map, so under a round window into his head the map still says "his
   head" and the light shades the window's picture with his head's outline. `ctx.arc(...); ctx.fill()` of the disc, then
