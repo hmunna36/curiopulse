@@ -1,17 +1,6 @@
 {
   "posts": [
     {
-      "videoId": "jgmry3gFWss",
-      "slug": "toes-one-at-a-time",
-      "title": "Why Won't Your TOES Move One at a Time? 🦶",
-      "publishAt": "2026-11-05T18:00:00.000Z",
-      "question": "🦶 Bonus: in the scans, the two foot artists' toes sat in a neat row in the brain, just like fingers. Scientists still argue whether we're all born with toe maps that fade (shoes, no practice) or build them only with practice.\nDid the whole gang come? Yes or no? 🦶",
-      "status": "posted",
-      "queued": "2026-10-29T21:35:36.474Z",
-      "commentId": "Ugx6oKx-KMgGBNegVoZ4AaABAg",
-      "note": "the channel had commented already"
-    },
-    {
       "videoId": "1YX1YzS3OD4",
       "slug": "white-bear",
       "title": "Why Can't You NOT Think of a White Bear? 🐻‍❄️",
@@ -660,6 +649,15 @@
       "question": "Did he vanish? Yes or no?",
       "status": "queued",
       "queued": "2026-12-20T19:42:55.816Z"
+    },
+    {
+      "videoId": "GiVeCkSIP6U",
+      "slug": "thumb-pinky-twist",
+      "title": "Can Your Thumb Touch Your Pinky Without TWISTING? 👍",
+      "publishAt": "2026-12-21T18:00:00.000Z",
+      "question": "Did your nail turn? 👍",
+      "status": "queued",
+      "queued": "2026-12-20T21:51:37.558Z"
     }
   ]
 }

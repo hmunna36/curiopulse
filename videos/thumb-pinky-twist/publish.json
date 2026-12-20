@@ -37,20 +37,29 @@
   "cover": "cover.jpg",
   "captions": "thumb-pinky-twist.srt",
   "youtube": {
-    "publishAt": "auto",
+    "publishAt": "2026-12-21T23:30:00+05:30",
     "privacy": "private",
     "categoryId": "27",
     "language": "en",
     "madeForKids": false,
     "syntheticMedia": false,
     "notifySubscribers": true,
-    "playlist": "Why Does Your Body Do That?"
+    "playlist": "Why Does Your Body Do That?",
+    "id": "GiVeCkSIP6U",
+    "url": "https://youtube.com/shorts/GiVeCkSIP6U",
+    "uploaded": "2026-12-20T21:51:28.856Z",
+    "thumbnailSet": true,
+    "captionsSet": true,
+    "playlistSet": true
   },
   "instagram": {
-    "publishAt": "auto",
+    "publishAt": "2026-12-22T18:30:00+05:30",
     "caption": "Palm to your face. Thumb to pinky, and DON'T let the nail turn 👍 Too late? Your thumb doesn't just bend, it twists like a key: its root sits on a saddle joint that turns it as it swings across. No twist and you'd pinch sideways. Pinky tip scores 6 out of 10... the 10 is the crease on your palm 😳 Did your nail turn? Follow @curio_pulse_tv for the next one: can you sign your name BACKWARDS first try? 🔔 #science #humanbody #hands #fingers #funfacts #reels",
     "coverTime": 3.1,
-    "shareToFeed": true
+    "shareToFeed": true,
+    "scheduledVia": "business-suite",
+    "postTo": "curio_pulse_tv",
+    "coverSet": true
   },
   "kind": {
     "kind": "test",
