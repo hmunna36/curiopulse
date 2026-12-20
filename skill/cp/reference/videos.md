@@ -127,6 +127,7 @@
 | `same-way-circles`: "Can You Circle Both Fingers the SAME Way? 🔄" | 28.2 s (tight arm; no pill; TEST · HAND; opening NONE) | https://youtube.com/shorts/3hVyBFwPz-I · 20 Dec 2026 11:30 IST | Business Suite, Instagram only, cover set, 20 Dec 2026 18:30 IST |
 | `everest-sea-floor`: "The Top of EVEREST Is the Bottom of a SEA 🌊" | 33.4 s (short arm; no pill; CURIOUS; opening NONE) | https://youtube.com/shorts/tB9b4WB22AQ · 20 Dec 2026 23:30 IST | Business Suite, Instagram only, cover set, 21 Dec 2026 18:30 IST |
 | `stare-and-vanish`: "Stare at the X and He'll VANISH 👻" | 28.1 s (tight arm; no pill; TEST · FACE OR ILLUSION; opening NONE) | https://youtube.com/shorts/nlNvI4rtth4 · 21 Dec 2026 11:30 IST | Business Suite, Instagram only, cover set, 21 Dec 2026 21:00 IST |
+| `thumb-pinky-twist`: "Can Your Thumb Touch Your Pinky Without TWISTING? 👍" | 28.5 s (tight arm; no pill; TEST · HAND; opening NONE) | https://youtube.com/shorts/GiVeCkSIP6U · 21 Dec 2026 23:30 IST | Business Suite, Instagram only, cover set, 22 Dec 2026 18:30 IST |
 
 From the first /cp Short on, releases are 23:30 IST (11:30 PM) on YouTube (user correction 2 Oct 2026: brain freeze went out at 11:30 AM by mistake) (Data API) and 18:30 IST on Instagram (scheduled in Business Suite through Chrome, because the user's Facebook account is blocked and no Meta API app can exist). Add a row
 here for every new Short, with its links.
@@ -5090,3 +5091,25 @@ characters. NOT tested on a person: whether he really vanishes on a phone at arm
 - **A strip cut with ffmpeg `-r` labels its frames up to 0.1 s off:** it looked as if the captions lagged. Match a still against the MP4's own
   frames before believing a sync problem (nine of nine were exact).
 - **A prop in the hero's colour disappears:** a yellow cloth on the yellow jacket; blue read at once.
+
+**thumb-pinky-twist** (the 02:00 second-Short routine of 21 Dec 2026, 02:00-03:45 IST, for the same day's 23:30 TEST · HAND slot; the
+hand Queue's first line). Tight arm, 61 words -> 28.47 s; hook formula: the viewer's test told as a dare. "Palm to your face. Thumb to
+pinky... DON'T let the nail turn." over his raised palm with the thumb already on its way and a ring on the nail; answer "Too late. Your
+thumb doesn't just bend... it TWISTS. Like a key." at 3.99 s; the running device is a doodle face on the thumbnail (caught, grin, wink,
+strain, dizzy, offended, eager); a key clicks with the turn; the slow try still turns (a dial hits 90); glass: the thumb's root on a
+saddle that turns it; NO TWIST (a strap and padlock) and the thumb squishes a marshmallow sideways onto the raccoon doctor's head
+mirror; the doctor scores the pinky tip 6/10 (Kapandji), 7-8-9 down the pinky, 10 on the palm crease; button "Ten's down here. Go."
+New world file tw_world.js (a thumb with its own bone chain that really rolls, the nail face, key, dial, saddle, strap, marshmallow,
+badges). Sources: Kenhub and OUHSC on the saddle joint; Cooney et al. 1981 (J Bone Joint Surg) on opposition's axial turn; Kapandji
+1986 and PMC7355058 for the score. Caption question "Did your nail turn?". YouTube https://youtube.com/shorts/GiVeCkSIP6U 21 Dec 23:30 IST
+(Why Does Your Body Do That?; cover also set in Studio); Reel 22 Dec 18:30 IST (Instagram only, cover set). Three renders; the rebuild
+matched the shipped MP4 frame for frame.
+- **A shot anchored in the middle of a caption chunk hides the chunk's last words:** captions end at every cut, so "it TWISTS." (cut on
+  TWISTS) and "It STILL turns." (cut on STILL) never showed their key words (qa.py FAIL). Anchor the shot on the chunk's FIRST word (a cut
+  0.25 s before the action reads better anyway), or re-chunk.
+- **A cut_* cue is only for a real change of framing:** a leftover cut_ten cue (no framing changed) cut "out of TEN." before "TEN".
+- **A readout placed next to a small part lands on his face in a medium shot:** the angle dial, placed from the nail's screen point,
+  sat on his mouth in "Try it slower"; give screen readouts a per-shot place.
+- **Spiral eyes fill in at nail size:** 2.5 turns at a thick line read as dots; 1.8 turns at a thinner line plus three stars going
+  round read as dizzy at once.
+- **A fresh reader's swipe point was a shot's first frame:** the bare hand at 22.5 s; the target ring up from the cut fixed it.
