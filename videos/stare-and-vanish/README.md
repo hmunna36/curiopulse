@@ -42,8 +42,8 @@ Directed in [`src/script.txt`](src/script.txt), one take per block. The joke tim
 
 | Platform | Link | Release |
 |---|---|---|
-| YouTube Shorts | pending | pending |
-| Instagram Reels | pending | pending |
+| YouTube Shorts | [youtube.com/shorts/nlNvI4rtth4](https://youtube.com/shorts/nlNvI4rtth4) | 21 Dec 2026, 11:30 IST |
+| Instagram Reels | @curio_pulse_tv | scheduled 21 Dec 2026, 21:00 IST (Business Suite) |
 
 **Title:** Stare at the X and He'll VANISH 👻
 
@@ -120,7 +120,7 @@ blood); the washroom arrives just before its words; buried effects raised. qa.py
 **A fresh viewer (sheets only, no script):** five old problems: four fixed, one partly (the raccoon's cheek by the buttons). New: "BLINK"
 stood alone on screen at the key second; the raccoon's face sat under the app's text at 16-17 s; a yellow cloth melted into his yellow
 jacket at 22 s. Verdict: one more pass, "show DON'T and BLINK together".
-**Round 3 (01:01, then 01:07):** DON'T / BLINK stay together, the stress on DON'T; the sensor and the raccoon moved up; the cloth is blue and
+**Round 3 (renders of 01:05 and 01:10; the gate ran on the second, the delivered film):** DON'T / BLINK stay together, the stress on DON'T; the sensor and the raccoon moved up; the cloth is blue and
 scrubs a vessel; the last close-up moved off the buttons; his eyes squeeze and pop on "eyes"; three taps make the X jump on "X"; the second
 tap on the glass lands in the silence after "blinked". qa.py 24 of 24.
 
@@ -153,6 +153,9 @@ hear; every one that carries the story (three CLICKs, ticks, sneeze, "hello?", h
 | 10 | Packaging | 9 | title 33 characters; the cover asks for the test |
 | 11 | Loop | 9 | "Start over." into "Keep your eyes on the X." |
 | 12 | Direction record | 8 | 21 lines; rules 3, 4 and 11 bent knowingly, with reasons |
+
+**Rebuild proof:** `src/build.sh`, run again in an empty folder from the cached takes, gives the same film: the sound is identical,
+831 of 844 frames are identical, and the other 13 differ by at most 0.57 of 255 on average.
 
 **Nobody has heard the mix, watched it at speed on a phone, or tried the illusion on a person.**
 

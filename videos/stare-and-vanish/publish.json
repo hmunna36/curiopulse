@@ -36,20 +36,28 @@
   "cover": "cover.jpg",
   "captions": "stare-and-vanish.srt",
   "youtube": {
-    "publishAt": "auto",
+    "publishAt": "2026-12-21T11:30:00+05:30",
     "privacy": "private",
     "categoryId": "27",
     "language": "en",
     "madeForKids": false,
     "syntheticMedia": false,
     "notifySubscribers": true,
-    "playlist": "Your Brain Is Weird"
+    "playlist": "Your Brain Is Weird",
+    "id": "nlNvI4rtth4",
+    "url": "https://youtube.com/shorts/nlNvI4rtth4",
+    "uploaded": "2026-12-20T19:42:46.397Z",
+    "thumbnailSet": true,
+    "captionsSet": true,
+    "playlistSet": true,
+    "shortsCoverVia": "studio"
   },
   "instagram": {
-    "publishAt": "auto",
+    "publishAt": "2026-12-21T21:00:00+05:30",
     "caption": "Keep your eyes on the X. 👁️ In five seconds, he's gone.\n\nHe never left. Your eyes only care about change: hold them still, and your brain switches off whatever doesn't move. 👻\n\nDid he vanish? Yes or no?\n\nFollow @curio_pulse_tv for the next one: can your thumb reach your pinky UNTWISTED?\n\n#opticalillusion #illusion #brain #science #reels",
-    "coverTime": 0.0,
-    "shareToFeed": true
+    "coverTime": 0,
+    "shareToFeed": true,
+    "scheduledVia": "business-suite"
   },
   "kind": {
     "kind": "test",

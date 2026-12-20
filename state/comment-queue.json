@@ -1,17 +1,6 @@
 {
   "posts": [
     {
-      "videoId": "j1nzcpNxSS0",
-      "slug": "cleopatra-moon-landing",
-      "title": "Was Cleopatra Closer to the Pyramids or the MOON Landing? 🚀",
-      "publishAt": "2026-11-05T06:00:00.000Z",
-      "question": "🎓 Bonus: Oxford was already teaching students (1096) before the Aztecs founded their capital, Tenochtitlan (1325).\nPyramids or Moon: what did you guess? 🏛️🚀",
-      "status": "posted",
-      "queued": "2026-10-29T19:41:31.326Z",
-      "commentId": "UgwyDCVQRwhKnKem_4N4AaABAg",
-      "note": "the channel had commented already"
-    },
-    {
       "videoId": "jgmry3gFWss",
       "slug": "toes-one-at-a-time",
       "title": "Why Won't Your TOES Move One at a Time? 🦶",
@@ -662,6 +651,15 @@
       "queued": "2026-12-19T22:09:51.164Z",
       "commentId": "UgxwtaSn5bziu51jhBF4AaABAg",
       "note": "the channel had commented already"
+    },
+    {
+      "videoId": "nlNvI4rtth4",
+      "slug": "stare-and-vanish",
+      "title": "Stare at the X and He'll VANISH 👻",
+      "publishAt": "2026-12-21T06:00:00.000Z",
+      "question": "Did he vanish? Yes or no?",
+      "status": "queued",
+      "queued": "2026-12-20T19:42:55.816Z"
     }
   ]
 }
