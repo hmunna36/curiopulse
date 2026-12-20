@@ -126,6 +126,7 @@
 | `hole-in-phone`: "There's a HOLE in Your Phone 🕳️" | 28.1 s (tight arm; no pill; TEST · FACE OR ILLUSION; opening NONE) | https://youtube.com/shorts/piqFYStr-zg · 19 Dec 2026 11:30 IST | Business Suite, Instagram only, cover set, 19 Dec 2026 18:30 IST |
 | `same-way-circles`: "Can You Circle Both Fingers the SAME Way? 🔄" | 28.2 s (tight arm; no pill; TEST · HAND; opening NONE) | https://youtube.com/shorts/3hVyBFwPz-I · 20 Dec 2026 11:30 IST | Business Suite, Instagram only, cover set, 20 Dec 2026 18:30 IST |
 | `everest-sea-floor`: "The Top of EVEREST Is the Bottom of a SEA 🌊" | 33.4 s (short arm; no pill; CURIOUS; opening NONE) | https://youtube.com/shorts/tB9b4WB22AQ · 20 Dec 2026 23:30 IST | Business Suite, Instagram only, cover set, 21 Dec 2026 18:30 IST |
+| `stare-and-vanish`: "Stare at the X and He'll VANISH 👻" | 28.1 s (tight arm; no pill; TEST · FACE OR ILLUSION; opening NONE) | https://youtube.com/shorts/nlNvI4rtth4 · 21 Dec 2026 11:30 IST | Business Suite, Instagram only, cover set, 21 Dec 2026 21:00 IST |
 
 From the first /cp Short on, releases are 23:30 IST (11:30 PM) on YouTube (user correction 2 Oct 2026: brain freeze went out at 11:30 AM by mistake) (Data API) and 18:30 IST on Instagram (scheduled in Business Suite through Chrome, because the user's Facebook account is blocked and no Meta API app can exist). Add a row
 here for every new Short, with its links.
@@ -5063,3 +5064,29 @@ the auditions. Lessons:
 - **No caption over a flash-forward:** end the running chunk at the flash (make_timeline.py here has the three lines).
 - **voice.py `hold=<s>@<word>`** (now in the template): a longer breath BEFORE one word inside a block (here 0.62 s before "before", the flash-forward's room), without a retake.
 - **qa.py splits compounds** ("seafloor" for "sea floor" had cost 6 % WER for words it heard right) and treats its / it's as one word.
+
+**stare-and-vanish** (the 00:00 routine of 21 Dec 2026, 00:00-01:40 IST, for the same day's 11:30 FACE OR ILLUSION slot; the face queue's
+line that everest's teaser had promised). Tight arm, 60 words -> 28.13 s; hook formula: The Clock. "Keep your eyes on the X. In five
+seconds... he's GONE." over him prying his own eyes open under a board where a raccoon has just drawn the X; answer "He's not leaving. Your
+BRAIN is switching him off." at 4.43 s; five true seconds with a ring running round the X; CLICK, the red circle goes in one frame and (for
+most people) he goes with it; "Gone? Now LOOK at him. He never left." (a hat of snow, ACHOO); eyes work like motion-sensor lights, told in a
+washroom that goes dark on him ("HELLO?"); the same thing hides the blood vessels in front of your own light sensors, drawn over a candle-dark
+view and then over this very Short on a phone; button "You blinked. Start over." into the hook. Sources: Troxler 1804; Martinez-Conde et al.
+2006 (Neuron); Kanai and Kamitani 2003 (a ring that vanishes takes the faded thing with it at once); Purkinje 1819; Spitschan et al. 2015.
+Caption question "Did he vanish? Yes or no?". YouTube https://youtube.com/shorts/nlNvI4rtth4 21 Dec 11:30 IST (Your Brain Is Weird; cover also in
+Studio's vertical slot); Reel 21 Dec 21:00 IST (Business Suite, Instagram only, cover set). Four full renders, three gates (the last 24/24), one
+fresh viewer who saw only the sheets; rebuild: sound identical, 831 of 844 frames identical, the rest within 0.6 of 255. Voice: about 800
+characters. NOT tested on a person: whether he really vanishes on a phone at arm's length. Read the comments ("yes or no") first. Lessons:
+- **World (borrow it): `sv_world.js` + `sv_cast.js`** (the row in engine.md).
+- **v3's word stamps can be wrong in a whole block:** a dozen words were 0.1 to 0.35 s off; the gate saw it only where the voice was then
+  "silent". New: `bin/word-stamps.py` and `T.stamp(...)` (narration.md). Run it before the first render.
+- **Never split a "don't" from its verb in the captions:** with DON'T gone, the screen said BLINK at the one second when the viewer must not.
+  I had read that sheet twice; a viewer who had not seen the script found it at once. Keep the cold viewer even on a short night.
+- **A claim about the picture must be true of the MP4.** "He never left" is measured: from 3.70 to 11.25 s his own pixels change by 0.11 of 255
+  on average. Freeze the actor, the light, the grain and the camera for the whole test, and measure the delivered file, not the canvas.
+- **Nothing may move in the test but the thing to look at:** the ring on the X is the clock, so no eye has a reason to leave it; the captions
+  sit right beside the X for the same reason.
+- **Five seconds of stillness needs a paid ending:** CLICK, then 0.8 s of full silence, then "Gone?".
+- **A strip cut with ffmpeg `-r` labels its frames up to 0.1 s off:** it looked as if the captions lagged. Match a still against the MP4's own
+  frames before believing a sync problem (nine of nine were exact).
+- **A prop in the hero's colour disappears:** a yellow cloth on the yellow jacket; blue read at once.

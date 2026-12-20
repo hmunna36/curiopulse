@@ -293,6 +293,17 @@ class Timeline:
             t += hop
         return t0
 
+    def stamp(self, block, phrase, spans):
+        """Put words where they are really spoken when v3's stamps missed them (by 0.1 to 0.35 s in stare-and-vanish, 21 Dec
+        2026): one (start, end) pair for each word of `phrase` from its first word on, in seconds after the block starts, so
+        the numbers survive a changed gap. Read them off the picture bin/word-stamps.py draws. Call it before SHOTS and CHUNKS."""
+        b = self.block(block)
+        i0 = next(i for i in range(len(self.words)) if self.ws[i] >= b["start"] - 0.05)
+        i0 = self.find(phrase, i0)
+        for k, (a, e) in enumerate(spans):
+            self.ws[i0 + k] = self.words[i0 + k]["start"] = round(b["start"] + a, 3)
+            self.we[i0 + k] = self.words[i0 + k]["end"] = round(b["start"] + e, 3)
+
     def bursts(self, t0, t1, thr=-34.0, hop=0.01, gap=0.02, min_len=0.03):
         """runs of speech-band energy (300-4000 Hz above thr dB) between t0 and t1: [[start, end], ...]. One run per
         word when the words are separated by stops or breaths (tongue-nose, 24 Oct 2026)."""

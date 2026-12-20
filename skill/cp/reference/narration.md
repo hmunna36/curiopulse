@@ -42,6 +42,12 @@
   gap, so measure the true silence in `voice.wav` afterwards, not the stamps. It stops with a message when the take has
   no pause there. **`hold=0.62@before`** (20 Dec 2026, everest-sea-floor) does it before any other word of the block: the
   pause inside the answer line that the flash-forward sits in.
+- **Check the word stamps (21 Dec 2026, stare-and-vanish).** v3 stamped a dozen words 0.1 to 0.35 s off ("on the X", "Don't",
+  "Hold still too long"): the captions and every cue hung on them missed the voice. After `make_timeline.py`, run
+  `$PYTHON ~/.claude/skills/cp/bin/word-stamps.py ../.work ../.work/qa/stamps.jpg`: it lists the suspects and draws the voice with
+  every stamp on it (about 5 s). Read the real places off the picture and put them right in make_timeline.py with
+  `T.stamp("hook", "on the X", [(0.73, 0.83), (0.84, 0.93), (0.94, 1.44)])` (one start and end for each word, in seconds after the
+  block starts; before SHOTS and CHUNKS). Free: no new take. A flag of less than 0.1 s in connected speech is usually fine.
 - **`tempo`:** 1.03–1.06 for explanation blocks, 1.00 for jokes, whispers and reveals. Never above 1.08: Jessica
   starts to sound rushed.
 - **A performed yawn (yawning-contagious, 2 Oct 2026):** `and then... [yawning] yoooou.` made Jessica yawn the word

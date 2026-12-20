@@ -120,6 +120,10 @@ A FAIL blocks the upload.
 - A length WARN is not a pass: bring the Short into its band with `gap`, `tighten` and `tempo` (free), or cut a
   sentence, before shipping. Ship on a length warning only when the fix would hurt the comedy, and say so.
 
+**"voice clear of the mix" fails on one word?** Look at its stamp before touching the mix: when the stamp is early the check measures
+silence, and the caption is early too (stare-and-vanish, 21 Dec 2026). `bin/word-stamps.py` shows it; `T.stamp(...)` puts it right
+(narration.md).
+
 ## The shared checks (vcheck.py, on the delivered MP4; since 27 Nov 2026; `checks.md`)
 
 ```sh
