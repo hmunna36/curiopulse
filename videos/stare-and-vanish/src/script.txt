@@ -1,0 +1,31 @@
+# Narration for "Stare at the X and He'll VANISH 👻"
+# Voice: ElevenLabs eleven_v3, Jessica (cgSgspJ2msm6clMCkdW9), stability 0 ("creative"): the channel narrator.
+# One "## <id> gap=<s>" block per take. gap = silence held BEFORE the block; the comedic timing lives there.
+# The clock is true: the ring round the X runs five real seconds, from "GONE" (the red circle has just closed round him)
+# to the CLICK. After it, 0.8 s of nothing: the fading needs about a second once the ring has gone. During the stare the words come one or two at a time right under the X, so the eyes never leave it.
+# "Don't... blink." is the plant, "You blinked. Start over." the payoff; it sends the viewer back to the first words,
+# "Keep your eyes on the X." Nobody says "subscribe"; nothing comes after the button.
+
+## hook gap=0.06 tighten=0.30 tempo=1.00
+Keep your eyes on the X. In five seconds... he's GONE.
+
+## answer gap=0.46 tighten=0.30 tempo=1.03
+[curious] He's not leaving. Your BRAIN is switching him off.
+
+## stare gap=0.22 tighten=0.20 tempo=1.00
+[whispers] Don't... blink.
+
+## gone gap=0.90 tighten=0.30 tempo=1.00
+[curious] Gone? Now LOOK at him.
+
+## never gap=0.66 tempo=1.00
+[deadpan] He never left.
+
+## sensor gap=0.80 tighten=0.32 tempo=1.04
+Your eyes work like motion-sensor lights. Hold still too long...
+
+## payoff gap=1.20 tighten=0.34 tempo=1.04
+That's why you never see the blood vessels in your eyes... spread over everything, right now.
+
+## button gap=0.66 tighten=0.45 tempo=1.00
+[deadpan] You blinked. Start over.

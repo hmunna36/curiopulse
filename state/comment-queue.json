@@ -647,8 +647,10 @@
       "title": "Can You Circle Both Fingers the SAME Way? 🔄",
       "publishAt": "2026-12-20T06:00:00.000Z",
       "question": "Which one flipped? Left or right? 🔄",
-      "status": "queued",
-      "queued": "2026-12-19T19:27:47.353Z"
+      "status": "posted",
+      "queued": "2026-12-19T19:27:47.353Z",
+      "commentId": "UgwMLMf8Q-SL94PArsp4AaABAg",
+      "note": "the channel had commented already"
     },
     {
       "videoId": "tB9b4WB22AQ",
@@ -656,8 +658,10 @@
       "title": "The Top of EVEREST Is the Bottom of a SEA 🌊",
       "publishAt": "2026-12-20T18:00:00.000Z",
       "question": "Bonus fact: Everest is still growing, by a few millimetres a year. Climb or elevator? 🏔️",
-      "status": "queued",
-      "queued": "2026-12-19T22:09:51.164Z"
+      "status": "posted",
+      "queued": "2026-12-19T22:09:51.164Z",
+      "commentId": "UgxwtaSn5bziu51jhBF4AaABAg",
+      "note": "the channel had commented already"
     }
   ]
 }
