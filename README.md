@@ -141,6 +141,7 @@ YouTube [@CurioPulseExplains](https://www.youtube.com/@CurioPulseExplains) · In
 | The Top of EVEREST Is the Bottom of a SEA | 33 s | [`videos/everest-sea-floor`](videos/everest-sea-floor) | [20 Dec 2026](https://youtube.com/shorts/tB9b4WB22AQ) |
 | Stare at the X and He'll VANISH | 28 s | [`videos/stare-and-vanish`](videos/stare-and-vanish) | [21 Dec 2026](https://youtube.com/shorts/nlNvI4rtth4) |
 | Can Your Thumb Touch Your Pinky Without TWISTING? | 28 s | [`videos/thumb-pinky-twist`](videos/thumb-pinky-twist) | [21 Dec 2026](https://youtube.com/shorts/GiVeCkSIP6U) |
+| Can You Sign Your Name BACKWARDS First Try? | 29 s | [`videos/mirror-signature`](videos/mirror-signature) | 22 Dec 2026 |
 
 Each folder has:
 - the finished MP4;

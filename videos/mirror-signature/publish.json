@@ -1,0 +1,63 @@
+{
+  "slug": "mirror-signature",
+  "file": "mirror-signature-short.mp4",
+  "title": "Can You Sign Your Name BACKWARDS First Try? 🪞",
+  "description": "Sign your name in the air with BOTH hands at the same time, starting in the middle. Your left hand just wrote it backwards, first try... and on its own it can barely write! (Lefties: it's your right hand.)\n\nYour brain sends both hands one move, and your hands are mirror images. The signature itself isn't stored in your hand at all: sign it tiny with your fingers or huge with your whole arm, and it's still your signature. When scientists had nine people sign with their big toe inside a brain scanner, the brain's hand areas lit up.\n\nReadable in a mirror?\n\nSubscribe to CurioPulse for a new test you can try on yourself every day.\n\nSources: Schott, J Neurol Neurosurg Psychiatry 2007 (mirror writing); McIntosh et al., Cogn Neuropsychol 2014; Rijntjes et al., J Neurosci 1999 (signing with a finger and a big toe); Horovitz et al., PLoS ONE 2013.\n\n#Shorts #Science #Brain #MirrorWriting #Signature",
+  "look": "cine",
+  "length": {
+    "arm": "tight",
+    "min": 25,
+    "max": 30,
+    "slot": "2026-12-22T11:30:00+05:30"
+  },
+  "subscribe": {
+    "arm": "none",
+    "slot": "2026-12-22T11:30:00+05:30"
+  },
+  "pinnedComment": "Next up: bring your phone CLOSER and watch the rings spin 🌀 Subscribe so you don't miss it!\nReadable in a mirror?",
+  "tags": [
+    "mirror writing",
+    "sign your name",
+    "signature",
+    "write backwards",
+    "both hands",
+    "left hand",
+    "brain test",
+    "hand coordination",
+    "mirror image",
+    "sign with your toe",
+    "brain",
+    "science shorts",
+    "try this",
+    "body test",
+    "CurioPulse"
+  ],
+  "cover": "cover.jpg",
+  "captions": "mirror-signature.srt",
+  "youtube": {
+    "publishAt": "auto",
+    "privacy": "private",
+    "categoryId": "27",
+    "language": "en",
+    "madeForKids": false,
+    "syntheticMedia": false,
+    "notifySubscribers": true,
+    "playlist": "Your Brain Is Weird"
+  },
+  "instagram": {
+    "publishAt": "auto",
+    "caption": "Sign your name in the air with BOTH hands at once ✍️ Your left hand just wrote it backwards. (Lefties: your right one!) Your signature isn't in your hand, it's in your brain: people who signed with their big toe lit up the brain's hand areas.\n\nReadable in a mirror? 👇\n\nFollow @curio_pulse_tv for the next one: bring your phone closer and watch the rings spin 🌀\n#science #brain #mirrorwriting #signature #funfacts #reels",
+    "coverTime": null,
+    "shareToFeed": true
+  },
+  "kind": {
+    "kind": "test",
+    "sub": "hand",
+    "mix": "mix-2026-11",
+    "slot": "2026-12-22T11:30:00+05:30"
+  },
+  "opening": {
+    "arm": "none",
+    "slot": "2026-12-22T11:30:00+05:30"
+  }
+}

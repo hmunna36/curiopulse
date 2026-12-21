@@ -647,8 +647,10 @@
       "title": "Stare at the X and He'll VANISH 👻",
       "publishAt": "2026-12-21T06:00:00.000Z",
       "question": "Did he vanish? Yes or no?",
-      "status": "queued",
-      "queued": "2026-12-20T19:42:55.816Z"
+      "status": "posted",
+      "queued": "2026-12-20T19:42:55.816Z",
+      "commentId": "Ugy26V4ixKfiu184Dv54AaABAg",
+      "note": "the channel had commented already"
     },
     {
       "videoId": "GiVeCkSIP6U",
@@ -656,8 +658,10 @@
       "title": "Can Your Thumb Touch Your Pinky Without TWISTING? 👍",
       "publishAt": "2026-12-21T18:00:00.000Z",
       "question": "Did your nail turn? 👍",
-      "status": "queued",
-      "queued": "2026-12-20T21:51:37.558Z"
+      "status": "posted",
+      "queued": "2026-12-20T21:51:37.558Z",
+      "commentId": "UgycPQLDP3ZvPu57Ach4AaABAg",
+      "note": "the channel had commented already"
     }
   ]
 }

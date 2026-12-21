@@ -1,0 +1,37 @@
+# Narration for "Can You Sign Your Name BACKWARDS First Try? ✍️"
+# Voice: ElevenLabs eleven_v3, Jessica (cgSgspJ2msm6clMCkdW9), stability 0 ("creative"): the channel narrator.
+# One "## <id> gap=<s>" block per take. gap = silence held BEFORE the block; the comedic timing lives there.
+# The loop: the last line is a new version of the test ("Now sign it with your NOSE.") and runs into the first line
+# ("Sign your name in the air..."). Nobody says "subscribe"; nothing comes after the last line.
+# Takes (auditioned): hook 1, answer 2, write 4, huge 4, same 2, hand 3, brain 3, toe 4, lit 1, button 4 (the [excited] read: NOSE 10 dB louder on a phone than the [mischievously] one).
+# The case it builds: that hand can't write -> different muscles, same signature -> so it isn't in the hand -> the toe.
+
+## hook gap=0.05 tighten=0.22 tempo=1.04
+Sign your name in the air, both hands at ONCE!
+
+## answer gap=0.34 tighten=0.30 tempo=1.06
+Your left hand just wrote it BACKWARDS.
+
+## write gap=0.40 tighten=0.24 tempo=1.04
+And that hand can't even WRITE!
+
+## huge gap=0.44 tighten=0.26 tempo=1.00
+[excited] Now go HUGE.
+
+## same gap=0.68 tighten=0.30 tempo=1.04
+Different muscles... SAME signature.
+
+## hand gap=0.42 tighten=0.26 tempo=1.03
+Your signature isn't in your hand...
+
+## brain gap=0.44 tighten=0.26 tempo=1.00
+It's in your BRAIN!
+
+## toe gap=0.42 tighten=0.24 tempo=1.05
+[curious] Scientists had people sign with their big TOE...
+
+## lit gap=0.36 tighten=0.26 tempo=1.03
+and the brain's HAND areas lit up!
+
+## button gap=0.46 tighten=0.26 tempo=1.02
+[excited] Now sign it with your NOSE!
