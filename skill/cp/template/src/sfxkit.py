@@ -2018,3 +2018,72 @@ def tiny_crowd(dur, seed=0, edges=False, up=0.06, down=0.2):
         y = filt(y, "highpass", 5200)
     y *= np.minimum(1, (dur - t) / down)
     return fade(y / (np.abs(y).max() + 1e-9), 0.01, 0.04)
+
+
+# ================================================================= a steamed window, a flower pot, a scanner (mirror-signature, 22 Dec 2026)
+def glass_rub(dur=0.28, seed=0, f0=760.0, f1=1250.0, shake=0.0, edges=False):
+    """a fingertip squeaking over wet glass from f0 to f1 Hz: a stick-slip tone with a wet hiss on top (`shake` > 0: a hand
+    that can't write). It lives in the speech band: whole in a pause, edges=True (above 5.2 kHz only) under a line"""
+    n = int(dur * SR)
+    t = ar(n)
+    u = t / dur
+    r = np.random.default_rng(900 + seed)
+    f = f0 * (f1 / f0) ** u * (1 + 0.02 * np.sin(2 * np.pi * 31 * t + r.uniform(0, 6)) + shake * 0.16 * np.sin(2 * np.pi * 11.5 * t + r.uniform(0, 6)))
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    y = np.sin(ph) + 0.45 * np.sin(2 * ph) + 0.22 * np.sin(3 * ph)
+    y *= 0.62 + 0.38 * np.sin(2 * np.pi * 47 * t + r.uniform(0, 6)) ** 2
+    y += 0.55 * filt(white(n, seed), "highpass", 5200) * (0.5 + 0.5 * np.sin(2 * np.pi * 23 * t) ** 2)
+    if edges:
+        y = filt(y, "highpass", 5200)
+    y *= np.sin(np.pi * np.clip(u, 0, 1)) ** 0.55
+    return fade(y / (np.abs(y).max() + 1e-9), 0.003, 0.02)
+
+
+def pot_smash(seed=0, dur=0.62):
+    """a clay flower pot hitting the floor: a thud, a crack, a handful of shards and the soil after them (soft-clipped)"""
+    n = int(dur * SR)
+    r = np.random.default_rng(700 + seed)
+    y = np.zeros(n)
+
+    def put(x, t0, g):
+        i = int(t0 * SR)
+        x = np.asarray(x)[:max(0, n - i)]
+        y[i:i + len(x)] += g * x
+    put(thump(0.22, 190, 70, 0.06, seed), 0.0, 1.0)
+    put(filt(white(int(0.09 * SR), seed + 1), "bandpass", [700, 5200]) * expdecay(int(0.09 * SR), 0.018), 0.0, 0.9)
+    for k in range(9):
+        d = 0.10 + 0.10 * r.random()
+        m = int(d * SR)
+        f = r.uniform(900, 2900)
+        x = (np.sin(2 * np.pi * f * ar(m)) + 0.6 * np.sin(2 * np.pi * f * 2.41 * ar(m)) + 0.3 * np.sin(2 * np.pi * f * 4.1 * ar(m))) * expdecay(m, 0.022)
+        put(fade(x, 0.0005, 0.01), 0.012 + 0.32 * r.random() ** 1.6, 0.34 * r.uniform(0.5, 1.0))
+    s = int(0.4 * SR)
+    put(filt(filt(white(s, seed + 2), "highpass", 1400), "lowpass", 7000) * attack_decay(s, 0.05, 0.12), 0.06, 0.22)
+    y = np.tanh(2.4 * y / (np.abs(y).max() + 1e-9)) / np.tanh(2.4)
+    return fade(y, 0.0005, 0.05)
+
+
+def mri_knock(dur, rate=7.6, seed=0, edges=False):
+    """an MRI scanner at work: hollow knocks, `rate` a second, over a mains hum. edges=True keeps what is under 250 Hz and
+    above 5.2 kHz, so it can run under a line"""
+    n = int(dur * SR)
+    t = ar(n)
+    ph = (t * rate) % 1.0
+    g = np.exp(-ph / rate / 0.020)
+    y = g * (np.sin(2 * np.pi * 118 * t) + 0.6 * np.sin(2 * np.pi * 236 * t) + 0.45 * np.sin(2 * np.pi * 590 * t) + 0.25 * np.sin(2 * np.pi * 1130 * t))
+    y += 0.20 * np.exp(-ph / rate / 0.004) * filt(white(n, seed), "highpass", 5200) + 0.10 * np.sin(2 * np.pi * 100 * t)
+    if edges:
+        y = filt(y, "lowpass", 250) + filt(y, "highpass", 5200)
+    return fade(y / (np.abs(y).max() + 1e-9), 0.02, 0.05)
+
+
+def boop(dur=0.12, seed=0, f0=430.0, f1=610.0):
+    """a nose being booped: a round little tone that hops up, with a soft pop in front (0.12 s; it can sit on a long vowel)"""
+    n = int(dur * SR)
+    t = ar(n)
+    f = f0 + (f1 - f0) * np.clip(t / (0.45 * dur), 0, 1)
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    y = (np.sin(ph) + 0.35 * np.sin(2 * ph) + 0.12 * np.sin(3 * ph)) * np.minimum(1, t / 0.004) * np.exp(-t / (0.42 * dur))
+    m = int(0.006 * SR)
+    y[:m] += 0.5 * filt(white(m, seed), "bandpass", [900, 4200]) * expdecay(m, 0.002)
+    return fade(y / (np.abs(y).max() + 1e-9), 0.0008, 0.02)

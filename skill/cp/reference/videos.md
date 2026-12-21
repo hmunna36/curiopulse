@@ -5113,3 +5113,35 @@ matched the shipped MP4 frame for frame.
 - **Spiral eyes fill in at nail size:** 2.5 turns at a thick line read as dots; 1.8 turns at a thinner line plus three stars going
   round read as dizzy at once.
 - **A fresh reader's swipe point was a shot's first frame:** the bare hand at 22.5 s; the target ring up from the cut fixed it.
+
+**mirror-signature** (the 00:00 routine of 22 Dec 2026, 00:00-02:30 IST, for the same day's 11:30 TEST · HAND slot; the hand Queue's
+first line). Tight arm, 61 words -> 29.27 s; hook formula: The Direct Address as a test. "Sign your name in the air, both hands at
+ONCE!" over him (his name is Ray) signing a fogged window with both pointer fingers; answer "Your left hand just wrote it BACKWARDS."
+at 3.31 s; that hand alone can't write (a shaking scrawl, ?!); "Now go HUGE." (the whole arm; a cactus is swept off the sill and
+bounces back dizzy); the finger-sized name flies on to the giant one: MATCH!; the fist that closed on the name opens on a moth; BRAIN
+(a glass dome, the name burning on it); the big toe signs in a scanner and the brain's HAND areas light up; button "Now sign it with
+your NOSE!" (from behind him, hands behind his back; then the squashed nose and the snowman's carrot: BOOP!). The running device is
+a snowman in the yard ("HI, RAY!" from the other side of the glass, loses its arms, runs the scanner, its carrot meets his nose).
+Sources: Schott 2007; McIntosh et al. 2014; Rijntjes et al. 1999 (nine people, finger and big toe); Horovitz et al. 2013 (13 more).
+Caption question "Readable in a mirror?". YouTube https://youtube.com/shorts/ExGoONo12nU 22 Dec 11:30 IST (Your Brain Is Weird; cover also set in Studio's vertical slot); Reel 22 Dec 2026 21:00 IST (Business Suite, Instagram only, cover set).
+Five renders, four QA rounds, three fresh viewers (the third said SHIP); the final render rebuilds from the cached takes (sound identical, 838 of 878 frames identical, the rest within 0.61/255).
+- **World (borrow it): `ms_world.js` + `ms_cast.js`** (the row in engine.md): a fogged window seen from both sides (`msInside`,
+  `msYardFrame`), real handwriting written stroke by stroke by any tip (`msInk`, `msTip`, `msU`: finger, whole arm, toe, nose), hands
+  with sleeves that run out of the picture, him from behind (`msBackHero`), a snowman with glasses, a scanner, a cactus.
+- **Don't flip the point of view right after the reveal.** "BACKWARDS" was followed by the view from the yard, where the same name
+  reads the right way round: true, clever, and it undid the reveal for a fresh viewer. The snowman now reads it from behind the same
+  glass.
+- **Keep the punchline's picture off the screen until its word:** the squashed nose stood there for a second before NOSE. Film the
+  setup from behind him, give a witness the reaction (the snowman's jaw), cut on the word.
+- **Show the finished thing before the cut:** his head hid the name he was writing; he ducks for the last 0.35 s and the name stands
+  there, no hands in sight.
+- **A key word needs its own subject in the frame:** "LIT UP" played on the snowman's face and the brain had left; now the brain floods
+  the lab on LIT and the snowman gets UP.
+- **A prop that leaves the frame must come back once:** the pot's shards alone read as dirt; the dizzy cactus bouncing back reads at once.
+- **In a close-up, a wiped patch in the fog must be wider than the frame:** at head size its rim and streaks ringed his head and a fresh
+  viewer took it for "a melted hood"; `msFog` patches now take a line strength and a soft edge (`[x, y, rx, ry, amt, seed, line, feather]`).
+- **A glowing line under a nose reads as snot:** the nose's last stroke now leaves the snout's rim and waves across the cheek out of the
+  frame; a loop above it crossed his eye.
+- **The glow layer shines through anything drawn later:** cut feet, sleeves and heads out of it (`msFoot`, `msBackHero`).
+- **Colour check of the moods:** a cold mood over an orange picture took 8 % of its colour; switch the mood with the light, not with the
+  shot.
