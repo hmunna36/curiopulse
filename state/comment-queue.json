@@ -1,17 +1,6 @@
 {
   "posts": [
     {
-      "videoId": "1YX1YzS3OD4",
-      "slug": "white-bear",
-      "title": "Why Can't You NOT Think of a White Bear? 🐻‍❄️",
-      "publishAt": "2026-11-06T06:00:00.000Z",
-      "question": "🐻‍❄️ Bonus: the novelist Dostoevsky dared his readers to try this back in 1863. A psychologist, Daniel Wegner, finally tested it in 1987, with the bells.\nDid you think of it? Yes or no? 🐻‍❄️",
-      "status": "posted",
-      "queued": "2026-10-30T19:25:40.343Z",
-      "commentId": "UgxxI2mgOPd1zA_yevh4AaABAg",
-      "note": "the channel had commented already"
-    },
-    {
       "videoId": "BqvcFwIyHTw",
       "slug": "scale-trees",
       "title": "The Tree That Wore SNAKESKIN (Then Became Coal) 🐍",
@@ -662,6 +651,15 @@
       "queued": "2026-12-20T21:51:37.558Z",
       "commentId": "UgycPQLDP3ZvPu57Ach4AaABAg",
       "note": "the channel had commented already"
+    },
+    {
+      "videoId": "ExGoONo12nU",
+      "slug": "mirror-signature",
+      "title": "Can You Sign Your Name BACKWARDS First Try? 🪞",
+      "publishAt": "2026-12-22T06:00:00.000Z",
+      "question": "Readable in a mirror?",
+      "status": "queued",
+      "queued": "2026-12-21T20:36:43.240Z"
     }
   ]
 }

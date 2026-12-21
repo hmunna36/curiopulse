@@ -50,8 +50,8 @@ Directed in [`src/script.txt`](src/script.txt), one take per block. The joke tim
 
 | Platform | Link | Release |
 |---|---|---|
-| YouTube Shorts | (after the upload) | 22 Dec 2026 11:30 IST |
-| Instagram Reels | (after scheduling) | 22 Dec 2026 21:00 IST |
+| YouTube Shorts | [youtube.com/shorts/ExGoONo12nU](https://youtube.com/shorts/ExGoONo12nU) | Tue 22 Dec 2026, 11:30 IST (scheduled; thumbnail = cover.jpg, set again in Studio) |
+| Instagram Reels | @curio_pulse_tv (Business Suite; the Facebook Page is paused, not ticked) | Tue 22 Dec 2026, 21:00 IST (scheduled, cover = cover.jpg) |
 
 **Title:** Can You Sign Your Name BACKWARDS First Try? 🪞 (45 characters)
 
@@ -173,3 +173,7 @@ vendored in `src/web/vendor/` (MIT, licences inside). Recorded one-shots come fr
 `assets/sfx/` (`git sparse-checkout add assets/sfx`; credits in `assets/sfx/CREDITS.md`).
 The narration takes are committed in `src/voice/`, so no API call is needed unless a line of `src/script.txt`
 changes. For a changed line, run `src/build.sh --synth` with `ELEVENLABS_API_KEY` set.
+
+**Rebuild proof (22 Dec 2026):** `src/build.sh` from the cached takes, run in a clean copy, reproduced the shipped MP4:
+the sound identical, 838 of 878 frames identical, and the other 40 within 0.61 of 255 on average (rounding on the
+graphics chip; `bin/film-diff.py`).
