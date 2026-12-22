@@ -128,6 +128,8 @@
 | `everest-sea-floor`: "The Top of EVEREST Is the Bottom of a SEA 🌊" | 33.4 s (short arm; no pill; CURIOUS; opening NONE) | https://youtube.com/shorts/tB9b4WB22AQ · 20 Dec 2026 23:30 IST | Business Suite, Instagram only, cover set, 21 Dec 2026 18:30 IST |
 | `stare-and-vanish`: "Stare at the X and He'll VANISH 👻" | 28.1 s (tight arm; no pill; TEST · FACE OR ILLUSION; opening NONE) | https://youtube.com/shorts/nlNvI4rtth4 · 21 Dec 2026 11:30 IST | Business Suite, Instagram only, cover set, 21 Dec 2026 21:00 IST |
 | `thumb-pinky-twist`: "Can Your Thumb Touch Your Pinky Without TWISTING? 👍" | 28.5 s (tight arm; no pill; TEST · HAND; opening NONE) | https://youtube.com/shorts/GiVeCkSIP6U · 21 Dec 2026 23:30 IST | Business Suite, Instagram only, cover set, 22 Dec 2026 18:30 IST |
+| `mirror-signature`: "Can You Sign Your Name BACKWARDS First Try? 🪞" | 29.3 s (tight arm; no pill; TEST · HAND; opening NONE) | https://youtube.com/shorts/ExGoONo12nU · 22 Dec 2026 11:30 IST | Business Suite, Instagram only, cover set, 22 Dec 2026 21:00 IST |
+| `rings-spin`: "Bring Your Phone CLOSER. Does the Wreath SPIN? 🎄" | 29.2 s (tight arm; no pill; TEST · FACE OR ILLUSION; opening NONE) | https://youtube.com/shorts/LB9bKhyUDgw · 22 Dec 2026 23:30 IST | Business Suite, Instagram only, cover set, 23 Dec 2026 18:30 IST |
 
 From the first /cp Short on, releases are 23:30 IST (11:30 PM) on YouTube (user correction 2 Oct 2026: brain freeze went out at 11:30 AM by mistake) (Data API) and 18:30 IST on Instagram (scheduled in Business Suite through Chrome, because the user's Facebook account is blocked and no Meta API app can exist). Add a row
 here for every new Short, with its links.
@@ -5145,3 +5147,37 @@ Five renders, four QA rounds, three fresh viewers (the third said SHIP); the fin
 - **The glow layer shines through anything drawn later:** cut feet, sleeves and heads out of it (`msFoot`, `msBackHero`).
 - **Colour check of the moods:** a cold mood over an orange picture took 8 % of its colour; switch the mood with the light, not with the
   shot.
+
+**rings-spin** (the second-Short routine of 22 Dec 2026, started by the owner at 07:58 IST, for the same day's 23:30 FACE OR ILLUSION slot; the face queue's
+first line, opening NONE). Tight arm, 61 words -> 29.23 s; hook formula: The Direct Address as a test. "Stare at his nose, and bring your phone closer. It
+SPINS!" (frame 0: his nose and palms flat on the round window of a snowed-in hut, two rings of iced cookies on a wreath round it; the picture comes
+closer with her words, so the rings turn even for a viewer who does nothing); answer "Those cookies are glued on. Your BRAIN did that." at 4.43 s (a snow monkey
+hauls at one, GLUE, SPROING; the lid of his head, a brain, cells looking over it); "Now try straight cookies. Closer... Nothing." (whip to the blue door: SPLAT, the
+monkey's face; its cookies stand up, clack clack clack; the same move, nothing); "Scientists think each brain cell sees one cookie, through a peephole. If it
+leans, closer looks like... SIDEWAYS!" (ten cells with spyglasses round the ring; what one sees; all of them point the same way, arrows run round both rings); "Monkey
+brains fall for it too... fifteen milliseconds late." (the rings in its eyes, its hat hops, the fourth cell arrives late); button "Now pull your phone away. It spins
+BACK." into the hook: the loop is the viewer's own arm. Sources: Pinna and Brelstaff 2000; Luo et al. 2019 (J Neurosci: two macaques, an extra 15 ms); Pan et al. 2016
+and Budnik et al. 2016 (people); Bach; MathWorld; Bertamini (the aperture problem). Caption question "Did yours spin? Yes or no?". YouTube https://youtube.com/shorts/LB9bKhyUDgw 22 Dec 23:30 IST
+(Your Brain Is Weird; cover also in Studio's vertical slot); Reel 23 Dec 2026 18:30 IST (Business Suite, Instagram only, cover set). Stills in ten rounds, three full renders, a silent reader,
+a fresh second look (ONE MORE PASS, all taken); qa.py 24/24 on each. Voice: 1,156 characters with the auditions. NOT tested on a person before release: a 13 s test clip was sent to the owner's phone at 08:26 IST. Read the
+comments ("yes or no") first. Lessons:
+- **World (borrow it): `rs_world.js` + `rs_cast.js`** (the row in engine.md).
+- **An illusion that runs on the viewer's own movement also runs on the camera's.** Coming closer to the picture and the picture growing are the same thing to the eye, so the
+  camera's push does the test for everybody; hold the camera dead still wherever the leaning rings must NOT turn (no punch-in, no push on them in the other shots).
+- **Measure an illusion both ways, on the MP4:** that the picture does not do it (polar correlation of each ring between two frames, scale taken out: 0.0 degrees), and that it
+  would fool a motion detector (the sideways share of the flow along the edges: 0.39 of at most 0.5 for the leaning cookies, 0.01 for the straight ones). `.work/spincheck.py`'s method
+  is in the README. ffmpeg's `-ss (f + 0.4) / 30` returns frame f + 1: seek to (f - 0.5) / 30.
+- **Put the control in the Short.** "Now try straight cookies... Nothing." is the proof AND the joke, and it keeps the phone moving to 12 s.
+- **Record long, choose short:** the first tagged takes ran 34.5 s; the same lines without tags, two seeds each, four at a time, ran 29.2 s with a wider voice.
+- **A nose pressed on glass is a pig's snout until there are palms beside it.** Pale where it is pressed, small nostrils, both hands flat on the pane.
+- **"Your brain did that" needs a brain:** eyeball cells alone in an open head read as germs; a pink brain in front of them read at once.
+- **If a thing is different in the next place, show it change:** the cookies on the blue door were simply straight and a silent reader asked why; now they stand up on the word.
+- **A test that is done with the phone needs its sign:** an eye and a phone moving toward it, under the captions, in every test shot, and moving away at the end.
+- **Inner layers of fur, icing or feathers are `paint`:** as things they cast a shadow each and look like torn paper in a close-up.
+- **`arc(0, 7)` in an evenodd ring leaves a sliver** (7 rad is more than a full turn): use `Math.PI * 2` and `closePath`.
+- **Render in pieces:** one MP4 per shot, two browsers at a time, joined without re-encoding (`.work/parts.py`): 254 s for the whole Short instead of about 400, and a
+  fix to two shots costs 43 s.
+- **No wheel of bent spokes on a face:** the monkey's hypnotised eyes (dark tilted ticks round a white disc, in a red face) could pass for a hateful symbol to a few people; a plain spiral says dizzy
+  and nothing else. Look at every rotating emblem with that eye.
+- **Knobs on the ends of a cell's arms say virus;** branches that fork say nerve cell. A name tag, once, settles it (BRAIN CELLS).
+- **One test, one unbroken move:** a cut inside the pull-away jumped by a fifth and looked like a stutter; and a punch-in on the leaning wreath in the "glued" shot made it turn.
