@@ -35,8 +35,8 @@ Directed in [`src/script.txt`](src/script.txt), one take per block. The gaps aft
 
 | Platform | Link | Release |
 |---|---|---|
-| YouTube Shorts | (after the upload) | 22 Dec 2026, 23:30 IST |
-| Instagram Reels | (after the schedule) | 23 Dec 2026, 18:30 IST |
+| YouTube Shorts | https://youtube.com/shorts/LB9bKhyUDgw | 22 Dec 2026, 23:30 IST (cover also set in Studio) |
+| Instagram Reels | scheduled in Meta Business Suite (Instagram only, cover set) | 23 Dec 2026, 18:30 IST |
 
 **Title:** Bring Your Phone CLOSER. Does the Wreath SPIN? 🎄
 
@@ -158,6 +158,8 @@ Shared checks: stills ok, rhythm ok, sound ok, words ok (13 of 17 key words, 76 
 | 10 | Packaging | 9 | 48 characters; the cover does the illusion itself; "Did yours spin? Yes or no?" |
 | 11 | The loop | 9 | last frame against frame 0: 2.2 of 255 apart; "BACK." and then "Stare at his nose" with the phone at arm's length |
 | 12 | The direction record | 8.5 | 21 of 21 answered |
+
+**The rebuild proof (22 Dec 2026).** `src/build.sh` on a clean copy, one pass instead of fifteen joined pieces: the mix is the same byte for byte, and no frame differs from the shipped file by more than 1.14 of 255 on average (two encodes of the same pictures).
 
 ## Rebuild
 

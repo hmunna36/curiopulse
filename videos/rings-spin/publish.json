@@ -36,20 +36,27 @@
   "cover": "cover.jpg",
   "captions": "rings-spin.srt",
   "youtube": {
-    "publishAt": "auto",
+    "publishAt": "2026-12-22T23:30:00+05:30",
     "privacy": "private",
     "categoryId": "27",
     "language": "en",
     "madeForKids": false,
     "syntheticMedia": false,
     "notifySubscribers": true,
-    "playlist": "Your Brain Is Weird"
+    "playlist": "Your Brain Is Weird",
+    "id": "LB9bKhyUDgw",
+    "url": "https://youtube.com/shorts/LB9bKhyUDgw",
+    "uploaded": "2026-12-22T03:39:53.034Z",
+    "thumbnailSet": true,
+    "captionsSet": true,
+    "playlistSet": true
   },
   "instagram": {
-    "publishAt": "auto",
-    "caption": "Stare at his nose and bring your phone CLOSER. 🎄\n\nThe cookies turn, one ring each way... and every one of them is glued on. Your brain is doing it: each brain cell sees one leaning cookie through a tiny peephole, and \"closer\" looks like \"sideways\".\n\nDid yours spin? Yes or no?\n\nFollow @curio_pulse_tv for the next one: can your INDEX knuckle dip like your pinky's? 🔔\n\n#opticalillusion #illusion #brain #science #funfacts #reels",
-    "coverTime": 0.0,
-    "shareToFeed": true
+    "publishAt": "2026-12-23T18:30:00+05:30",
+    "caption": "Stare at his nose and bring your phone CLOSER. 🎄\n\nThe cookies turn, one ring each way... and every one of them is glued on. Your brain is doing it. Scientists think each brain cell sees just one leaning cookie, through a tiny peephole, so \"closer\" looks like \"sideways\".\n\nDid yours spin? Yes or no?\n\nFollow @curio_pulse_tv for the next one: can your INDEX knuckle dip like your pinky's? 🔔\n\n#opticalillusion #illusion #brain #science #funfacts #reels",
+    "coverTime": 0,
+    "shareToFeed": true,
+    "scheduledVia": "business-suite"
   },
   "kind": {
     "kind": "test",
