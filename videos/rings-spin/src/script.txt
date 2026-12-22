@@ -1,0 +1,31 @@
+# Narration for "Bring Your Phone CLOSER. Does It SPIN?" (rings-spin)
+# Voice: ElevenLabs eleven_v3, Jessica (cgSgspJ2msm6clMCkdW9), stability 0 ("creative"): the channel narrator.
+# One "## <id> gap=<s>" block per take. gap = silence held BEFORE the block. [tags] are v3 directions, not spoken.
+# The gaps are the viewer's test: the phone needs a second to travel (after "closer", twice).
+
+## hook gap=0.08 tighten=0.32 tempo=1.03
+Stare at his nose, and bring your phone closer.
+
+## spins gap=0.36 tempo=1.00
+It SPINS!
+
+## answer gap=0.40 tighten=0.36 tempo=1.05
+Those cookies are glued on. Your BRAIN did that.
+
+## straight gap=0.42 tighten=0.32 tempo=1.03
+Now try straight cookies. Closer...
+
+## nothing gap=0.90 tempo=1.00
+[deadpan] Nothing.
+
+## peep gap=0.32 tighten=0.28 tempo=1.06
+Scientists think each brain cell sees one cookie, through a peephole.
+
+## lean gap=0.20 hold=0.56 tighten=0.60 tempo=1.02
+If it leans, closer looks like... SIDEWAYS!
+
+## monkey gap=0.54 tighten=0.34 tempo=1.04
+Monkey brains fall for it too... fifteen milliseconds late.
+
+## button gap=0.38 tighten=0.34 tempo=1.03
+Now pull your phone away. It spins BACK.
