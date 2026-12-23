@@ -34,8 +34,8 @@ Directed in [`src/script.txt`](src/script.txt), one take per block. The joke tim
 
 | Platform | Link | Release |
 |---|---|---|
-| YouTube Shorts | https://youtube.com/shorts/… | … 11:30 IST |
-| Instagram Reels | https://www.instagram.com/reel/… | … 06:30 or 18:30 IST |
+| YouTube Shorts | https://youtube.com/shorts/bCfTd_FRP2A | 24 Dec 2026, 11:30 IST (scheduled; playlist "Why Does Your Body Do That?") |
+| Instagram Reels | @curio_pulse_tv (link once it is live) | 24 Dec 2026, 18:30 IST (scheduled in Business Suite, Instagram only; cover uploaded) |
 
 **Title:** Do Your Fingers All Point at ONE Spot? 🎯
 
@@ -184,3 +184,7 @@ vendored in `src/web/vendor/` (MIT, licences inside). Recorded one-shots come fr
 `assets/sfx/` (`git sparse-checkout add assets/sfx`; credits in `assets/sfx/CREDITS.md`).
 The narration takes are committed in `src/voice/`, so no API call is needed unless a line of `src/script.txt`
 changes. For a changed line, run `src/build.sh --synth` with `ELEVENLABS_API_KEY` set.
+
+**Rebuild proof (24 Dec 2026):** `src/build.sh` from a clean copy of `src/` and the cached takes rebuilt the MP4 in
+about 4 minutes; `film-diff.py` against the shipped file: 863 of 863 frames identical, sound identical, same size
+(47,668,051 bytes).

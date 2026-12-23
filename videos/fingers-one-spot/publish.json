@@ -35,20 +35,28 @@
   "cover": "cover.jpg",
   "captions": "fingers-one-spot.srt",
   "youtube": {
-    "publishAt": "auto",
+    "publishAt": "2026-12-24T11:30:00+05:30",
     "privacy": "private",
     "categoryId": "27",
     "language": "en",
     "madeForKids": false,
     "syntheticMedia": false,
     "notifySubscribers": true,
-    "playlist": "Why Does Your Body Do That?"
+    "playlist": "Why Does Your Body Do That?",
+    "id": "bCfTd_FRP2A",
+    "url": "https://youtube.com/shorts/bCfTd_FRP2A",
+    "uploaded": "2026-12-23T19:55:24.186Z",
+    "thumbnailSet": true,
+    "captionsSet": true,
+    "playlistSet": true
   },
   "instagram": {
-    "publishAt": "auto",
+    "publishAt": "2026-12-24T18:30:00+05:30",
     "caption": "Curl your fingers in, one by one... they all point at ONE tiny bone by your thumb. 🎯\nNow try pointing one somewhere else. Nope: locked on. Doctors check exactly this.\nSame spot?\nFollow @curio_pulse_tv for the next one: can you cross the NEXT pair of fingers? 🔔\n#science #humanbody #hand #funfacts #reels",
     "coverTime": 4.9,
-    "shareToFeed": true
+    "shareToFeed": true,
+    "scheduledVia": "business-suite",
+    "scheduledNote": "Business Suite, Instagram only (Page unticked), 24 Dec 2026 18:30 IST; cover uploaded; caption read back"
   },
   "kind": {
     "kind": "test",
