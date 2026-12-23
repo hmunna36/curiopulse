@@ -647,8 +647,10 @@
       "title": "Can You Sign Your Name BACKWARDS First Try? 🪞",
       "publishAt": "2026-12-22T06:00:00.000Z",
       "question": "Readable in a mirror?",
-      "status": "queued",
-      "queued": "2026-12-21T20:36:43.240Z"
+      "status": "posted",
+      "queued": "2026-12-21T20:36:43.240Z",
+      "commentId": "UgwCr6kMkVSnY8kq7Yp4AaABAg",
+      "note": "the channel had commented already"
     },
     {
       "videoId": "LB9bKhyUDgw",
@@ -656,8 +658,10 @@
       "title": "Bring Your Phone CLOSER. Does the Wreath SPIN? 🎄",
       "publishAt": "2026-12-22T18:00:00.000Z",
       "question": "Did yours spin? Yes or no? 🎄",
-      "status": "queued",
-      "queued": "2026-12-22T03:40:01.633Z"
+      "status": "posted",
+      "queued": "2026-12-22T03:40:01.633Z",
+      "commentId": "Ugx5SXIzEGdc8fPKbLJ4AaABAg",
+      "note": "the channel had commented already"
     }
   ]
 }

@@ -1,0 +1,26 @@
+# Narration for "Can Your INDEX Knuckle Dip Like Your Pinky's? ✊"
+# Voice: ElevenLabs eleven_v3, Jessica (cgSgspJ2msm6clMCkdW9), stability 0 ("creative"): the channel narrator.
+# One "## <id> gap=<s>" block per take. gap = silence held BEFORE the block; the comedic timing lives there.
+# Hook formula: The Question, as the viewer's test. The answer is a metaphor (bolted), said by 5 s. Nobody says "subscribe".
+# The last line reframes the fail and runs into the first ("Loose fist..."). 55-64 words (the tight arm).
+
+## hook gap=0.06 tighten=0.20 tempo=1.05
+Loose fist, now squeeze. Your pinky knuckle dips.
+
+## try gap=0.11 tighten=0.20 tempo=1.02
+Now your index!
+
+## answer gap=0.22 tighten=0.30 tempo=1.02
+Can't? It's BOLTED to your wrist.
+
+## hinges gap=0.40 tighten=0.30 tempo=1.03
+Squeeze again. Two bones are bolted. Two are on HINGES.
+
+## cup gap=0.36 tighten=0.34 tempo=1.03
+Now cup your hand. The hinges do the folding.
+
+## boxers gap=1.00 tighten=0.42 tempo=1.02
+And the bolted two? Boxers are taught to land on THOSE.
+
+## button gap=0.70 tighten=0.42 tempo=1.00
+So your index isn't lazy. It's LOAD-BEARING.
