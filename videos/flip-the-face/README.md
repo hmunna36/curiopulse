@@ -22,8 +22,8 @@ Directed in [`src/script.txt`](src/script.txt), one take per block. The gap afte
 
 | Platform | Link | Release |
 |---|---|---|
-| YouTube Shorts | (scheduled) | 24 Dec 2026, 23:30 IST |
-| Instagram Reels | (scheduled) | 25 Dec 2026, 18:30 IST |
+| YouTube Shorts | https://youtube.com/shorts/KDGLNos36JU | 24 Dec 2026, 23:30 IST |
+| Instagram Reels | scheduled in Business Suite (Instagram only) | 25 Dec 2026, 18:30 IST |
 
 **Title:** This Face Looks FINE. Now Flip Your Phone 🙃
 **Description, tags, Reels caption, "Next up" comment:** in [`publish.json`](publish.json).
@@ -106,7 +106,8 @@ sheets of the first cuts). The gate: `qa.py` 24 of 24 (one warning: no flash-for
   "right way up" (now OOPS!); FLIP BACK! for whoever turned the phone; two phones instead of one spinning; the whole hat in the desk's window and on the lab's screen; one arm on the phone, not three; the lab
   repainted (42 to 71 % saturation).
 - **Left as it is:** in the wheel the hat is cropped by the hole (its red tip sticks out behind the board); the scream and the stamp "jump out" on purpose; the ticks at the desk are quiet under her words.
-- **Rebuild:** `src/build.sh` in a clean copy, compared with the shipped MP4 by `film-diff.py`: result added after the upload.
+- **Rebuild:** `src/build.sh` in a clean copy: the same timeline and the same mix byte for byte, 12 of 12 raw frames byte-identical; the encoded pictures differ by at most 1.9 of 255 because the
+  shipped film was encoded shot by shot (`src/parts.py`) and the rebuild in one piece.
 
 ## Rebuild
 

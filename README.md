@@ -145,7 +145,7 @@ YouTube [@CurioPulseExplains](https://www.youtube.com/@CurioPulseExplains) · In
 | Bring Your Phone CLOSER. Does the Wreath SPIN? | 29 s | [`videos/rings-spin`](videos/rings-spin) | [22 Dec 2026](https://youtube.com/shorts/LB9bKhyUDgw) |
 | Can Your INDEX Knuckle Dip Like Your Pinky's? | 26 s | [`videos/knuckle-dip`](videos/knuckle-dip) | [23 Dec 2026](https://youtube.com/shorts/-tWH-JkfOmw) |
 | Do Your Fingers All Point at ONE Spot? | 29 s | [`videos/fingers-one-spot`](videos/fingers-one-spot) | [24 Dec 2026](https://youtube.com/shorts/bCfTd_FRP2A) |
-| This Face Looks FINE. Now Flip Your Phone | 30 s | [`videos/flip-the-face`](videos/flip-the-face) | 24 Dec 2026 |
+| This Face Looks FINE. Now Flip Your Phone | 30 s | [`videos/flip-the-face`](videos/flip-the-face) | [24 Dec 2026](https://youtube.com/shorts/KDGLNos36JU) |
 
 Each folder has:
 - the finished MP4;

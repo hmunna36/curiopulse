@@ -1,17 +1,6 @@
 {
   "posts": [
     {
-      "videoId": "lfbe4XMgOHg",
-      "slug": "clasped-thumbs",
-      "title": "Which THUMB Is On Top When You Clasp Your Hands? 🙏",
-      "publishAt": "2026-11-08T06:00:00.000Z",
-      "question": "Left thumb or right? 🙏",
-      "status": "posted",
-      "queued": "2026-11-03T18:48:38.444Z",
-      "commentId": "UgziiIMVKaFKXaVdOhx4AaABAg",
-      "note": "the channel had commented already"
-    },
-    {
       "videoId": "vLCaOs8xvaA",
       "slug": "leg-kick",
       "title": "Why Does Your Leg KICK When You Tap Your Knee? 🦵",
@@ -660,6 +649,15 @@
       "question": "Same spot? 🎯",
       "status": "queued",
       "queued": "2026-12-23T19:55:32.994Z"
+    },
+    {
+      "videoId": "KDGLNos36JU",
+      "slug": "flip-the-face",
+      "title": "This Face Looks FINE. Now Flip Your Phone 🙃",
+      "publishAt": "2026-12-24T18:00:00.000Z",
+      "question": "Did you spot it before you flipped? Yes or no? 🙃",
+      "status": "queued",
+      "queued": "2026-12-23T21:54:09.490Z"
     }
   ]
 }

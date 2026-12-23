@@ -36,20 +36,29 @@
   "cover": "cover.jpg",
   "captions": "flip-the-face.srt",
   "youtube": {
-    "publishAt": "auto",
+    "publishAt": "2026-12-24T23:30:00+05:30",
     "privacy": "private",
     "categoryId": "27",
     "language": "en",
     "madeForKids": false,
     "syntheticMedia": false,
     "notifySubscribers": true,
-    "playlist": "Your Brain Is Weird"
+    "playlist": "Your Brain Is Weird",
+    "id": "KDGLNos36JU",
+    "url": "https://youtube.com/shorts/KDGLNos36JU",
+    "uploaded": "2026-12-23T21:54:00.819Z",
+    "thumbnailSet": true,
+    "captionsSet": true,
+    "playlistSet": true,
+    "thumbnailNote": "the API's thumbnail did not reach Studio's vertical slot (an automatic frame showed); cover.jpg uploaded there by hand"
   },
   "instagram": {
-    "publishAt": "auto",
+    "publishAt": "2026-12-25T18:30:00+05:30",
     "caption": "This face looks fine. 🙃 Now flip your phone.\n\nHis eyes and his mouth are upside down... and your brain said \"fine\". It only really reads faces the right way up. In a lab, people called it just past sideways.\n\nDid you spot it before you flipped? Yes or no?\n\nFollow @curio_pulse_tv for the next one: can you cross the NEXT pair of fingers? 🔔\n\n#opticalillusion #illusion #brain #science #funfacts #reels",
     "coverTime": 0,
-    "shareToFeed": true
+    "shareToFeed": true,
+    "scheduledVia": "business-suite",
+    "scheduledNote": "Business Suite, Instagram only (Page unticked), 25 Dec 2026 18:30 IST; cover uploaded; caption read back; listed under Content > Scheduled"
   },
   "kind": {
     "kind": "test",
