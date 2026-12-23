@@ -144,6 +144,7 @@ YouTube [@CurioPulseExplains](https://www.youtube.com/@CurioPulseExplains) · In
 | Can You Sign Your Name BACKWARDS First Try? | 29 s | [`videos/mirror-signature`](videos/mirror-signature) | [22 Dec 2026](https://youtube.com/shorts/ExGoONo12nU) |
 | Bring Your Phone CLOSER. Does the Wreath SPIN? | 29 s | [`videos/rings-spin`](videos/rings-spin) | [22 Dec 2026](https://youtube.com/shorts/LB9bKhyUDgw) |
 | Can Your INDEX Knuckle Dip Like Your Pinky's? | 26 s | [`videos/knuckle-dip`](videos/knuckle-dip) | [23 Dec 2026](https://youtube.com/shorts/-tWH-JkfOmw) |
+| Do Your Fingers All Point at ONE Spot? | 29 s | [`videos/fingers-one-spot`](videos/fingers-one-spot) | 24 Dec 2026 |
 
 Each folder has:
 - the finished MP4;

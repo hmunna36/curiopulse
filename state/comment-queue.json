@@ -658,8 +658,10 @@
       "title": "Can Your INDEX Knuckle Dip Like Your Pinky's? ✊",
       "publishAt": "2026-12-23T06:00:00.000Z",
       "question": "Did they dip? ✊",
-      "status": "queued",
-      "queued": "2026-12-23T04:15:49.470Z"
+      "status": "posted",
+      "queued": "2026-12-23T04:15:49.470Z",
+      "commentId": "Ugx3jUXJ2QprJyfe_Ah4AaABAg",
+      "note": "the channel had commented already"
     }
   ]
 }
