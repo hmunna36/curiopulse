@@ -189,6 +189,7 @@ function renderFrame(f) {
   if (CINK) cinemaLens(t, shot, post);    // handheld drift, punch-in, dutch tilt and whip pan (then the whip's smear)
   if (post.blur) dirBlur(post.blur[0], post.blur[1]);
   if (post.zblur) zoomBlur(post.zblur, post.zcx, post.zcy);
+  if (post.rotblur && CINK) cinRotBlur(post.rotblur, { x: post.rcx || W / 2, y: post.rcy || H / 2 });   // a picture that turns over fast (radians a frame; flip-the-face, 24 Dec 2026)
   if (post.desat || post.tint) grade(post.desat || 0, post.tint, post.tintA || 0);
   if (post.vhs) vhs(post.vhs, t, 1);
   if (post.glitch) vhs(post.glitch, t, 7);
@@ -260,6 +261,7 @@ async function init() {
     return c;
   });
   window.renderFrame = renderFrame;
+  if (typeof afterInit === 'function') afterInit();   // a Short that needs its own finished frame as a picture (a phone that plays it: flip-the-face, 24 Dec 2026)
   window.READY = true;
 }
 init();

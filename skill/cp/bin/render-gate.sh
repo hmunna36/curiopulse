@@ -33,7 +33,9 @@ while :; do
     PIDS=$(echo "$BUSY" | tr ' ' '\n' | sed 's/^blender://' | tr '\n' ' ')
     c0=$(cpu_total $PIDS); sleep 20; c1=$(cpu_total $PIDS)
     n=$(echo "$PIDS" | wc -w | tr -d ' ')
-    if [ "$(echo "($c1 - $c0 < 0.05) || ($c1 - $c0 < 0.02 * $n)" | bc)" = "1" ]; then
+    # (24 Dec 2026: a match that ENDED during the sample takes its CPU time with it and the sum goes DOWN: -184 s read as "hung" and
+    # opened the gate on a running render. A sum that falls is a render at work, never a hung one.)
+    if [ "$(echo "($c1 - $c0 >= 0) && (($c1 - $c0 < 0.05) || ($c1 - $c0 < 0.02 * $n))" | bc)" = "1" ]; then
       echo "renders: the matches are idle ($(echo "$c1 - $c0" | bc) s of CPU in 20 s across $n; hung?), so nothing is rendering; go. Ignored PIDs: $BUSY"; exit 0
     fi
   fi

@@ -91,6 +91,12 @@ scratchpad, run `src/build.sh` there in the background while the Reel is being s
     "idle (hung?)", names the PIDs and lets the render go. It never stops them: they belong to another session.
     Since 19 Dec 2026 each idle match is allowed its timer ticks (0.02 s of CPU in the 20 s sample): twelve browsers left
     idle for 17 hours ticked 0.07-0.10 s between them and held the gate shut for 15 minutes with nothing rendering.
+  - **24 Dec 2026, a hole in the gate, closed:** when a match ENDED during the 20 s sample, its CPU time left the sum, the difference went
+    negative (-184 s) and read as "hung", so the gate opened on a running render. A falling sum now counts as work.
+  - **Render in pieces: `src/parts.py` (in the template since 24 Dec 2026).** `$PYTHON parts.py ../.work ../<slug>-short.mp4` renders one MP4 per
+    shot in two browsers and joins them without re-encoding (about 240 s for 890 frames); `... <shot,shot>` renders only those shots again and joins
+    (about 40 s for two). Queue it behind the gate: `render-gate.sh 45 && $PYTHON parts.py ...` in the background, log + EXIT marker. Look at what is
+    running BEFORE starting, not in the same call.
   - Print PIDs, not command lines, when you look at what is running (`pgrep -f`, not `pgrep -fl`): a shell that
     was started with a long here-document prints all of it.
   - **While another pipeline holds the gate, smoke-test the shots in Node** (29 Oct 2026, wombat-cubes: History

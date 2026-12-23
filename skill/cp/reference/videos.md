@@ -5236,3 +5236,30 @@ each). The rebuild from the cached takes: 863 of 863 frames and the sound identi
 - **snapRamp on curls:** a small wind-up and an overshoot that settles made the one-by-one curl read as four separate moves; move the
   landing sounds earlier to match (0.17 s in place of 0.3 s).
 
+**flip-the-face** (the 02:00 second-Short routine of 24 Dec 2026, 02:04-03:35 IST, for the same day's 23:30 FACE OR ILLUSION slot; the face queue's first line,
+opening NONE). Tight arm, 57 words -> 29.60 s, 14 bars at 113.5 BPM; hook formula: Contrarian Flip. "This face looks fine! Now flip your phone!" (frame 0: him upside
+down in a brick chimney on Christmas Eve in a Santa suit, beaming; the mark FINE lands on his hat; two seconds to turn the phone, a chimp elf drops in head down and screams, a card
+only a turned phone can read says OOPS!); answer "His eyes and mouth are upside DOWN!" at 4.89 s (the picture turns over, the mark falls off, arrows ring the parts, and they turn round one by one
+until he is handsome); "Say STOP when it gets creepy... Just past sideways... right?" (his head through a peppermint wheel, one unbroken turn at one speed, as in the lab study;
+IN THE LAB STOP: 97°); "Your brain only REALLY reads faces the right way up." (FACE CHECK: the brain as an elf with round glasses ticks a snowman, a gingerbread man, a reindeer; then him: WRONG WAY UP!);
+"Upside down? It just counts. Two eyes, one mouth, FINE!" (the stamp, after 0.3 s of silence); "One lab's CHIMPS fell for it too!" (thumbs up, the screen turns him over, a second of
+staring, the scream); button "Now show someone, and say..." is half a sentence that the hook ends: the chimp holds out a phone that plays this Short, "shhh", and we go into its screen. Sources: Thompson 1980;
+Bartlett and Searcy 1993; Stürzel and Spillmann 2000 (through Lewis 2001); Psalta et al. 2014 (the "whole against parts" explanation is disputed: kept out of the words); Weldon et al. 2013.
+Caption question "Did you spot it before you flipped? Yes or no?". YouTube https://youtube.com/shorts/KDGLNos36JU 24 Dec 23:30 IST (Your Brain Is Weird; the API thumbnail did not reach Studio's vertical slot, cover.jpg uploaded there by hand); Reel 25 Dec 18:30 IST (Business Suite, Instagram only, cover set). One full render and four partial ones in pieces (`src/parts.py`), two fresh viewers, qa.py 24/24; rebuild: timeline, mix and 12 of 12 raw frames byte-identical (the encoded files differ by up to 1.9 of 255: one was
+encoded shot by shot). Voice: 686 characters with 35 short auditions. NOT tested on a person or a
+real phone before release: read the comments ("yes or no") first. Lessons:
+- **World (borrow it): `uf_face.js` + `uf_world.js` + `uf_cast.js`** (the row in engine.md).
+- **The Thatcher effect works on a cartoon if the features have a right way up:** heavy upper lids, a lash line, irises, lips and upper teeth. The first test sheet (six heads, both ways up) took
+  ten minutes and settled the topic before a word was written. Test an illusion on stills first.
+- **An upside-down head without a hat reads as a bald man with a beard** (hair at the bottom): the Santa hat stayed on in every place after a fresh viewer said so.
+- **Give the viewer time to turn the phone:** 1.4 s from "phone!" to the next event was too short on paper; 1.9 s now, with the answer still under 5 s.
+- **Write something only a turned phone can read.** It rewards whoever does the test and makes the others want to; when the picture turns over a second later, everybody can read it.
+- **A uniform changes the joke:** the brain in a police cap flagging a man's face NOT FINE read as racial profiling to a fresh viewer. An elf with glasses and OOPS! says the same thing about
+  the picture and nothing about the man. (WRONG WAY UP! was tried and stood over the caption RIGHT WAY UP: read a sign together with the words under it.)
+- **Show the fix, not only the fault:** in stills he "just looked furious"; arrows round the parts and the parts turning one by one, then half a second of him put right, explain it without a word. The punch word must land while he is still wrong: the first cut had him right on "DOWN!", over the caption UPSIDE DOWN.
+- **Not the same picture for five seconds:** the desk opened on the awful face the viewer had just seen, and the fresh viewer swiped there; three harmless guests in the queue fixed it.
+- **A delayed scream is funnier than a scream on the word:** the chimp stares for a second under "fell for it too!" and screams in the pause.
+- **A phone in the last shot that plays this Short is the loop:** `afterInit()` keeps frame 0 before its grade.
+- **A caption stays about half a second after its last word:** a scene's own big word at the caption's height (SAY STOP! at y 1330) printed over it, and neither gate saw it. Return
+  `noCaptions` from the moment the scene's word comes in, and read the sheet at every place where a scene draws its own text low in the frame.
+- **Changing a block's `tempo` moves its `T.stamp` offsets:** they are seconds after the block's start at the old speed; scale them by old / new.

@@ -2087,3 +2087,49 @@ def boop(dur=0.12, seed=0, f0=430.0, f1=610.0):
     m = int(0.006 * SR)
     y[:m] += 0.5 * filt(white(m, seed), "bandpass", [900, 4200]) * expdecay(m, 0.002)
     return fade(y / (np.abs(y).max() + 1e-9), 0.0008, 0.02)
+
+
+# ================================================================= a chimp, sleigh bells (flip-the-face, 24 Dec 2026)
+def chimp_hoot(dur=0.2, f0=330.0, f1=470.0, seed=0, breathy=0.25):
+    """one "ook" of a chimp's pant-hoot: a round "oo" that jumps up in pitch, with breath on it (mono). For a pause: it is
+    in the speech band. Two or three with rising f0 say pleased, one with f1 < f0 says unsure."""
+    n = int(dur * SR)
+    t = ar(n)
+    u = np.linspace(0, 1, n)
+    f = (f0 + (f1 - f0) * np.sin(np.pi * np.minimum(1, u * 1.25) / 2) ** 1.4) * (1 + 0.012 * np.sin(2 * np.pi * 9 * t))
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    src = sum(np.sin(k * ph + 0.2 * k) / k ** 1.3 for k in range(1, 9))
+    y = filt(src, "bandpass", [260, 760]) + 0.55 * filt(src, "bandpass", [760, 1250]) + 0.12 * filt(src, "bandpass", [2200, 3200])
+    y += breathy * filt(white(n, 5200 + seed), "bandpass", [500, 2600]) * np.abs(y).max() * np.exp(-u * 3)
+    env = np.minimum(1, t / 0.022) * np.minimum(1, (dur - t) / 0.06)
+    return fade(np.tanh(1.6 * y / (np.abs(y).max() + 1e-9)) * env, 0.003, 0.02)
+
+
+def chimp_scream(dur=0.6, seed=0, f0=760.0):
+    """a chimp's panic: a rough scream that breaks upward and shakes, "eee-AAA" (mono). For a pause (speech band)."""
+    n = int(dur * SR)
+    t = ar(n)
+    u = np.linspace(0, 1, n)
+    f = f0 * (0.72 + 0.62 * np.minimum(1, u / 0.16) - 0.22 * u ** 1.5) * (1 + 0.055 * np.sin(2 * np.pi * 14 * t))
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    src = sum(np.sin(k * ph + 0.3 * k) / k for k in range(1, 10)) * (1 + 0.6 * np.sin(ph / 2 + 0.3))
+    y = 0.9 * filt(src, "bandpass", [800, 1500]) + 1.7 * filt(src, "bandpass", [1900, 3200]) + 0.8 * filt(src, "bandpass", [3300, 4600])
+    y += 0.2 * filt(white(n, 5300 + seed), "bandpass", [1500, 6000]) * np.abs(y).max()
+    env = np.minimum(1, t / 0.02) * np.minimum(1, (dur - t) / 0.12) * (0.82 + 0.18 * np.sin(2 * np.pi * 14 * t + 1))
+    return fade(np.tanh(1.5 * y / (np.abs(y).max() + 1e-9)) * env, 0.003, 0.03)
+
+
+def sleigh(dur=0.16, seed=0, lo=5400.0):
+    """one shake of sleigh bells, all of it above `lo`: it can run under words as a beat (stereo)"""
+    n = int(dur * SR)
+    t = ar(n)
+    r = np.random.default_rng(5400 + seed)
+    out = []
+    for ch in range(2):
+        y = np.zeros(n)
+        for _ in range(9):
+            f, d0 = r.uniform(5600, 11500), int(r.uniform(0, 0.022) * SR)
+            y[d0:] += np.sin(2 * np.pi * f * t[: n - d0] + r.uniform(0, 6)) * np.exp(-t[: n - d0] / r.uniform(0.02, 0.05)) * r.uniform(0.5, 1)
+        out.append(filt(y, "highpass", lo))
+    y = np.stack(out)
+    return y / (np.abs(y).max() + 1e-9)
