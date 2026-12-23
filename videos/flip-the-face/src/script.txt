@@ -1,0 +1,28 @@
+# Narration for "This Face Looks FINE. Now Flip Your Phone 🙃" (flip-the-face, 24 Dec 2026)
+# Voice: ElevenLabs eleven_v3, Jessica, stability 0. 57 words (the tight arm: 55-64).
+# hook: the test. The gap before `answer` is the viewer's own flip. The gap before `side` is the turn, while they wait to say STOP.
+# The last line is the start of a sentence that the first line ends: "Now show someone, and say..." -> "This face looks fine!"
+
+## hook gap=0.10 tempo=1.00
+This face looks fine! Now flip your phone!
+
+## answer gap=2.14 tighten=0 tempo=1.00
+His eyes and mouth are upside DOWN!
+
+## stop gap=0.62 tempo=1.00
+[mischievously] Say STOP when it gets creepy...
+
+## side gap=1.42 tighten=0.45 tempo=1.00
+Just past sideways... right?
+
+## why gap=0.36 tempo=1.05
+Your brain only REALLY reads faces the right way up.
+
+## count gap=0.24 tighten=0.45 tempo=1.03
+Upside down? It just counts. Two eyes, one mouth, FINE!
+
+## chimp gap=0.36 tempo=1.00
+One lab's CHIMPS fell for it too!
+
+## button gap=0.62 tighten=0 tempo=1.00
+Now show someone, and say...

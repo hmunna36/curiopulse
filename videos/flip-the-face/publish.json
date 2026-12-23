@@ -1,0 +1,64 @@
+{
+  "slug": "flip-the-face",
+  "file": "flip-the-face-short.mp4",
+  "title": "This Face Looks FINE. Now Flip Your Phone 🙃",
+  "description": "This face looks fine. Now turn your phone upside down.\n\nHis eyes and his mouth are upside down, and most people don't see it until the face is the right way up. Your brain is very good at faces the right way up and surprisingly bad at them upside down: it sees two eyes and one mouth, and lets them pass. When people in a lab watched faces like this turn on a disc, they said it had gone wrong after about 97 degrees, just past sideways. In one study chimps fell for it too (rhesus monkeys: some studies say yes, one says no).\n\nIt is called the Thatcher effect; the psychologist Peter Thompson showed it in 1980. Scientists still argue about which part of face reading breaks.\n\nDid you spot it before you flipped? Yes or no?\n\nSubscribe for a new strange question every day.\n\n#Shorts #Science #OpticalIllusion #Brain #FunFacts",
+  "look": "cine",
+  "length": {
+    "arm": "tight",
+    "min": 25,
+    "max": 30,
+    "slot": "2026-12-24T23:30:00+05:30"
+  },
+  "subscribe": {
+    "arm": "none",
+    "slot": "2026-12-24T23:30:00+05:30"
+  },
+  "pinnedComment": "Next up: fingers crossed? Can you cross the NEXT pair? 🤞 Subscribe so you don't miss it!\nDid you spot it before you flipped? Yes or no? 🙃",
+  "tags": [
+    "optical illusion",
+    "illusion",
+    "thatcher effect",
+    "thatcher illusion",
+    "upside down face",
+    "flip your phone",
+    "phone illusion",
+    "face illusion",
+    "brain trick",
+    "brain test",
+    "eye test",
+    "how the brain works",
+    "face perception",
+    "christmas illusion",
+    "fun science",
+    "curiopulse"
+  ],
+  "cover": "cover.jpg",
+  "captions": "flip-the-face.srt",
+  "youtube": {
+    "publishAt": "auto",
+    "privacy": "private",
+    "categoryId": "27",
+    "language": "en",
+    "madeForKids": false,
+    "syntheticMedia": false,
+    "notifySubscribers": true,
+    "playlist": "Your Brain Is Weird"
+  },
+  "instagram": {
+    "publishAt": "auto",
+    "caption": "This face looks fine. 🙃 Now flip your phone.\n\nHis eyes and his mouth are upside down... and your brain said \"fine\". It only really reads faces the right way up. In a lab, people called it just past sideways.\n\nDid you spot it before you flipped? Yes or no?\n\nFollow @curio_pulse_tv for the next one: can you cross the NEXT pair of fingers? 🔔\n\n#opticalillusion #illusion #brain #science #funfacts #reels",
+    "coverTime": 0,
+    "shareToFeed": true
+  },
+  "kind": {
+    "kind": "test",
+    "sub": "face",
+    "mix": "mix-2026-11",
+    "slot": "2026-12-24T23:30:00+05:30"
+  },
+  "opening": {
+    "arm": "none",
+    "slot": "2026-12-24T23:30:00+05:30"
+  }
+}
