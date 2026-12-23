@@ -131,6 +131,7 @@
 | `mirror-signature`: "Can You Sign Your Name BACKWARDS First Try? 🪞" | 29.3 s (tight arm; no pill; TEST · HAND; opening NONE) | https://youtube.com/shorts/ExGoONo12nU · 22 Dec 2026 11:30 IST | Business Suite, Instagram only, cover set, 22 Dec 2026 21:00 IST |
 | `rings-spin`: "Bring Your Phone CLOSER. Does the Wreath SPIN? 🎄" | 29.2 s (tight arm; no pill; TEST · FACE OR ILLUSION; opening NONE) | https://youtube.com/shorts/LB9bKhyUDgw · 22 Dec 2026 23:30 IST | Business Suite, Instagram only, cover set, 23 Dec 2026 18:30 IST |
 | `knuckle-dip`: "Can Your INDEX Knuckle Dip Like Your Pinky's? ✊" | 25.7 s (tight arm; no pill; TEST · HAND; opening NONE) | https://youtube.com/shorts/-tWH-JkfOmw · 23 Dec 2026 11:30 IST | Business Suite, Instagram only, cover set, 23 Dec 2026 21:00 IST |
+| `fingers-one-spot`: "Do Your Fingers All Point at ONE Spot? 🎯" | 28.8 s (tight arm; no pill; TEST · HAND; opening NONE) | https://youtube.com/shorts/bCfTd_FRP2A · 24 Dec 2026 11:30 IST | Business Suite, Instagram only, cover set, 24 Dec 2026 18:30 IST |
 
 From the first /cp Short on, releases are 23:30 IST (11:30 PM) on YouTube (user correction 2 Oct 2026: brain freeze went out at 11:30 AM by mistake) (Data API) and 18:30 IST on Instagram (scheduled in Business Suite through Chrome, because the user's Facebook account is blocked and no Meta API app can exist). Add a row
 here for every new Short, with its links.
@@ -5210,3 +5211,28 @@ two fresh readers of the caption-free sheet. The rebuild from the cached takes: 
 - **The auto slot picker wants 2 hours' notice** (`yt.mjs`): with the slot closer, put the exact times into publish.json (`youtube.publishAt`, `instagram.publishAt`) and upload
   without `--schedule=auto` (it accepts anything 10 minutes ahead). Only for a time the owner has agreed to.
 - **Two browsers, two halves:** `full.sh` renders the first and second half side by side and joins them without re-encoding: 173 s for 772 frames.
+
+**fingers-one-spot** (the 00:00 routine of 24 Dec 2026, 00:01-01:50 IST, for the same day's 11:30 TEST · HAND slot; the hand Queue's
+first line, promised by knuckle-dip's Next-up). Tight arm, 63 words -> 28.77 s, 14 bars at 116.8 BPM; hook formula: The Direct Address as
+a test. "Curl your fingers in, one by one." (frame 0: his right hand palm-on beside his face in a Christmas market at night, the pinky
+already curling, its gold aim line growing); answer "They all point at ONE tiny bone by your thumb... like it owes them money." at
+3.33 s (four lines meet on a glowing ring; the bone is a little character that hides an empty wallet, a moth flies out, hitstop);
+"Each one folds on its own slanted track." (cyan rails on the palm); "Now try pointing one somewhere else. Nope. Locked on." (he strains;
+brackets lock on); "Doctors check this. One finger pointing off? A break healed twisted. X-rays can miss that." (a raccoon doctor's HAND
+CHECK stall: the tick, then a red line veering off and an X; the film breaks and heals twisted; a plain X-ray says FINE); "Your fingers
+can't." (BUSTED after full silence); button "Other hand? Still owes them money." (the left hand finds the bone in a moustache disguise).
+Sources: Yale Handipedia and e-Hand (the scaphoid aim), Kenhub (no side swing with the knuckle bent), AAFP 2004 and Frontline Hand
+(overlap = a rotated fracture), PMC4527628 (X-rays cannot show the rotation). Caption question "Same spot?". YouTube
+https://youtube.com/shorts/bCfTd_FRP2A 24 Dec 11:30 IST (Why Does Your Body Do That?; the API's thumbnail did not reach Studio's vertical
+slot, so cover.jpg was uploaded there by hand); Reel 24 Dec 18:30 IST (Business Suite, Instagram only, cover set). Two renders (qa.py 24/24
+each). The rebuild from the cached takes: 863 of 863 frames and the sound identical. Voice left after it: 35,424 characters. Lessons:
+- **World (borrow it): `fo_world.js`** (a palm-on hand rig with four aim beams, the bone character, rails, the HAND CHECK stall with a
+  lightbox, a film that breaks and heals twisted).
+- **A red X drawn through the glow layer goes pink on a bright lightbox:** draw a warning mark as paint (solid red, white edge, no glow).
+- **Glow caps:** a beam's glow and a hot spot's halo blew a close-up of the palm to white; cap the width with the scale (`clamp(r * 0.11,
+  4, 11)`) and the halo's radius (230 px).
+- **A window into the body drawn as part of the hand sinks behind the palm in the depth sort:** draw it as its own `actor` after the hand.
+- **Thin cyan rails vanish on light skin at phone size:** give every stroke a dark edge under it (the second swipe check wanted to swipe there).
+- **snapRamp on curls:** a small wind-up and an overshoot that settles made the one-by-one curl read as four separate moves; move the
+  landing sounds earlier to match (0.17 s in place of 0.3 s).
+
