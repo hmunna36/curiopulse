@@ -130,6 +130,7 @@
 | `thumb-pinky-twist`: "Can Your Thumb Touch Your Pinky Without TWISTING? 👍" | 28.5 s (tight arm; no pill; TEST · HAND; opening NONE) | https://youtube.com/shorts/GiVeCkSIP6U · 21 Dec 2026 23:30 IST | Business Suite, Instagram only, cover set, 22 Dec 2026 18:30 IST |
 | `mirror-signature`: "Can You Sign Your Name BACKWARDS First Try? 🪞" | 29.3 s (tight arm; no pill; TEST · HAND; opening NONE) | https://youtube.com/shorts/ExGoONo12nU · 22 Dec 2026 11:30 IST | Business Suite, Instagram only, cover set, 22 Dec 2026 21:00 IST |
 | `rings-spin`: "Bring Your Phone CLOSER. Does the Wreath SPIN? 🎄" | 29.2 s (tight arm; no pill; TEST · FACE OR ILLUSION; opening NONE) | https://youtube.com/shorts/LB9bKhyUDgw · 22 Dec 2026 23:30 IST | Business Suite, Instagram only, cover set, 23 Dec 2026 18:30 IST |
+| `knuckle-dip`: "Can Your INDEX Knuckle Dip Like Your Pinky's? ✊" | 25.7 s (tight arm; no pill; TEST · HAND; opening NONE) | https://youtube.com/shorts/-tWH-JkfOmw · 23 Dec 2026 11:30 IST | Business Suite, Instagram only, cover set, 23 Dec 2026 21:00 IST |
 
 From the first /cp Short on, releases are 23:30 IST (11:30 PM) on YouTube (user correction 2 Oct 2026: brain freeze went out at 11:30 AM by mistake) (Data API) and 18:30 IST on Instagram (scheduled in Business Suite through Chrome, because the user's Facebook account is blocked and no Meta API app can exist). Add a row
 here for every new Short, with its links.
@@ -5181,3 +5182,31 @@ comments ("yes or no") first. Lessons:
   and nothing else. Look at every rotating emblem with that eye.
 - **Knobs on the ends of a cell's arms say virus;** branches that fork say nerve cell. A name tag, once, settles it (BRAIN CELLS).
 - **One test, one unbroken move:** a cut inside the pull-away jumped by a fifth and looked like a stutter; and a punch-in on the leaning wreath in the "glued" shot made it turn.
+
+**knuckle-dip** (23 Dec 2026, made in the owner's own chat after both nightly runs had stopped on a full disk: "It freed up start now", 08:54-09:51 IST,
+for the same day's 11:30 TEST · HAND slot; the hand Queue's first line, promised by rings-spin's Next-up). Tight arm, 54 words -> 25.73 s, 12 bars at 111.9 BPM; hook
+formula: The Direct Address as a test. "Loose fist, now squeeze. Your pinky knuckle dips." (frame 0: his loose fist close to us on an Antarctic floe at sunset, a small
+penguin on every knuckle and a coloured dot under each: orange can sink, blue can't); "Now your index!" (its penguin jumps on it: tok, tok, tok); answer "Can't? It's
+BOLTED to your wrist." at 4.95 s (the hand turns to glass, two hex bolts spin down: CLANK); "Squeeze again. Two bones are bolted. Two are on HINGES." (a level line
+across the four dots; brass door hinges, SQUEAK); "Now cup your hand. The hinges do the folding." (the palm folds into a bowl, a pool party); "And the bolted two? Boxers
+are taught to land on THOSE." (gloves, a bell, a heavy bag that keeps two blue prints); button "So your index isn't lazy. It's LOAD-BEARING." (it carries the other
+three in a hard hat). Sources: the University of Oklahoma's hand page describes this very test; Kenhub (10 and 20 degrees); El-Shennawy et al. 2001; PMC9727113 ("the
+striking digits"). Caption question "Did they dip?". YouTube https://youtube.com/shorts/-tWH-JkfOmw 23 Dec 11:30 IST (Why Does Your Body Do That?; cover also set in Studio's vertical slot); Reel 23 Dec 21:00 IST (Business Suite, Instagram only, cover set). Four renders (qa.py 24/24 each),
+two fresh readers of the caption-free sheet. The rebuild from the cached takes: sound identical, 581 of 772 frames identical, the rest within 0.85/255. Voice: 823 characters billed with the auditions (about 40 short takes, four at a time). Lessons:
+- **World (borrow it): `kd_world.js`** (the row in engine.md).
+- **Mark the thing itself, not what stands on it.** Penguins on the knuckles made the dip funny and hid the knuckles: two readers in a row asked "which knuckle?". A flat
+  sticker on each knuckle, coloured by what it can do, answered it, and the same two colours then carried the story through the bones, the hinges and the prints on the bag.
+- **A fist from the front is short:** finger columns about twice as tall as wide, touching, with the thumb ACROSS the front and its nail toward us. Longer columns read as
+  sausages or toes, and a thumb seen end-on with a shiny tip has an unlucky shape.
+- **Bolts, screws and nails go into a see-through hand, never into skin** ("looks like surgery").
+- **A fist through glass or ice is a thing a child could copy;** a heavy bag says boxing at once and can keep a print.
+- **Close-ups of a hand leave the hiker out** (again): `kdFront({solo: true})`. Then the sun behind the fist floods it: cut the hand out of the glow layer
+  (`gctx` destination-out, the hand drawn into it), or move the sun aside.
+- **A flat marker is a real shape, not `paint`:** as paint, the light drew the edges of the feet behind it through it.
+- **A glass hand needs an outline round ALL of it** (the mask drawn 12 times in a ring, minus itself) and a ground of another colour: blue glass on navy was "a jumble".
+- **A question in the hook costs 1.8 s** ("Can your INDEX?" from this voice): make it a statement and give the challenge its own three-word take. A take that ran on can be cut
+  at the pause: 128 kbit/s MP3 is 16,000 bytes a second, and the alignment is cut to the same characters.
+- **Audition in parallel:** a 20-line script with four `voice.synth` threads tried about 40 takes in four short batches.
+- **The auto slot picker wants 2 hours' notice** (`yt.mjs`): with the slot closer, put the exact times into publish.json (`youtube.publishAt`, `instagram.publishAt`) and upload
+  without `--schedule=auto` (it accepts anything 10 minutes ahead). Only for a time the owner has agreed to.
+- **Two browsers, two halves:** `full.sh` renders the first and second half side by side and joins them without re-encoding: 173 s for 772 frames.
