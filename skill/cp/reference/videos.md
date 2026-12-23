@@ -5212,7 +5212,7 @@ two fresh readers of the caption-free sheet. The rebuild from the cached takes: 
   without `--schedule=auto` (it accepts anything 10 minutes ahead). Only for a time the owner has agreed to.
 - **Two browsers, two halves:** `full.sh` renders the first and second half side by side and joins them without re-encoding: 173 s for 772 frames.
 
-**fingers-one-spot** (the 00:00 routine of 24 Dec 2026, 00:01-01:50 IST, for the same day's 11:30 TEST · HAND slot; the hand Queue's
+**fingers-one-spot** (the 00:00 routine of 24 Dec 2026, 00:01-01:35 IST, for the same day's 11:30 TEST · HAND slot; the hand Queue's
 first line, promised by knuckle-dip's Next-up). Tight arm, 63 words -> 28.77 s, 14 bars at 116.8 BPM; hook formula: The Direct Address as
 a test. "Curl your fingers in, one by one." (frame 0: his right hand palm-on beside his face in a Christmas market at night, the pinky
 already curling, its gold aim line growing); answer "They all point at ONE tiny bone by your thumb... like it owes them money." at
