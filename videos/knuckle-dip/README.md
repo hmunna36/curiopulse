@@ -32,8 +32,8 @@ The hook's take was recorded with a question after it ("Can your INDEX?"); the f
 
 | Platform | Link | Release |
 |---|---|---|
-| YouTube Shorts | YT_LINK | YT_WHEN |
-| Instagram Reels | @curio_pulse_tv (Business Suite; the Facebook Page is paused, not ticked) | IG_WHEN |
+| YouTube Shorts | [youtube.com/shorts/-tWH-JkfOmw](https://youtube.com/shorts/-tWH-JkfOmw) | Wed 23 Dec 2026, 11:30 IST (scheduled; thumbnail = cover.jpg, set again in Studio) |
+| Instagram Reels | @curio_pulse_tv (Business Suite; the Facebook Page is paused, not ticked) | Wed 23 Dec 2026, 21:00 IST (scheduled, cover = cover.jpg) |
 
 **Title:** Can Your INDEX Knuckle Dip Like Your Pinky's? ✊
 
@@ -137,6 +137,8 @@ Four full renders; two fresh readers of the caption-free sheet who never saw the
 | 10 | Packaging | 9 |
 | 11 | The loop | 9 |
 | 12 | The direction record | 8 |
+
+`src/build.sh` rebuilds it from the cached takes: the sound identical, 581 of 772 frames identical, the rest within 0.85 of 255.
 
 Not verified by anyone: nobody has heard the mix or watched it at speed on a phone, and the test was not tried on people first.
 
