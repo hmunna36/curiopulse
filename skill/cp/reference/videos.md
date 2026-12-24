@@ -5263,3 +5263,32 @@ real phone before release: read the comments ("yes or no") first. Lessons:
 - **A caption stays about half a second after its last word:** a scene's own big word at the caption's height (SAY STOP! at y 1330) printed over it, and neither gate saw it. Return
   `noCaptions` from the moment the scene's word comes in, and read the sheet at every place where a scene draws its own text low in the frame.
 - **Changing a block's `tempo` moves its `T.stamp` offsets:** they are seconds after the block's start at the old speed; scale them by old / new.
+
+
+**third-hiker** (the 00:00 routine of 25 Dec 2026, 00:00-01:25 IST, for the 25 Dec 11:30 FACE OR ILLUSION slot, opening NONE; the face queue's first line, "This Picture Is NOT
+Moving" (peripheral drift), was SKIPPED and stays `[ ]` with a note: it needs a check on a real phone, and its kin rings-spin's Reel was weak; the next line was taken). Tight arm,
+64 words -> 28.83 s, 14 bars at 116.5 BPM; hook formula: The Impossible Claim as a test. "Cross your eyes at these two hikers till there are THREE." (frame 0: him already
+cross-eyed and straining under a card with two pictures of himself at a mountain pass; a praying mantis on a twig under the card copies him); answer "The middle one's three-D...
+and he's not on your screen." at 4.24 s (ONLY IN YOUR HEAD; he knocks his temple); "Stuck? Look at your fingertip... he slides right in." (a fingertip comes up in front of his
+face, the two pictures slide together and lock); "Each eye sees its own picture. Your brain glues them... into DEPTH." (a beam from each eye to one picture; in a thought bubble
+the pictures slide together, get glued and open into a window that he steps out of); "Same trick as three-D glasses." (a 3D cinema, a snowball out of the screen into his face);
+"Scientists put tiny ones on a praying mantis... it grabbed thin air!" (a bug lab: tweezers set 3D glasses on the mantis, a fly on a monitor, full silence, SNAP at empty air, a
+cricket); button "Beaten by a bug? Again." runs into the hook. The card is a REAL stereo pair (every layer shifted by its depth), so the test works. Sources: Nityananda et al.
+2016 (Sci Rep 6:18718) + Newcastle University 2016; Wheatstone 1838 + Britannica; free-viewing guides (stereoscopy.com FAQ; Starosta/Wolfe); AAO and Mayo Clinic Health System
+(crossing your eyes is harmless); Chopin, Bavelier and Levi 2019 + AAO (some people can't see depth this way: said in the description). Caption question "How many did you
+see?". YouTube https://youtube.com/shorts/fWeXZ97FMeo 25 Dec 11:30 IST (Your Brain Is Weird; the API thumbnail did not reach Studio's vertical slot, cover.jpg uploaded there by
+hand); Reel 25 Dec 21:00 IST (Business Suite, Instagram only, cover set). Two rounds of stills, three QA rounds on the MP4 (one full render and three partial re-renders with
+`src/parts.py`), qa.py 24/24, every ship-bar item 8 or more; the rebuild from the cached takes matched (sound identical, picture within 0.8/255). NOT tested on a person or a real
+phone before release: whether most viewers fuse the pair at phone size is unknown; read the comments ("How many did you see?") first. Lessons:
+- **World (borrow it): `th_world.js`** (the row in engine.md): a stereo pair built from depth layers, a mantis rig, a 3D cinema, a bug lab, a thought bubble that becomes a window.
+- **A stereo test must be drawn flat on the finished frame** (post.overlay): the camera's handheld drift, blur and grade would break the fusion. For cross-eyed viewing the LEFT
+  panel is the RIGHT eye's view (near things shift by -d/2 in it); things standing on the ground take the disparity of their feet.
+- **A caption chunk must not run across a cut:** qa.py failed "every word is on screen" because "glasses", "tiny" and "ones" were spoken after their chunk's shot had ended. Split
+  CHUNKS at every shot boundary the narration crosses.
+- **`DISPLAY` is keyed by the whole caption line**, not by one word: `{"three-d": ["3D"]}` did nothing when "three-D" sat in a longer line (the caption read THREE-D). Key it by the
+  full line between the slashes and list every display word: `{"as three-d": ["AS", "3D"]}`.
+- **Depth reads when the picture becomes a window:** the "glued into DEPTH" beat looked like a muddle of slides until the picture got a frame, its layers moved at different speeds,
+  and he stepped out of the frame with his shadow on its bottom edge.
+- **A finger held up over the mouth reads "shh":** for "look at your fingertip" the finger comes up on a diagonal with the mouth in view.
+- **The sound effects were the maskers, not the music:** a knock on "and", a whoosh on "glasses" and a snowball under "Same trick" each hid a word; moved after the word, filtered
+  out of the speech band (order-4 low/high-pass), and the four softest words lifted 3-6 dB with `voice_fx`.
