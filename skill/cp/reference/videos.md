@@ -5298,7 +5298,7 @@ phone before release: whether most viewers fuse the pair at phone size is unknow
 
 
 
-**fingers-crossed** (the 02:00 second-Short routine of 25 Dec 2026, 02:04-03:40 IST, for the same day's 23:30 TEST · HAND slot; the hand Queue's first line, from the 16 Dec refill). Tight arm,
+**fingers-crossed** (the 02:00 second-Short routine of 25 Dec 2026, 02:04-03:25 IST, for the same day's 23:30 TEST · HAND slot; the hand Queue's first line, from the 16 Dec refill). Tight arm,
 60 words -> 29.57 s, 14 bars at 113.6 BPM; hook formula: The Direct Address as a test. "Cross your fingers for luck. Now your RING finger over the MIDDLE!" (frame 0: he is a prize INSIDE a claw
 machine, chest-deep in plush toys, fingers crossed under the open claw; every nail is painted and has a face); answer "Stuck? Those two share an ELEVATOR." at 4.68 s (the claw takes the teddy next to him;
 DING: a brass lift round the two fingertips, SHARED); "Try again. Ring goes UP, middle goes DOWN... nope. They ride TOGETHER." (a button pushed inside the lift, a tug of war, STUCK, then lift music and two
