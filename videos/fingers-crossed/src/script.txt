@@ -1,0 +1,23 @@
+# Narration for "Can You Cross Your RING Finger Over the Middle? 🤞"
+# Voice: ElevenLabs eleven_v3, Jessica (cgSgspJ2msm6clMCkdW9), stability 0 ("creative"): the channel narrator.
+# One "## <id> gap=<s>" block per take. gap = silence held BEFORE the block; the comedic timing lives there.
+# Hook formula: The Direct Address, as the viewer's test. The answer is a metaphor (a shared elevator), said by 5 s.
+# Nobody says "subscribe". The last line runs into the first ("...DO it." / "Cross your fingers..."). 55-64 words (tight arm).
+
+## hook gap=0.06 tighten=0.30 tempo=1.04
+Cross your fingers for luck. Now your RING finger over the MIDDLE!
+
+## answer gap=0.72 tighten=0.34 tempo=1.02
+Stuck? Those two share an ELEVATOR.
+
+## ride gap=0.50 tighten=0.40 tempo=1.04
+Try again. Ring goes UP, middle goes DOWN... nope. They ride TOGETHER.
+
+## pointer gap=0.62 tighten=0.34 tempo=1.03
+Your pointer? PRIVATE elevator. So the lucky pair? EASY!
+
+## doctor gap=0.62 tighten=0.45 tempo=1.02
+And doctors really use the lucky cross... to check your FUNNY BONE.
+
+## button gap=1.06 tighten=0.50 tempo=1.00
+So if your doctor says, "fingers crossed"... DO it.
