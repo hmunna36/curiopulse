@@ -17,6 +17,8 @@ of the direction sheet (the skill's `reference/direction.md`), written as it is 
 
 ## Narration (64 words, performed)
 
+**Hook formula** (the skill's `reference/hooks.md`): **The Impossible Claim, as a test the viewer does**: two pictures make THREE hikers, and the third "is not on your screen"; the proof (the answer line) starts at 4.24 s. (Named at close-out; it was not written into the plan while building.)
+
 Directed in [`src/script.txt`](src/script.txt), one take per block. The joke timing sits in the gaps between blocks.
 
 > Cross your eyes at these two hikers till there are THREE.
