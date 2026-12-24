@@ -6,6 +6,8 @@ usage: $PYTHON film-diff.py <a.mp4> <b.mp4>      (about 30 s for a 28 s Short; r
 Compares every frame (decoded yuv420p) and the decoded sound. The small ffmpeg in ~/.cache/cp/bin has no framemd5, psnr or
 rawvideo muxer, so the raw frames come through image2pipe. Exit 0 = the same picture and sound, 1 = something differs.
 A frame that differs by a mean under about 0.3 of 255 cannot be seen (it happens when a still was drawn on another chip path).
+A film joined from shots (parts.py) against one render in one go: every frame differs by about 0.9 (two encodes of the same picture), so "0 frames
+identical" is normal there. Look for frames that stand out from the rest, and run `parts.py <work> <mp4> check`: it names the shot (25 Dec 2026).
 """
 import subprocess, sys
 import numpy as np

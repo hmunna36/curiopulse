@@ -132,6 +132,9 @@
 | `rings-spin`: "Bring Your Phone CLOSER. Does the Wreath SPIN? 🎄" | 29.2 s (tight arm; no pill; TEST · FACE OR ILLUSION; opening NONE) | https://youtube.com/shorts/LB9bKhyUDgw · 22 Dec 2026 23:30 IST | Business Suite, Instagram only, cover set, 23 Dec 2026 18:30 IST |
 | `knuckle-dip`: "Can Your INDEX Knuckle Dip Like Your Pinky's? ✊" | 25.7 s (tight arm; no pill; TEST · HAND; opening NONE) | https://youtube.com/shorts/-tWH-JkfOmw · 23 Dec 2026 11:30 IST | Business Suite, Instagram only, cover set, 23 Dec 2026 21:00 IST |
 | `fingers-one-spot`: "Do Your Fingers All Point at ONE Spot? 🎯" | 28.8 s (tight arm; no pill; TEST · HAND; opening NONE) | https://youtube.com/shorts/bCfTd_FRP2A · 24 Dec 2026 11:30 IST | Business Suite, Instagram only, cover set, 24 Dec 2026 18:30 IST |
+| `flip-the-face`: "This Face Looks FINE. Now Flip Your Phone 🙃" | 29.6 s (tight arm; no pill; TEST · FACE OR ILLUSION) | https://youtube.com/shorts/KDGLNos36JU · 24 Dec 2026 23:30 IST | Business Suite, Instagram only, cover set, 25 Dec 2026 18:30 IST |
+| `third-hiker`: "Can You See the THIRD Hiker? 👀" | 28.8 s (tight arm; no pill; TEST · FACE OR ILLUSION; opening NONE) | https://youtube.com/shorts/fWeXZ97FMeo · 25 Dec 2026 11:30 IST | Business Suite, Instagram only, cover set, 25 Dec 2026 21:00 IST |
+| `fingers-crossed`: "Can You Cross Your RING Finger Over the Middle? 🤞" | 29.6 s (tight arm; no pill; TEST · HAND; opening NONE) | https://youtube.com/shorts/GmMVssrgf84 · 25 Dec 2026 23:30 IST | Business Suite, Instagram only, cover set, 26 Dec 2026 18:30 IST |
 
 From the first /cp Short on, releases are 23:30 IST (11:30 PM) on YouTube (user correction 2 Oct 2026: brain freeze went out at 11:30 AM by mistake) (Data API) and 18:30 IST on Instagram (scheduled in Business Suite through Chrome, because the user's Facebook account is blocked and no Meta API app can exist). Add a row
 here for every new Short, with its links.
@@ -5292,3 +5295,30 @@ phone before release: whether most viewers fuse the pair at phone size is unknow
 - **A finger held up over the mouth reads "shh":** for "look at your fingertip" the finger comes up on a diagonal with the mouth in view.
 - **The sound effects were the maskers, not the music:** a knock on "and", a whoosh on "glasses" and a snowball under "Same trick" each hid a word; moved after the word, filtered
   out of the speech band (order-4 low/high-pass), and the four softest words lifted 3-6 dB with `voice_fx`.
+
+
+
+**fingers-crossed** (the 02:00 second-Short routine of 25 Dec 2026, 02:04-03:40 IST, for the same day's 23:30 TEST · HAND slot; the hand Queue's first line, from the 16 Dec refill). Tight arm,
+60 words -> 29.57 s, 14 bars at 113.6 BPM; hook formula: The Direct Address as a test. "Cross your fingers for luck. Now your RING finger over the MIDDLE!" (frame 0: he is a prize INSIDE a claw
+machine, chest-deep in plush toys, fingers crossed under the open claw; every nail is painted and has a face); answer "Stuck? Those two share an ELEVATOR." at 4.68 s (the claw takes the teddy next to him;
+DING: a brass lift round the two fingertips, SHARED); "Try again. Ring goes UP, middle goes DOWN... nope. They ride TOGETHER." (a button pushed inside the lift, a tug of war, STUCK, then lift music and two
+deadpan faces); "Your pointer? PRIVATE elevator. So the lucky pair? EASY!" (sunglasses, a velvet rope); "And doctors really use the lucky cross... to check your FUNNY BONE." (a raccoon doctor pops out
+of the toys; the arm turns to glass, a tap, BZZT!, the light runs up and the fingers cross by themselves); button "So if your doctor says, fingers crossed... DO it." (he does, and the claw takes HIM, then
+drops him: frame 0). Sources: Earle and Vlastou 1980 (J Hand Surg Am: the lucky cross "is a reliable test of ulnar nerve function"); von Schroeder and Botte 2001; Moore et al. 1987; Häger-Ross and Schieber
+2000. Caption question "Could you cross them?". YouTube https://youtube.com/shorts/GmMVssrgf84 25 Dec 23:30 IST (Why Does Your Body Do That?; the API thumbnail did not reach Studio's vertical slot, cover.jpg uploaded there by hand); Reel 26 Dec 18:30 IST (Business Suite, Instagram only, cover set). Two fresh viewers of the
+caption-free sheet, three rounds, qa.py 24/24 every time; the rebuild from the cached takes: sound and captions identical, the picture the same but for the first half second of one shot (below). NOT tried on people first (nobody has counted how many can cross the ring finger over the middle one):
+read the comments ("Could you cross them?") first. Lessons:
+- **World (borrow it): `fc_hand.js` + `fc_world.js` + `fc_cast.js`** (the row in engine.md).
+- **The lucky sign can read as a raised middle finger.** From the back of the hand the middle finger hides the pointer whenever the X is narrow: in a small icon, in the frames where they cross, and
+  when the pointer's pink nail passed over a pink neon sign. Keep the X wide (lean -0.37 / +0.29), fold the other fingers only after the two have crossed (`fcMakeLucky`), never animate the crossing in a small icon,
+  and look at every transition frame. A fresh viewer found the one that was left.
+- **A colour per finger** (painted nails with faces) lets the words say "ring" and "middle" and the picture follow in any view; the captions use the same colours.
+- **Not the same hand for five seconds** (again): one set (the lift) seen from outside, then from inside with the two of them, is two pictures.
+- **A beat that repeats the opening's framing is a swipe point** ("looks like the opening again", 19.5 s): give the payoff its own background (a winner's rays).
+- **An elbow alone could be a knee:** keep the crossed hand, the arm and the elbow in one frame and let the light run between them.
+- **Sunglasses pushed down a nail are a moustache:** flip them up.
+- **Search with `git show HEAD:<path>` only:** `git grep` across the repo pulled old videos' files one by one for two minutes.
+- **Pick the voice in parallel, then set the gags to its pauses:** 23 short takes in two batches (about 1,380 characters), no retake later.
+- **A partial re-render can ship an old shot.** The arm was redrawn for nerve, bone and zap; the list given to `parts.py` had only the first two, and qa.py, two fresh viewers and I all passed the film: only the
+  rebuild proof (`film-diff.py`: worst frames 728-733) showed that zap still had its old, bigger light. It was harmless and the upload stayed. `parts.py` now draws two stills a shot with the code as it is and compares them with the MP4
+  after every partial render (20 s; `... check` runs it alone) and names every shot that is out of date: on this film "zap 62.1", every other shot 3.3 or less.

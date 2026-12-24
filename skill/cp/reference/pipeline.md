@@ -97,6 +97,9 @@ scratchpad, run `src/build.sh` there in the background while the Reel is being s
     shot in two browsers and joins them without re-encoding (about 240 s for 890 frames); `... <shot,shot>` renders only those shots again and joins
     (about 40 s for two). Queue it behind the gate: `render-gate.sh 45 && $PYTHON parts.py ...` in the background, log + EXIT marker. Look at what is
     running BEFORE starting, not in the same call.
+    **Since 25 Dec 2026 a partial render or a re-mux (`none`) ends with a check** (20 s): two stills a shot drawn with the code as it is now, against the MP4;
+    "OUT OF DATE in the MP4: zap" means that shot was changed and left off the list. Render it again before you ship; `... check` runs the check alone.
+    Compression alone stays under about 3 of 255, the limit is 8 (fingers-crossed shipped one old shot: `videos.md`).
   - Print PIDs, not command lines, when you look at what is running (`pgrep -f`, not `pgrep -fl`): a shell that
     was started with a long here-document prints all of it.
   - **While another pipeline holds the gate, smoke-test the shots in Node** (29 Oct 2026, wombat-cubes: History
