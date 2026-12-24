@@ -31,8 +31,8 @@ Directed in [`src/script.txt`](src/script.txt), one take per block. The joke tim
 
 | Platform | Link | Release |
 |---|---|---|
-| YouTube Shorts | (after upload) | 25 Dec 2026 11:30 IST |
-| Instagram Reels | (scheduled in Business Suite) | 25 Dec 2026 21:00 IST |
+| YouTube Shorts | [fWeXZ97FMeo](https://youtube.com/shorts/fWeXZ97FMeo), private until release, playlist "Your Brain Is Weird", cover set in Studio | 25 Dec 2026 11:30 IST |
+| Instagram Reels | scheduled in Business Suite (Instagram only, cover uploaded) | 25 Dec 2026 21:00 IST |
 
 **Title:** Can You See the THIRD Hiker? 👀
 

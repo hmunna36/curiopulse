@@ -36,20 +36,29 @@
   "cover": "cover.jpg",
   "captions": "third-hiker.srt",
   "youtube": {
-    "publishAt": "auto",
+    "publishAt": "2026-12-25T11:30:00+05:30",
     "privacy": "private",
     "categoryId": "27",
     "language": "en",
     "madeForKids": false,
     "syntheticMedia": false,
     "notifySubscribers": true,
-    "playlist": "Your Brain Is Weird"
+    "playlist": "Your Brain Is Weird",
+    "id": "fWeXZ97FMeo",
+    "url": "https://youtube.com/shorts/fWeXZ97FMeo",
+    "uploaded": "2026-12-24T19:40:46.545Z",
+    "thumbnailSet": true,
+    "captionsSet": true,
+    "playlistSet": true
   },
   "instagram": {
-    "publishAt": "auto",
+    "publishAt": "2026-12-25T21:00:00+05:30",
     "caption": "Cross your eyes at these two hikers till there are THREE. 👀\n\nThe middle one is 3D... and he's not on your screen. Each eye sees its own picture; your brain glues them into depth. Stuck? Look at your fingertip and he slides right in.\n\nScientists put tiny 3D glasses on a praying mantis. It grabbed thin air!\n\nHow many did you see?\n\nFollow @curio_pulse_tv for the next one: can you cross the NEXT pair of fingers? 🔔\n\n#opticalillusion #3d #illusion #brain #science #reels",
     "coverTime": 0,
-    "shareToFeed": true
+    "shareToFeed": true,
+    "scheduledVia": "business-suite",
+    "scheduledAt": "2026-12-25T01:20:00+05:30",
+    "coverSet": true
   },
   "kind": {
     "kind": "test",
