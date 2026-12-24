@@ -147,7 +147,7 @@ YouTube [@CurioPulseExplains](https://www.youtube.com/@CurioPulseExplains) · In
 | Do Your Fingers All Point at ONE Spot? | 29 s | [`videos/fingers-one-spot`](videos/fingers-one-spot) | [24 Dec 2026](https://youtube.com/shorts/bCfTd_FRP2A) |
 | This Face Looks FINE. Now Flip Your Phone | 30 s | [`videos/flip-the-face`](videos/flip-the-face) | [24 Dec 2026](https://youtube.com/shorts/KDGLNos36JU) |
 | Can You See the THIRD Hiker? | 29 s | [`videos/third-hiker`](videos/third-hiker) | [25 Dec 2026](https://youtube.com/shorts/fWeXZ97FMeo) |
-| Can You Cross Your RING Finger Over the Middle? | 30 s | [`videos/fingers-crossed`](videos/fingers-crossed) | 25 Dec 2026 |
+| Can You Cross Your RING Finger Over the Middle? | 30 s | [`videos/fingers-crossed`](videos/fingers-crossed) | [25 Dec 2026](https://youtube.com/shorts/GmMVssrgf84) |
 
 Each folder has:
 - the finished MP4;

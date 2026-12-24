@@ -39,20 +39,31 @@
   "cover": "cover.jpg",
   "captions": "fingers-crossed.srt",
   "youtube": {
-    "publishAt": "auto",
+    "publishAt": "2026-12-25T23:30:00+05:30",
     "privacy": "private",
     "categoryId": "27",
     "language": "en",
     "madeForKids": false,
     "syntheticMedia": false,
     "notifySubscribers": true,
-    "playlist": "Why Does Your Body Do That?"
+    "playlist": "Why Does Your Body Do That?",
+    "id": "GmMVssrgf84",
+    "url": "https://youtube.com/shorts/GmMVssrgf84",
+    "uploaded": "2026-12-24T21:43:02.184Z",
+    "thumbnailSet": true,
+    "captionsSet": true,
+    "playlistSet": true,
+    "studioThumbnail": true
   },
   "instagram": {
-    "publishAt": "auto",
+    "publishAt": "2026-12-26T18:30:00+05:30",
     "caption": "Cross your fingers for luck 🤞 Easy. Now cross your RING finger over the middle one 😳 Stuck? Those two share an elevator 🛗 One has to go up while the other ducks down... and they like to ride together. Your pointer has a private one, so the lucky pair is easy. And doctors really use the lucky cross... to check your funny bone 🦝 Could you cross them? Follow @curio_pulse_tv for the next one: do you twist your hand with your WRIST? 🔔 #science #humanbody #hands #anatomy #funfacts #reels",
     "coverTime": 3.6,
-    "shareToFeed": true
+    "shareToFeed": true,
+    "scheduledVia": "business-suite",
+    "scheduledAt": "2026-12-25T03:18:00+05:30",
+    "coverSet": true,
+    "postTo": "curio_pulse_tv"
   },
   "kind": {
     "kind": "test",

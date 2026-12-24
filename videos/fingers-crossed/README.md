@@ -30,8 +30,8 @@ Directed in [`src/script.txt`](src/script.txt), one take per block. The joke tim
 
 | Platform | Link | Release |
 |---|---|---|
-| YouTube Shorts | (filled in at upload) | Fri 25 Dec 2026, 23:30 IST |
-| Instagram Reels | @curio_pulse_tv (Business Suite; the Facebook Page is paused, not ticked) | (filled in when scheduled) |
+| YouTube Shorts | [GmMVssrgf84](https://youtube.com/shorts/GmMVssrgf84), private until release, playlist "Why Does Your Body Do That?", cover set in Studio | Fri 25 Dec 2026, 23:30 IST |
+| Instagram Reels | @curio_pulse_tv, scheduled in Business Suite (Instagram only, cover uploaded; the Facebook Page is paused, not ticked) | Sat 26 Dec 2026, 18:30 IST |
 
 **Title:** Can You Cross Your RING Finger Over the Middle? 🤞
 
@@ -124,6 +124,11 @@ Four full passes on the picture; two fresh viewers who never saw the script.
 - **Render 4** (the one that shipped): the sign runs out of the card's bottom edge, his forearm always ends under the toys, the fingers in the
   lens are outlined, the label's line ends on the nerve, and the pointer is shown with two neighbours instead of one. My own check before it:
   the pink neon sign hid the pink fingertip as he fell, so it is gone from those shots. qa.py 24/24.
+
+- **Rebuild proof** (from the committed `src/` in a clean folder, 4 min 40 s of rendering): the sound and the captions are identical; the picture
+  matches in every shot but one, up to compression. The exception is the start of "Zap" (24.27-24.8 s): the shipped file carries that shot
+  from the render before the arm was redrawn (it was left off the list of shots to render again), so the light on the wrist is a little bigger there
+  than what `src/` draws now. Same movement, same timing, seen side by side; not worth a second upload.
 
 | # | Item | Score |
 |---|---|---|
