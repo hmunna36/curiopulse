@@ -647,8 +647,10 @@
       "title": "Do Your Fingers All Point at ONE Spot? 🎯",
       "publishAt": "2026-12-24T06:00:00.000Z",
       "question": "Same spot? 🎯",
-      "status": "queued",
-      "queued": "2026-12-23T19:55:32.994Z"
+      "status": "posted",
+      "queued": "2026-12-23T19:55:32.994Z",
+      "commentId": "UgwOjCKwVxfrKDzBX3N4AaABAg",
+      "note": "the channel had commented already"
     },
     {
       "videoId": "KDGLNos36JU",
@@ -656,8 +658,10 @@
       "title": "This Face Looks FINE. Now Flip Your Phone 🙃",
       "publishAt": "2026-12-24T18:00:00.000Z",
       "question": "Did you spot it before you flipped? Yes or no? 🙃",
-      "status": "queued",
-      "queued": "2026-12-23T21:54:09.490Z"
+      "status": "posted",
+      "queued": "2026-12-23T21:54:09.490Z",
+      "commentId": "UgzAXPImNQCeB6vAOh94AaABAg",
+      "note": "the channel had commented already"
     }
   ]
 }

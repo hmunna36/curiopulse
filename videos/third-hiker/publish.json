@@ -1,0 +1,64 @@
+{
+  "slug": "third-hiker",
+  "file": "third-hiker-short.mp4",
+  "title": "Can You See the THIRD Hiker? 👀",
+  "description": "Cross your eyes at these two hikers till there are three.\n\nThe middle one is 3D, and he is not on your screen: he is only in your head. Each eye sees its own picture, and your brain glues the two into one picture with depth. 3D glasses do the same trick: each eye gets its own picture. Stuck? Hold a fingertip between your eyes and the screen, look at the fingertip, and move it slowly until the middle picture snaps together.\n\nScientists at Newcastle University put tiny 3D glasses on praying mantises (stuck on with beeswax) and showed them a film of a bug: the mantises struck at a bug that seemed to float in front of the screen. Charles Wheatstone first showed the two-picture trick in 1838. Some people can't see depth this way at all, and that's fine.\n\nCrossing your eyes on purpose for a few seconds won't make them stay that way. Stop if it feels tiring.\n\nHow many did you see?\n\nSubscribe for a new strange question every day.\n\n#Shorts #Science #OpticalIllusion #3D #Brain",
+  "look": "cine",
+  "length": {
+    "arm": "tight",
+    "min": 25,
+    "max": 30,
+    "slot": "2026-12-25T11:30:00+05:30"
+  },
+  "subscribe": {
+    "arm": "none",
+    "slot": "2026-12-25T11:30:00+05:30"
+  },
+  "pinnedComment": "Next up: fingers crossed? Can you cross the NEXT pair? 🤞 Subscribe so you don't miss it!\nHow many did you see? 👀",
+  "tags": [
+    "3d illusion",
+    "cross your eyes",
+    "cross eyed 3d",
+    "magic eye",
+    "stereogram",
+    "free viewing",
+    "optical illusion",
+    "illusion",
+    "brain trick",
+    "eye test",
+    "depth perception",
+    "3d glasses",
+    "praying mantis",
+    "how the brain works",
+    "fun science",
+    "curiopulse"
+  ],
+  "cover": "cover.jpg",
+  "captions": "third-hiker.srt",
+  "youtube": {
+    "publishAt": "auto",
+    "privacy": "private",
+    "categoryId": "27",
+    "language": "en",
+    "madeForKids": false,
+    "syntheticMedia": false,
+    "notifySubscribers": true,
+    "playlist": "Your Brain Is Weird"
+  },
+  "instagram": {
+    "publishAt": "auto",
+    "caption": "Cross your eyes at these two hikers till there are THREE. 👀\n\nThe middle one is 3D... and he's not on your screen. Each eye sees its own picture; your brain glues them into depth. Stuck? Look at your fingertip and he slides right in.\n\nScientists put tiny 3D glasses on a praying mantis. It grabbed thin air!\n\nHow many did you see?\n\nFollow @curio_pulse_tv for the next one: can you cross the NEXT pair of fingers? 🔔\n\n#opticalillusion #3d #illusion #brain #science #reels",
+    "coverTime": 0,
+    "shareToFeed": true
+  },
+  "kind": {
+    "kind": "test",
+    "sub": "face",
+    "mix": "mix-2026-11",
+    "slot": "2026-12-25T11:30:00+05:30"
+  },
+  "opening": {
+    "arm": "none",
+    "slot": "2026-12-25T11:30:00+05:30"
+  }
+}

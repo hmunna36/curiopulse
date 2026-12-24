@@ -1,0 +1,20 @@
+## hook gap=0.0 tighten=0.4
+Cross your eyes at these two hikers till there are THREE.
+
+## answer gap=0.42 tighten=0.45 hold=0.55@and
+The middle one's three-D... and he's not on your screen.
+
+## finger gap=0.35 tighten=0.4
+Stuck? Look at your fingertip... he slides right in.
+
+## mech gap=0.3 tighten=0.42 tempo=1.04
+Each eye sees its own picture. Your brain glues them... into DEPTH.
+
+## payoff gap=0.35
+Same trick as three-D glasses.
+
+## mantis gap=0.3 tighten=0.55
+Scientists put tiny ones on a praying mantis... it grabbed thin air!
+
+## button gap=0.5 tighten=0.4
+Beaten by a bug? Again.
