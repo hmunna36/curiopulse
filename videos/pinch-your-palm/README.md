@@ -32,8 +32,8 @@ Directed in [`src/script.txt`](src/script.txt), one take per block. The joke tim
 
 | Platform | Link | Release |
 |---|---|---|
-| YouTube Shorts | to come | Sun 27 Dec 2026, 11:30 IST |
-| Instagram Reels | @curio_pulse_tv, to come | Sun 27 Dec 2026, 21:00 IST |
+| YouTube Shorts | [elFEBtTsnXs](https://youtube.com/shorts/elFEBtTsnXs), private until release, playlist "Why Does Your Body Do That?", cover set in Studio | Sun 27 Dec 2026, 11:30 IST |
+| Instagram Reels | @curio_pulse_tv, scheduled in Business Suite (Instagram only, cover uploaded; the Facebook Page is paused, not ticked) | Sun 27 Dec 2026, 21:00 IST |
 
 **Title:** Can You Pinch the Skin on Your PALM? 🤏
 
@@ -133,6 +133,9 @@ finished film's frames and by `qa.py`, not by another fresh viewer.
 the slam and the throw were moved onto their words, the rest are small moves in busy shots; the POOF jumps out on purpose.
 
 ## Rebuild
+
+Proved on 26 Dec 2026 from the pushed sources: the sound is identical and every frame is within 0.9 of 255 of the shipped file (two encodes of the
+same picture; the shipped one was joined from shots).
 
 `src/build.sh` rebuilds the MP4 from scratch in about 10 minutes. It needs python3 (numpy, scipy, soundfile,
 pyloudnorm, pillow, certifi; pedalboard for the studio mix chain, else the classic chain runs), node with

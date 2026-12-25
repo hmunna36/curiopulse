@@ -36,20 +36,29 @@
   "cover": "cover.jpg",
   "captions": "pinch-your-palm.srt",
   "youtube": {
-    "publishAt": "auto",
+    "publishAt": "2026-12-27T11:30:00+05:30",
     "privacy": "private",
     "categoryId": "27",
     "language": "en",
     "madeForKids": false,
     "syntheticMedia": false,
     "notifySubscribers": true,
-    "playlist": "Why Does Your Body Do That?"
+    "playlist": "Why Does Your Body Do That?",
+    "id": "elFEBtTsnXs",
+    "url": "https://youtube.com/shorts/elFEBtTsnXs",
+    "uploaded": "2026-12-25T21:53:28.817Z",
+    "thumbnailSet": true,
+    "captionsSet": true,
+    "playlistSet": true,
+    "coverSetInStudio": true
   },
   "instagram": {
-    "publishAt": "auto",
+    "publishAt": "2026-12-27T21:00:00+05:30",
     "caption": "Pinch the back of your hand. Easy! Now your PALM. 🤏\nCan't? Tiny ropes under the skin tie it down, so the things you grab don't slip.\nThe loose skin on the back is your spare for making a fist. And when a palm gets hurt, it's usually the BACK that swells. 🐭⛺\nCould you pinch it? Yes or no?\nFollow @curio_pulse_tv for the next one: you could drive to space in an hour 🔔\n#science #humanbody #hands #anatomy #funfacts #reels",
     "coverTime": 1.8,
-    "shareToFeed": true
+    "shareToFeed": true,
+    "scheduledVia": "business-suite",
+    "coverSet": true
   },
   "kind": {
     "kind": "test",
