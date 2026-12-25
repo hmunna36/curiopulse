@@ -636,8 +636,10 @@
       "title": "Can You See the THIRD Hiker? 👀",
       "publishAt": "2026-12-25T06:00:00.000Z",
       "question": "How many did you see? 👀",
-      "status": "queued",
-      "queued": "2026-12-24T19:40:55.034Z"
+      "status": "posted",
+      "queued": "2026-12-24T19:40:55.034Z",
+      "commentId": "Ugw0YeiWlIkNRpeAd5V4AaABAg",
+      "note": "the channel had commented already"
     },
     {
       "videoId": "GmMVssrgf84",
@@ -645,8 +647,10 @@
       "title": "Can You Cross Your RING Finger Over the Middle? 🤞",
       "publishAt": "2026-12-25T18:00:00.000Z",
       "question": "Could you cross them? 🤞",
-      "status": "queued",
-      "queued": "2026-12-24T21:43:11.135Z"
+      "status": "posted",
+      "queued": "2026-12-24T21:43:11.135Z",
+      "commentId": "Ugzkb-1nj-9h9hNXxcR4AaABAg",
+      "note": "the channel had commented already"
     },
     {
       "videoId": "kQhPkiOdyIQ",

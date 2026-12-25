@@ -149,6 +149,7 @@ YouTube [@CurioPulseExplains](https://www.youtube.com/@CurioPulseExplains) · In
 | Can You See the THIRD Hiker? | 29 s | [`videos/third-hiker`](videos/third-hiker) | [25 Dec 2026](https://youtube.com/shorts/fWeXZ97FMeo) |
 | Can You Cross Your RING Finger Over the Middle? | 30 s | [`videos/fingers-crossed`](videos/fingers-crossed) | [25 Dec 2026](https://youtube.com/shorts/GmMVssrgf84) |
 | Can You Flip Your Hand WITHOUT Moving Your Arm? | 29 s | [`videos/flip-your-hand`](videos/flip-your-hand) | [26 Dec 2026](https://youtube.com/shorts/kQhPkiOdyIQ) |
+| Can You Show Your Bottom Teeth on ONE Side? | 25 s | [`videos/one-side-teeth`](videos/one-side-teeth) | 26 Dec 2026 |
 
 Each folder has:
 - the finished MP4;
