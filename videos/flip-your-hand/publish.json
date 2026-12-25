@@ -36,20 +36,28 @@
   "cover": "cover.jpg",
   "captions": "flip-your-hand.srt",
   "youtube": {
-    "publishAt": "auto",
+    "publishAt": "2026-12-26T11:30:00+05:30",
     "privacy": "private",
     "categoryId": "27",
     "language": "en",
     "madeForKids": false,
     "syntheticMedia": false,
     "notifySubscribers": true,
-    "playlist": "Why Does Your Body Do That?"
+    "playlist": "Why Does Your Body Do That?",
+    "id": "kQhPkiOdyIQ",
+    "url": "https://youtube.com/shorts/kQhPkiOdyIQ",
+    "uploaded": "2026-12-25T05:21:40.366Z",
+    "thumbnailSet": true,
+    "captionsSet": true,
+    "playlistSet": true
   },
   "instagram": {
-    "publishAt": "auto",
+    "publishAt": "2026-12-26T21:00:00+05:30",
     "caption": "Flip your hand over... without moving your ARM. 🥚\nCan't? Your wrist can't turn your hand over. Two bones in your forearm have to cross their legs to do it.\nRaptors' arm bones couldn't. So against a round doorknob, all they could (probably) do was clap. 👏🦖\nDid your arm move? Yes or no?\nFollow @curio_pulse_tv for the next one: can you pinch the skin of your palm? 🔔\n#science #humanbody #dinosaurs #raptor #funfacts #reels",
     "coverTime": 2.6,
-    "shareToFeed": true
+    "shareToFeed": true,
+    "scheduledVia": "business-suite",
+    "coverSet": true
   },
   "kind": {
     "kind": "test",

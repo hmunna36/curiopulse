@@ -31,8 +31,8 @@ Directed in [`src/script.txt`](src/script.txt), one take per block. The joke tim
 
 | Platform | Link | Release |
 |---|---|---|
-| YouTube Shorts | YTLINK | YTTIME |
-| Instagram Reels | @curio_pulse_tv, IGSTATE | IGTIME |
+| YouTube Shorts | [kQhPkiOdyIQ](https://youtube.com/shorts/kQhPkiOdyIQ), private until release, playlist "Why Does Your Body Do That?" | Sat 26 Dec 2026, 11:30 IST |
+| Instagram Reels | @curio_pulse_tv, scheduled in Business Suite (Instagram only, cover uploaded; the Facebook Page is paused, not ticked) | Sat 26 Dec 2026, 21:00 IST |
 
 **Title:** Can You Flip Your Hand WITHOUT Moving Your Arm? 🦖
 

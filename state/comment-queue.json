@@ -1,17 +1,6 @@
 {
   "posts": [
     {
-      "videoId": "bypzNQNaQK0",
-      "slug": "word-weird",
-      "title": "Why Does a Word Go WEIRD When You Repeat It? 🥄",
-      "publishAt": "2026-11-09T18:00:00.000Z",
-      "question": "Did the word go weird? Yes or no? 🥄",
-      "status": "posted",
-      "queued": "2026-11-04T21:26:36.199Z",
-      "commentId": "UgzFqQaHmERuWWpdRPB4AaABAg",
-      "note": "the channel had commented already"
-    },
-    {
       "videoId": "sEr9s0tAphI",
       "slug": "finger-w",
       "title": "Can You Make a W With Your FINGERS? 🖐️",
@@ -658,6 +647,15 @@
       "question": "Could you cross them? 🤞",
       "status": "queued",
       "queued": "2026-12-24T21:43:11.135Z"
+    },
+    {
+      "videoId": "kQhPkiOdyIQ",
+      "slug": "flip-your-hand",
+      "title": "Can You Flip Your Hand WITHOUT Moving Your Arm? 🦖",
+      "publishAt": "2026-12-26T06:00:00.000Z",
+      "question": "Did your arm move? Yes or no? 🦖",
+      "status": "queued",
+      "queued": "2026-12-25T05:21:52.446Z"
     }
   ]
 }
