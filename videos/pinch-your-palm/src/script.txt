@@ -1,0 +1,24 @@
+# Narration for "Can You Pinch the Skin on Your PALM?"
+# Voice: ElevenLabs eleven_v3, Jessica (cgSgspJ2msm6clMCkdW9), stability 0 ("creative"): the channel narrator.
+# One "## <id> gap=<s>" block per take. gap = silence held BEFORE the block; the comedic timing lives there, not in the
+# take. tighten=<s> caps the take's own pauses; hold=<s>@<word> opens the pause before that word. Rules:
+# reference/narration.md and reference/story.md. `answer` must start by 5.0 s; nobody says "subscribe"; the last block
+# is half a sentence that the first line finishes when the Short loops ("...ever needs a TENT... Pinch the back of your hand.").
+
+## hook gap=0.08 tighten=0.36 tempo=1.05
+Pinch the back of your hand. Easy! Now your PALM!
+
+## answer gap=0.80 tighten=0.30 tempo=1.04
+Can't? Tiny ropes are holding it DOWN!
+
+## fist gap=0.34 tighten=0.32 tempo=1.06
+Now make a fist, and pinch the back again. GONE! That's spare skin... for FISTS.
+
+## cliff gap=0.30 tighten=0.34 tempo=1.05
+But a loose PALM? That's hanging off a cliff in baggy MITTENS!
+
+## swell gap=0.95 tighten=0.34 hold=0.76@the tempo=1.04
+And if a palm gets hurt? Guess which side swells. The BACK, usually!
+
+## button gap=0.62 tighten=0.42 tempo=1.03
+So if a tiny camper ever needs a TENT...

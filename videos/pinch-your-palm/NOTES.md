@@ -1,0 +1,42 @@
+# Can You Pinch the Skin on Your PALM?: direction record
+
+How this Short meets the direction sheet (the skill's `reference/direction.md`).
+
+**Spine (one sentence: you think X, but Y, because Z):** you think you can pinch up any skin on your hand, but your palm won't let you, because lots of tiny ropes tie it down so that what you hold can't slip.
+**The button line, written first:** "So if a tiny camper ever needs a TENT..." (the hook finishes it: "Pinch the back of your hand.").
+**The running device and its three beats:** a very tiny camper looking for a place to sleep on his hand. Set up: the pinched-up back of the hand is its tent (frame 0) and the palm gives it none (3.4 s); escalate: a fist pulls the ground from under it, then its picnic, and then throws it off the hand (8.3, 11.5, 12.8 s); reverse: the hurt hand swells into the best bed it ever had (23.4 s), and that goes flat too.
+
+## A. Story
+1. Spine and last line first: both written before the script; the spine has one "because".
+2. Every beat changes the situation: tent up; no tent on the palm; the ropes seen; the loose skin gone in a fist; what a loose palm would do (the fall); the hurt hand swells on the other side; the bed goes flat; the fingers come back.
+3. The hook is a picture (frame 0, the result by 3 s, strongest word last): frame 0 is his gloved fingers holding the skin of his other hand up like a tent, his face close above (head about 460 px), the camper under its guy ropes. The palm refuses at 3.38 s, a third of a second after the word PALM, which ends the line (the easy half of the test has to come first).
+4. The flash-forward (when, how long, which later moment, window or full frame): no planned window (earlier tries at one could not be read in half a second). What is shown early instead is red and white striped cloth: the flap in the palm at 5.1 s, the parachute at 13.6 s, and the camper's own small tent, which the wind takes at 26.4 s.
+5. The running device (set up, escalate, reverse; back as on frame 0 for the loop): above; at the loop the camper stands where it stood on frame 0 and the tent goes up again.
+6. The twist is held (the longest shot and where it sits): the question BACK? / PALM? is the longest shot after the hook (2.26 s, 20.97-23.23 s), with 0.4 s of near silence before the hand blows up.
+7. Facts (two independent sources per claim; myths marked): the table in README.md. "Tiny ropes" are the palm's vertical fibres; "usually" stands for "predominantly"; the mitten is marked as a picture of a loose palm, not as anatomy.
+
+## B. Comedy and acting
+8. Each punchline's setup, beat and picture: DOWN (the ropes tighten from 5.7 s, the skin slams back on the word at 6.46 s, a hitstop, the music out until 7.6 s); GONE (two failed pinches, music out, the camper drums on the tight skin at 10.07-10.70 s); MITTENS (the hands slide on the word, two pops at 18.54 s, 0.5 s of hang time without music, the whistle at 19.09 s); the BACK (silence from 22.96 s, POOF at 23.36 s, the word at 23.80 s).
+9. The reaction in every shot (and the second character's own beat): his grin goes wavy, then gritted; he gapes at his own fist; he looks at us before he falls. The camper pulls with him, hangs on a rope, naps, drums, fights for its picnic, parachutes, bounces, loses its tent, wishes.
+10. Never cruel: the fall ends in a bush, the hurt is a plaster on a palm said plainly, and the joke there is the camper's new bed.
+
+## C. Picture
+11. Rhythm (number of shots, average, longest; the sizes in order; the two extreme close-ups): 21 shots, average 1.40 s, longest 2.30 s. C, C (closer), X, M (the palm from its side), C, M (his other side), C (from above), M (from below), C (the picnic), W, M, W (the gorge), M, W, C (his face on the right), M (the hand from its edge), M, C, C, X, C. Extreme close-ups: the pull at the palm (4.27 s) and the camper's wish (27.07 s).
+12. The camera move of every shot and its reason: a slow push while he pinches; in on the palm as it refuses; closer under the pinch when the ropes tighten; a whip to his other side for the second test; up with the camper when it is thrown; a pull back that shows how deep the gorge is; closer as his hands slide; a whip into the bush; a slow push on the question; closer on the bed; a push on the camper as it wishes.
+13. Colour stays vivid (the place's saturation and brightness, any mood measured): HSV saturation / brightness of finished frames (0-100): the camp 59-66 / 73-80, the gorge 62-70 / 77-82, the closest shots of bare skin 55-58 / 72-80 (skin is paler than cloth and sky). The two `shade` moments take 4 to 7 points of brightness and no colour.
+14. Words on screen (the longest caption chunk or label; the biggest number): four words in a line ("Pinch the back / of your hand."); labels BACK? and PALM?, then BACK with a tick; no number anywhere.
+15. The silent test (what the caption-free sheet says, in three lines; what was fixed): the first fresh viewer read back all three tests and the point ("palm skin is tied down so your grip does not slide; the skin on the back is loose so the hand can close"), and found what had to go: the tent had a dark door in the skin (a cut, or worse), the ropes were in a place nobody could name, the swelling was raw meat, his arm grew out of a bush. The second read it all back, the swelling included, and sent back the 11-13 s beat, a swelling that sat on the hand like a loaf, and an ending without a reason. The third told the whole story back and called the swelling, the arm and the ending fixed; what it still sent back is in the film now: the hand's own thumb is out of the close-up at the palm (it read as something else there), the picnic starts to slide on the first word of its line (11.1 s), the tick stands on the word BACK, the camper loses a real little tent instead of a striped cloth nobody could name, and its wish sits beside its head, clear of his mouth. Nobody fresh has seen that last pass: I checked it on the finished film's own frames.
+
+## D. Sound
+16. No wallpaper (the dead stops and their times; the motifs; the silence and the biggest hit): music out at 0.85-1.61 (the camper says hello), 3.34-5.18, 6.43-7.59 (DOWN), 8.31-8.61, 9.76-11.11 (GONE), 15.18-15.70, 17.91-19.93 (the fall), 22.32-26.12 (the question, the POOF, the bed) and 28.17-29.09 s. His motif a marimba hook, the camper's three music-box notes. The biggest hit is the POOF (-12 dB) after 0.4 s at -56 dB.
+17. Voice over the bed, loudness, peak (qa.py's numbers): content words sit 23.0 dB over the bed on average, the lowest 10.1 dB; -14.0 LUFS; -1.9 dBTP after AAC; whisper reads back every word but "But", an "a" and "a tent" ("attent").
+
+## E. The loop and the package
+18. The loop (the button's last words into the hook's first; last frame next to frame 0): "...ever needs a TENT..." + "Pinch the back of your hand. Easy!": how to make it one. The last frame and frame 0 are the same picture from the same function (`ppHook`, run at negative time).
+19. Title and cover words stand alone: the title is the test; the cover shows the skin pulled up like a tent and says NOW TRY YOUR PALM!
+
+## F. Before calling it finished
+20. The swipe check, twice (the second marked each time, and what changed): first on paper: 5 to 7 s, if the ropes became a lesson (so the palm is opened with a tent flap, his fingers still pulling on it). Second, a fresh viewer on the sheet: 11.3 s, "the mouse is just standing on the hand, I already saw the fist throw it off": the first throw became a drum solo, and the wait before the second became a picnic that slides away with the skin. A second fresh viewer had still marked 12.5 s when that beat was the camper doing the splits (nobody could name the purple strip under it), and the third 11.4 s, where the picnic sat still for half a line: it now slides from the first word.
+21. The ship bar, scored honestly (the lowest item and its evidence): lowest item 8: retention (the point after 7 s is told by one stage, his hand, seen from two sides) and the flash-forward (rule 4), which is only striped cloth that comes back; every other item 8.5 or 9. The table is in README.md.
+
+**Not verified by anyone:** nobody has heard the mix; nobody has watched it at speed on a phone; the test was not tried on people first (anatomy books call palm skin anchored and the back of the hand loose; how many people can still catch a fold near a crease is not known).
