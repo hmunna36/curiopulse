@@ -136,6 +136,7 @@
 | `third-hiker`: "Can You See the THIRD Hiker? 👀" | 28.8 s (tight arm; no pill; TEST · FACE OR ILLUSION; opening NONE) | https://youtube.com/shorts/fWeXZ97FMeo · 25 Dec 2026 11:30 IST | Business Suite, Instagram only, cover set, 25 Dec 2026 21:00 IST |
 | `fingers-crossed`: "Can You Cross Your RING Finger Over the Middle? 🤞" | 29.6 s (tight arm; no pill; TEST · HAND; opening NONE) | https://youtube.com/shorts/GmMVssrgf84 · 25 Dec 2026 23:30 IST | Business Suite, Instagram only, cover set, 26 Dec 2026 18:30 IST |
 | `flip-your-hand`: "Can You Flip Your Hand WITHOUT Moving Your Arm? 🦖" | 28.6 s (tight arm; no pill; TEST · HAND; opening NONE) | https://youtube.com/shorts/kQhPkiOdyIQ · 26 Dec 2026 11:30 IST | Business Suite, Instagram only, cover set, 26 Dec 2026 21:00 IST |
+| `one-side-teeth`: "Can You Show Your Bottom Teeth on ONE Side? 😬" | 25.5 s (tight arm; no pill; TEST · FACE OR ILLUSION; opening NONE) | https://youtube.com/shorts/YsgH_z3p9Jk · 26 Dec 2026 23:30 IST | Business Suite, Instagram only, cover set, 27 Dec 2026 18:30 IST |
 
 From the first /cp Short on, releases are 23:30 IST (11:30 PM) on YouTube (user correction 2 Oct 2026: brain freeze went out at 11:30 AM by mistake) (Data API) and 18:30 IST on Instagram (scheduled in Business Suite through Chrome, because the user's Facebook account is blocked and no Meta API app can exist). Add a row
 here for every new Short, with its links.
@@ -5349,3 +5350,32 @@ two fresh viewers of the caption-free sheet, qa.py 24/24. NOT tried on people fi
 - **A hitstop freezes a word that is still popping in at the size it has:** start the pop 0.07 s before the impact so it is full size on the frozen frame.
 - **Measure the outdoor shots' colour too:** df_world.js's pale sky and big white sun read 53 % saturation against 61-70 % indoors; a deeper sky and a small warm sun gave 60-66 %.
 - **A jam jar is the wrong prop for this twist:** a lid is mostly turned by the wrist tipping sideways; a doorknob and a screwdriver are turned by the forearm.
+
+**one-side-teeth** (the 00:00 routine of 26 Dec 2026, 00:00 IST; built and scheduled on both platforms by 01:32, for the same day's 23:30 TEST · FACE OR ILLUSION slot; the face and
+illusion queue's first line that an unattended run could take: the five above it wait on the owner's phone checks (moving rings, blue-sky
+sparks), a person's check of a 6 s stare (snow), a truly shaded 3D head (hollow mask), or a rethink so the test stays on screen (colour at
+the edge of your eye)). Tight arm, 61 words -> 25.47 s, 12 bars at 113.1 BPM; hook formula: The Question as the test, "Can you show your
+bottom teeth... on just the LEFT side?" (frame 0: his face close, the left half of his lower lip already down; the right half slides after it
+by 1.66 s); answer "Both sides? Your two lip pullers hold HANDS in the middle." at 4.66 s (his chin turns to glass: two little red pullers
+clasp hands, hitstop on HANDS, then one drags the other); "Now pull harder... and touch your neck." (cords pop, his hand goes to them, the
+fly tightrope-walks one); "They pull your lip... all the way from your CHEST" (a glass window from his jaw to his chest, the camera riding a
+glow down the sheet); "It's a leftover of the muscle a horse twitches... to flick off flies." (the horse dentist Dr. Neigh has the same sheet
+in his own glass neck; the fly lands on the boy, he screws his eyes shut, and only his lip drops on the biggest hit); button "Now try it...
+without your NECK." New files: ot_face.js (the hiker's close-up head from flip-the-face's uf_face.js with a lower lip that drops one side at a
+time, `otDAt`, over a row of bottom teeth; neck cords as raised ridges; the chin and the neck as glass windows), ot_world.js (the dentist's
+office, the horse with a glass neck, the fly). Caption question "One side or both?". YouTube https://youtube.com/shorts/YsgH_z3p9Jk 26 Dec 23:30 IST (Why Does Your Body Do That?;
+cover set in Studio); Reel 27 Dec 2026 18:30 IST (Business Suite, Instagram only, cover uploaded). QA: round 0 on the stills, round 1
+the full render (reframes), round 2 a three-shot partial render plus the remix; qa.py 24/24; rebuild proved by film-diff. NOT tried on
+people first. Lessons:
+- **Plan the framing of every cut in a table before the stills, when the shots share one camera helper** (`otCamHead(x, y, zoom)` here): the
+  first full render had three pairs of cuts in a row at the same framing (both/hands, sheet/chest, flick/button). A three-shot partial render
+  (50 s) fixed it: the whole face instead of the mouth, a window shot that opens tight on the windpipe and pulls back, the button from his
+  other side.
+- **"Full silence before the payoff" means nothing at all for a beat**: a creak of tensing and a faint drumroll ran right up to the hit. They
+  now end 0.16 s before it (effects -60 dB, music -94 dB in the hold).
+- **Science: the platysma only helps pull the lower lip down** (Wikipedia, "Platysma muscle": "only a minor role"); the main pullers sit in
+  the chin, so the description says "helps". Gray's 1918 is readable through `webread` on `bartleby.com/107/108.html` (the Wayback copy of
+  "4d. The Muscles of the Mouth"): the two lower-lip depressors blend "with those of [their] fellow of the opposite side".
+- **A neck x-ray drawn as two red sheets read as a red scarf** on the silent test; a framed glass window with a rim, glints and the windpipe
+  reads as "inside his neck".
+- The compact ffmpeg has no `select` filter: take the last frame with `-sseof -0.04`.
