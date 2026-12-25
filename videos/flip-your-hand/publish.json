@@ -1,0 +1,64 @@
+{
+  "slug": "flip-your-hand",
+  "file": "flip-your-hand-short.mp4",
+  "title": "Can You Flip Your Hand WITHOUT Moving Your Arm? 🦖",
+  "description": "Hold one arm out, palm down, and flip your hand over... without moving your arm. You can't, and neither can anyone else: your wrist bends and tilts, but it can't turn your hand over. The turn happens in your forearm, where one bone swings across the other, like legs crossing. Hold the outside of your elbow while you do it and you can feel the top of that bone spinning like a wheel. It's the same twist that turns a round doorknob. Raptors didn't have it: their two forearm bones couldn't turn on each other, so their palms always faced each other. Scientists have never tested one on a door, but a round knob would probably have beaten it. Did your arm move?\n\nSubscribe for a new strange question every day.\n\n#Shorts #Science #Raptor #Dinosaurs #HumanBody #FunFacts",
+  "look": "cine",
+  "length": {
+    "arm": "tight",
+    "min": 25,
+    "max": 30,
+    "slot": "2026-12-26T11:30:00+05:30"
+  },
+  "subscribe": {
+    "arm": "none",
+    "slot": "2026-12-26T11:30:00+05:30"
+  },
+  "pinnedComment": "Next up: can you pinch the skin of your palm? 🤏 Subscribe so you don't miss it!\nDid your arm move? Yes or no? 🦖",
+  "tags": [
+    "flip your hand test",
+    "body test",
+    "can you do this",
+    "forearm bones",
+    "radius and ulna",
+    "how your hand turns",
+    "wrist",
+    "elbow",
+    "velociraptor",
+    "raptor",
+    "dinosaur facts",
+    "deinonychus",
+    "doorknob",
+    "human body facts",
+    "science shorts",
+    "curiopulse"
+  ],
+  "cover": "cover.jpg",
+  "captions": "flip-your-hand.srt",
+  "youtube": {
+    "publishAt": "auto",
+    "privacy": "private",
+    "categoryId": "27",
+    "language": "en",
+    "madeForKids": false,
+    "syntheticMedia": false,
+    "notifySubscribers": true,
+    "playlist": "Why Does Your Body Do That?"
+  },
+  "instagram": {
+    "publishAt": "auto",
+    "caption": "Flip your hand over... without moving your ARM. 🥚\nCan't? Your wrist can't turn your hand over. Two bones in your forearm have to cross their legs to do it.\nRaptors' arm bones couldn't. So against a round doorknob, all they could (probably) do was clap. 👏🦖\nDid your arm move? Yes or no?\nFollow @curio_pulse_tv for the next one: can you pinch the skin of your palm? 🔔\n#science #humanbody #dinosaurs #raptor #funfacts #reels",
+    "coverTime": 2.6,
+    "shareToFeed": true
+  },
+  "kind": {
+    "kind": "test",
+    "sub": "hand",
+    "mix": "mix-2026-11",
+    "slot": "2026-12-26T11:30:00+05:30"
+  },
+  "opening": {
+    "arm": "none",
+    "slot": "2026-12-26T11:30:00+05:30"
+  }
+}

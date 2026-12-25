@@ -148,6 +148,7 @@ YouTube [@CurioPulseExplains](https://www.youtube.com/@CurioPulseExplains) · In
 | This Face Looks FINE. Now Flip Your Phone | 30 s | [`videos/flip-the-face`](videos/flip-the-face) | [24 Dec 2026](https://youtube.com/shorts/KDGLNos36JU) |
 | Can You See the THIRD Hiker? | 29 s | [`videos/third-hiker`](videos/third-hiker) | [25 Dec 2026](https://youtube.com/shorts/fWeXZ97FMeo) |
 | Can You Cross Your RING Finger Over the Middle? | 30 s | [`videos/fingers-crossed`](videos/fingers-crossed) | [25 Dec 2026](https://youtube.com/shorts/GmMVssrgf84) |
+| Can You Flip Your Hand WITHOUT Moving Your Arm? | 29 s | [`videos/flip-your-hand`](videos/flip-your-hand) | 26 Dec 2026 |
 
 Each folder has:
 - the finished MP4;
