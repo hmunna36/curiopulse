@@ -32,8 +32,8 @@ Directed in [`src/script.txt`](src/script.txt), one take per block. The joke tim
 
 | Platform | Link | Release |
 |---|---|---|
-| YouTube Shorts | (filled in after the upload) | |
-| Instagram Reels | @curio_pulse_tv (Instagram only; the Facebook Page is paused) | |
+| YouTube Shorts | [YsgH_z3p9Jk](https://youtube.com/shorts/YsgH_z3p9Jk), private until release, playlist "Why Does Your Body Do That?", cover set in Studio | Sat 26 Dec 2026, 23:30 IST |
+| Instagram Reels | @curio_pulse_tv, scheduled in Business Suite (Instagram only, cover uploaded; the Facebook Page is paused, not ticked) | Sun 27 Dec 2026, 18:30 IST |
 
 **Title:** Can You Show Your Bottom Teeth on ONE Side? 😬
 

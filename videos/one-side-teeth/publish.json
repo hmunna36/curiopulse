@@ -34,20 +34,29 @@
   "cover": "cover.jpg",
   "captions": "one-side-teeth.srt",
   "youtube": {
-    "publishAt": "auto",
+    "publishAt": "2026-12-26T23:30:00+05:30",
     "privacy": "private",
     "categoryId": "27",
     "language": "en",
     "madeForKids": false,
     "syntheticMedia": false,
     "notifySubscribers": true,
-    "playlist": "Why Does Your Body Do That?"
+    "playlist": "Why Does Your Body Do That?",
+    "id": "YsgH_z3p9Jk",
+    "url": "https://youtube.com/shorts/YsgH_z3p9Jk",
+    "uploaded": "2026-12-25T19:53:27.197Z",
+    "thumbnailSet": true,
+    "captionsSet": true,
+    "playlistSet": true,
+    "coverSetInStudio": true
   },
   "instagram": {
-    "publishAt": "auto",
+    "publishAt": "2026-12-27T18:30:00+05:30",
     "caption": "Show your bottom teeth... on just the LEFT side. 😬\nBoth sides came down? Your two lip pullers hold hands in the middle. 🤝\nNow pull harder and touch your neck: those cords pull your lip all the way from your CHEST.\nThey're a leftover of the muscle a horse twitches to flick off flies. 🐴🪰\nNow try it without your neck.\nOne side or both?\nFollow @curio_pulse_tv for the next one: can you pinch the skin of your palm? 🔔\n#science #humanbody #face #anatomy #funfacts #reels",
     "coverTime": 0.6,
-    "shareToFeed": true
+    "shareToFeed": true,
+    "scheduledVia": "business-suite",
+    "coverSet": true
   },
   "kind": {
     "kind": "test",
