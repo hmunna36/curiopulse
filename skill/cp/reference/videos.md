@@ -137,6 +137,7 @@
 | `fingers-crossed`: "Can You Cross Your RING Finger Over the Middle? 🤞" | 29.6 s (tight arm; no pill; TEST · HAND; opening NONE) | https://youtube.com/shorts/GmMVssrgf84 · 25 Dec 2026 23:30 IST | Business Suite, Instagram only, cover set, 26 Dec 2026 18:30 IST |
 | `flip-your-hand`: "Can You Flip Your Hand WITHOUT Moving Your Arm? 🦖" | 28.6 s (tight arm; no pill; TEST · HAND; opening NONE) | https://youtube.com/shorts/kQhPkiOdyIQ · 26 Dec 2026 11:30 IST | Business Suite, Instagram only, cover set, 26 Dec 2026 21:00 IST |
 | `one-side-teeth`: "Can You Show Your Bottom Teeth on ONE Side? 😬" | 25.5 s (tight arm; no pill; TEST · FACE OR ILLUSION; opening NONE) | https://youtube.com/shorts/YsgH_z3p9Jk · 26 Dec 2026 23:30 IST | Business Suite, Instagram only, cover set, 27 Dec 2026 18:30 IST |
+| `pinch-your-palm`: "Can You Pinch the Skin on Your PALM? 🤏" | 29.5 s (tight arm; no pill; TEST · HAND; opening NONE) | https://youtube.com/shorts/elFEBtTsnXs · 27 Dec 2026 11:30 IST | Business Suite, Instagram only, cover set, 27 Dec 2026 21:00 IST |
 
 From the first /cp Short on, releases are 23:30 IST (11:30 PM) on YouTube (user correction 2 Oct 2026: brain freeze went out at 11:30 AM by mistake) (Data API) and 18:30 IST on Instagram (scheduled in Business Suite through Chrome, because the user's Facebook account is blocked and no Meta API app can exist). Add a row
 here for every new Short, with its links.
@@ -5379,3 +5380,44 @@ people first. Lessons:
 - **A neck x-ray drawn as two red sheets read as a red scarf** on the silent test; a framed glass window with a rim, glints and the windpipe
   reads as "inside his neck".
 - The compact ffmpeg has no `select` filter: take the last frame with `-sseof -0.04`.
+
+**pinch-your-palm** (the 02:00 second-Short routine of 26 Dec 2026, 02:04 IST on, for 27 Dec's 11:30 TEST · HAND slot; the hand Queue's first line,
+promised by flip-your-hand's and one-side-teeth's Next-up). Tight arm, 66 words -> 29.47 s, 14 bars at 114.0 BPM; hook formula: The Comparison, as a test.
+"Pinch the back of your hand. Easy! Now your PALM!" (frame 0: his gloved fingers hold the skin on the back of his other hand up like a tent, with
+guy ropes, bunting and a very tiny camper, a violet mouse with a head lamp); the hand turns over and the fingers slip off the palm three times from 3.38 s;
+answer "Can't? Tiny ropes are holding it DOWN!" at 4.37 s (the palm from its side with a striped flap in it: the flap rolls up on rows of short ropes
+and pegs, the fingers still pulling on top, SLAM); "Now make a fist, and pinch the back again. GONE!" (the loose skin goes tight, two more red
+crosses, the camper drums on it); "That's spare skin... for FISTS." (its picnic slides to the knuckles with the skin; the fist snaps shut and
+everything flies, the bowl lands on its head); "But a loose PALM? That's hanging off a cliff in baggy MITTENS!" (the wool of a mitten's palm pulls
+up a mile; a gorge; his hands slide out; hang time; a bush); "And if a palm gets hurt? Guess which side swells. The BACK, usually!" (BACK? / PALM?,
+0.4 s of silence, POOF, the camper has an airbed); button "So if a tiny camper ever needs a TENT..." is half a sentence that the hook ends.
+Sources: Medscape "Hand Anatomy" (the palm's vertical fibres; "edema of the hand is manifested predominantly at the dorsum"), Dartmouth's anatomy text,
+Elsevier (the palm's sheet "improves the grip"), a 120-person Korean glove study and PMC8064611 (the back of the hand grows in a fist), UCT's
+orthopaedics text and WikEM (a palm infection swells the back). Caption question "Could you pinch it? Yes or no?". YouTube https://youtube.com/shorts/elFEBtTsnXs 27 Dec 11:30 IST (Why Does Your Body Do That?;
+cover set in Studio by hand again); Reel 27 Dec 21:00 IST (Business Suite, Instagram only, cover set).
+Three fresh viewers of the caption-free sheet, three full renders and three partial ones, qa.py 24/24, rebuild proved by film-diff (sound identical). NOT tried on people first: read the comments
+("Could you pinch it?"). Voice: 17 short takes, 956 characters of text; the account counted 421. Lessons:
+- **World (borrow it): `pp_hand.js` + `pp_mouse.js` + `pp_world.js` + `pp_under.js`** (the row in engine.md).
+- **Ask what a stranger with a dirty mind sees.** The first tent had the camper's striped door in the skin: charming to me, "a cut in the hand with an
+  animal inside, or a private part" to a fresh viewer, on frame 0. Guy ropes and bunting say tent with nothing opened. The same reader and
+  I threw out: a single giant finger with something astride it, two finger shadows seen from below (rabbit ears), a smooth pink dome
+  (a blister, a ham, a loaf), a thumb lying along the hip. Look at every skin-coloured round shape for that before the first render.
+- **The look inside a body: open the thing the viewer is already looking at, and leave the fingers on it.** A separate world under the skin was
+  prettier and read as "a treasure cave"; the palm from its side with a tent flap rolled up, his fingers still pulling on top, was understood by
+  everyone at once.
+- **A swelling is the body part's own outline:** extra points in the hand's hull (`extraPts`), never a shape laid on top of it.
+- **The same event twice is the swipe point** (11-12.5 s in two readings): a fist threw the camper at 8 s and again at 13 s. Now the first fist only wakes
+  it, then a drum solo, then a picnic that slides away with the skin, and only then the throw.
+- **Give the skin something to carry:** a checked cloth sliding to the knuckles shows that skin moves; folds drawn on skin read as claw marks.
+- **A gloved hand for the hand that does the pinching** (teal, bare fingertips) ends every "whose finger is that?"; a plank table hides legs and hips.
+- **`post.mirror`** (in the template's main.js since this video): the finished scene seen from his other side, so one stage gives two sets of framings.
+- **Put the biggest hit in the silence BEFORE the word:** the POOF comes 0.4 s before "The BACK", with the whole band to itself, and the narrator only confirms it.
+- **A thumb along the edge of a palm in an extreme close-up reads as something else.** `noThumb` takes it out of that one shot; nobody misses it.
+- **A tick floating alone is a question ("right about what?").** Put it on the word it confirms: BACK with a tick.
+- **A striped cloth that only the maker can name is not a loss.** The camper loses a real little tent with a flag on it, and the wish that follows
+  makes sense.
+- **The third fresh viewer was worth it:** the story read end to end, and the five points left were all one-minute fixes on stills. Give the viewer the
+  caption-free sheet, ask for the story first, then "where would you swipe?".
+- **Check the teased topic against the rules before the Reel's caption is typed.** This caption says "you could drive to space in an hour" (the curious
+  Queue's first line, as SKILL.md says), and only afterwards I saw that giant-mushrooms' run had passed over that line as "one number". A
+  caption cannot be changed safely once a Reel is scheduled; the "Next up" comment is safe, it is rewritten from the calendar.

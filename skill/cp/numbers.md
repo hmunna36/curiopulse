@@ -1,8 +1,8 @@
 # CurioPulse numbers
 
-Written by `yt.mjs numbers` on 2026-12-26 00:03 IST. Do not edit: every /cp run rewrites it. How to read it: `reference/analytics.md`.
+Written by `yt.mjs numbers` on 2026-12-26 02:04 IST. Do not edit: every /cp run rewrites it. How to read it: `reference/analytics.md`.
 
-**Channel:** 687 subscribers (+3 since the log of 2026-12-25 09:46 IST) · 59 public videos, 1 scheduled.
+**Channel:** 687 subscribers (+0 since the log of 2026-12-26 00:03 IST) · 58 public videos, 2 scheduled.
 Views and likes are the public counters, live. Stayed, viewed and subscribers come from YouTube Analytics, which runs about two days behind: a dash means YouTube has not processed that day yet.
 
 ## The length test (length-2026-10, 2026-10-06 23:30 IST to 2026-10-16 11:30 IST), and the Shorts since
@@ -15,7 +15,7 @@ During the test a Short in a 23:30 slot was built to 30-35 s, one in an 11:30 sl
 
 | Group | Shorts | Views per Short (live 48 h+) | Stayed to watch | Avg % viewed | Avg seconds watched | Subs per 1,000 views |
 |---|---|---|---|---|---|---|
-| since 10 Nov · 25-30 s, the tight rules | 55 | 3153 (51) | 52.3 % | 80.8 % | 23 s | 0.4 (50) |
+| since 10 Nov · 25-30 s, the tight rules | 55 | 3176 (51) | 52.3 % | 80.9 % | 23 s | 0.4 (52) |
 | PILL TEST · pill (23:30) | 0 | – | – | – | – | – |
 | PILL TEST · no pill (11:30) | 0 | – | – | – | – | – |
 | TEST · short arm (30-35 s) | 0 | – | – | – | – | – |
@@ -50,7 +50,7 @@ Face and illusion tests only, the arm alternating, 8 Shorts an arm. The verdict 
 | Opening | Shorts | Views per Short (live 48 h+) | Stayed to watch | Avg % viewed | Avg seconds watched | Subs per 1,000 views | Middle views per Short | Middle subs per 1,000 |
 |---|---|---|---|---|---|---|---|---|
 | DEMO (the challenge first) | 4 | 2092 (4) | 55.2 % | 78.7 % | 21 s | 0.2 (4) | 1743 | 0.2 |
-| CONTROL (the usual opening) | 3 | 1952 (3) | 54.4 % | 81.0 % | 23 s | 0.2 (3) | 1586 | 0.0 |
+| CONTROL (the usual opening) | 3 | 1952 (3) | 54.4 % | 81.1 % | 23 s | 0.2 (3) | 1586 | 0.0 |
 
 ## Every upload (newest first)
 
@@ -58,63 +58,63 @@ Face and illusion tests only, the arm alternating, 8 Shorts an arm. The verdict 
 
 | Released (IST) | Length | Group | Views | Likes | Counted | Stayed | Avg % viewed | Avg s | Subs | Per 1,000 | Title |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-26 23:30 (scheduled) | 26 s | since 10 Nov · 25-30 s, the tight rules | 0 | 0 | – | – | – | – | – | – | [Can You Show Your Bottom Teeth on ONE Side? 😬](https://youtu.be/YsgH_z3p9Jk) |
 | 2026-12-26 11:30 (scheduled) | 29 s | since 10 Nov · 25-30 s, the tight rules | 0 | 0 | – | – | – | – | – | – | [Can You Flip Your Hand WITHOUT Moving Your Arm? 🦖](https://youtu.be/kQhPkiOdyIQ) |
-| 2026-12-25 23:30 | 30 s | since 10 Nov · 25-30 s, the tight rules | 280 | 1 | – | – | – | – | – | – | [Can You Cross Your RING Finger Over the Middle? 🤞](https://youtu.be/GmMVssrgf84) |
+| 2026-12-25 23:30 | 30 s | since 10 Nov · 25-30 s, the tight rules | 800 | 4 | – | – | – | – | – | – | [Can You Cross Your RING Finger Over the Middle? 🤞](https://youtu.be/GmMVssrgf84) |
 | 2026-12-25 11:30 | 29 s | since 10 Nov · 25-30 s, the tight rules | 1005 | 4 | – | – | – | – | – | – | [Can You See the THIRD Hiker? 👀](https://youtu.be/fWeXZ97FMeo) |
 | 2026-12-24 23:30 | 30 s | since 10 Nov · 25-30 s, the tight rules | 1074 | 4 | – | – | – | – | – | – | [This Face Looks FINE. Now Flip Your Phone 🙃](https://youtu.be/KDGLNos36JU) |
-| 2026-12-24 11:30 | 29 s | since 10 Nov · 25-30 s, the tight rules | 3444 | 5 | – | – | – | – | – | – | [Do Your Fingers All Point at ONE Spot? 🎯](https://youtu.be/bCfTd_FRP2A) |
-| 2026-12-23 11:30 | 26 s | since 10 Nov · 25-30 s, the tight rules | 1284 | 7 | 1174 | 45.1 % | 72.6 % | 18 | 0 | 0.0 | [Can Your INDEX Knuckle Dip Like Your Pinky's? ✊](https://youtu.be/-tWH-JkfOmw) |
-| 2026-12-22 23:30 | 30 s | since 10 Nov · 25-30 s, the tight rules | 1248 | 5 | 1221 | 45.5 % | 52.7 % | 15 | 0 | 0.0 | [Bring Your Phone CLOSER. Does the Wreath SPIN? 🎄](https://youtu.be/LB9bKhyUDgw) |
-| 2026-12-22 11:30 | 30 s | since 10 Nov · 25-30 s, the tight rules | 3783 | 13 | 2328 | 54.3 % | 79.4 % | 23 | 0 | 0.0 | [Can You Sign Your Name BACKWARDS First Try? 🪞](https://youtu.be/ExGoONo12nU) |
-| 2026-12-21 23:30 | 29 s | since 10 Nov · 25-30 s, the tight rules | 8128 | 6 | 5653 | 53.7 % | 87.4 % | 25 | 0 | 0.0 | [Can Your Thumb Touch Your Pinky Without TWISTING? 👍](https://youtu.be/GiVeCkSIP6U) |
-| 2026-12-21 11:30 | 29 s | since 10 Nov · 25-30 s, the tight rules | 5019 | 14 | 4839 | 58.6 % | 71.6 % | 20 | 1 | 0.2 | [Stare at the X and He'll VANISH 👻](https://youtu.be/nlNvI4rtth4) |
-| 2026-12-20 23:30 | 34 s | since 10 Nov · 25-30 s, the tight rules | 1255 | 12 | 1234 | 45.7 % | 60.7 % | 20 | 2 | 1.6 | [The Top of EVEREST Is the Bottom of a SEA 🌊](https://youtu.be/tB9b4WB22AQ) |
-| 2026-12-20 11:30 | 29 s | since 10 Nov · 25-30 s, the tight rules | 6679 | 20 | 6598 | 52.7 % | 95.0 % | 27 | 3 | 0.5 | [Can You Circle Both Fingers the SAME Way? 🔄](https://youtu.be/3hVyBFwPz-I) |
-| 2026-12-19 11:30 | 29 s | since 10 Nov · 25-30 s, the tight rules | 1558 | 8 | 1558 | 52.5 % | 64.4 % | 18 | 0 | 0.0 | [There's a HOLE in Your Phone 🕳️](https://youtu.be/piqFYStr-zg) |
-| 2026-12-16 23:30 | 34 s | since 10 Nov · 25-30 s, the tight rules | 1345 | 21 | 1332 | 50.5 % | 62.6 % | 21 | 0 | 0.0 | [Before Trees, Earth Grew 8-Metre MUSHROOMS 🍄](https://youtu.be/xOtIYEr2nPI) |
-| 2026-12-16 11:30 | 29 s | since 10 Nov · 25-30 s, the tight rules | 2903 | 19 | 2895 | 49.1 % | 89.9 % | 26 | 2 | 0.7 | [Does Your Left Hand Write BACKWARDS? ✍️](https://youtu.be/Av3cOJIkUkg) |
-| 2026-12-15 23:30 | 29 s | since 10 Nov · 25-30 s, the tight rules | 2295 | 16 | 2295 | 49.8 % | 77.5 % | 22 | 4 | 1.7 | [Can Your RING and Pinky Do a Drumroll? 🥁](https://youtu.be/IOEPf6R1COc) |
+| 2026-12-24 11:30 | 29 s | since 10 Nov · 25-30 s, the tight rules | 3733 | 5 | 1172 | 44.0 % | 77.7 % | 22 | 0 | 0.0 | [Do Your Fingers All Point at ONE Spot? 🎯](https://youtu.be/bCfTd_FRP2A) |
+| 2026-12-23 11:30 | 26 s | since 10 Nov · 25-30 s, the tight rules | 1283 | 7 | 1210 | 45.1 % | 72.2 % | 18 | 0 | 0.0 | [Can Your INDEX Knuckle Dip Like Your Pinky's? ✊](https://youtu.be/-tWH-JkfOmw) |
+| 2026-12-22 23:30 | 30 s | since 10 Nov · 25-30 s, the tight rules | 1248 | 5 | 1234 | 45.7 % | 52.4 % | 15 | 0 | 0.0 | [Bring Your Phone CLOSER. Does the Wreath SPIN? 🎄](https://youtu.be/LB9bKhyUDgw) |
+| 2026-12-22 11:30 | 30 s | since 10 Nov · 25-30 s, the tight rules | 3785 | 13 | 3677 | 54.6 % | 84.8 % | 25 | 0 | 0.0 | [Can You Sign Your Name BACKWARDS First Try? 🪞](https://youtu.be/ExGoONo12nU) |
+| 2026-12-21 23:30 | 29 s | since 10 Nov · 25-30 s, the tight rules | 8137 | 6 | 7791 | 54.6 % | 99.0 % | 28 | 1 | 0.1 | [Can Your Thumb Touch Your Pinky Without TWISTING? 👍](https://youtu.be/GiVeCkSIP6U) |
+| 2026-12-21 11:30 | 29 s | since 10 Nov · 25-30 s, the tight rules | 5019 | 14 | 5031 | 58.6 % | 71.8 % | 20 | 1 | 0.2 | [Stare at the X and He'll VANISH 👻](https://youtu.be/nlNvI4rtth4) |
+| 2026-12-20 23:30 | 34 s | since 10 Nov · 25-30 s, the tight rules | 1255 | 12 | 1252 | 45.5 % | 61.0 % | 20 | 2 | 1.6 | [The Top of EVEREST Is the Bottom of a SEA 🌊](https://youtu.be/tB9b4WB22AQ) |
+| 2026-12-20 11:30 | 29 s | since 10 Nov · 25-30 s, the tight rules | 6679 | 20 | 6658 | 52.7 % | 95.0 % | 27 | 3 | 0.5 | [Can You Circle Both Fingers the SAME Way? 🔄](https://youtu.be/3hVyBFwPz-I) |
+| 2026-12-19 11:30 | 29 s | since 10 Nov · 25-30 s, the tight rules | 1558 | 8 | 1562 | 52.5 % | 64.4 % | 18 | 0 | 0.0 | [There's a HOLE in Your Phone 🕳️](https://youtu.be/piqFYStr-zg) |
+| 2026-12-16 23:30 | 34 s | since 10 Nov · 25-30 s, the tight rules | 1345 | 21 | 1334 | 50.4 % | 62.6 % | 21 | 0 | 0.0 | [Before Trees, Earth Grew 8-Metre MUSHROOMS 🍄](https://youtu.be/xOtIYEr2nPI) |
+| 2026-12-16 11:30 | 29 s | since 10 Nov · 25-30 s, the tight rules | 2903 | 19 | 2903 | 49.1 % | 89.9 % | 26 | 2 | 0.7 | [Does Your Left Hand Write BACKWARDS? ✍️](https://youtu.be/Av3cOJIkUkg) |
+| 2026-12-15 23:30 | 29 s | since 10 Nov · 25-30 s, the tight rules | 2295 | 16 | 2296 | 49.8 % | 77.5 % | 22 | 4 | 1.7 | [Can Your RING and Pinky Do a Drumroll? 🥁](https://youtu.be/IOEPf6R1COc) |
 | 2026-12-15 11:30 | 29 s | since 10 Nov · 25-30 s, the tight rules | 1734 | 6 | 1734 | 53.5 % | 81.2 % | 23 | 0 | 0.0 | [Which Square Is DARKER: A or B? ♟️](https://youtu.be/h0p5Buc6KkI) |
 | 2026-12-07 23:30 | 30 s | since 10 Nov · 25-30 s, the tight rules | 5385 | 11 | 5385 | 54.6 % | 91.2 % | 27 | 0 | 0.0 | [Can Your PINKY Touch Your Thumb ALONE? 🤙](https://youtu.be/fn1WE7KBz7U) |
 | 2026-12-07 11:30 | 30 s | since 10 Nov · 25-30 s, the tight rules | 1317 | 5 | 1317 | 50.0 % | 71.0 % | 21 | 0 | 0.0 | [Can You Make Him Spin the OTHER Way? 🌀](https://youtu.be/Ug6IACojLaU) |
 | 2026-12-06 11:30 | 29 s | since 10 Nov · 25-30 s, the tight rules | 3030 | 7 | 3029 | 53.7 % | 76.5 % | 22 | 0 | 0.0 | [Which Way Does Your Hand Bend FURTHER? ✋](https://youtu.be/ymgGzBMgZEk) |
 | 2026-12-05 11:30 | 27 s | since 10 Nov · 25-30 s, the tight rules | 1606 | 4 | 1605 | 49.8 % | 67.6 % | 18 | 1 | 0.6 | [Can You See All 12 DOTS at Once? 👀](https://youtu.be/TS-apzYT_E4) |
 | 2026-12-01 23:30 | 29 s | since 10 Nov · 25-30 s, the tight rules | 1221 | 8 | 1221 | 52.5 % | 81.0 % | 23 | 0 | 0.0 | [Can Your Fingers MARCH in Step? 🥁](https://youtu.be/Gaqv_BV2_0I) |
-| 2026-12-01 11:30 | 30 s | since 10 Nov · 25-30 s, the tight rules | 2953 | 9 | 2951 | 58.6 % | 97.2 % | 29 | 1 | 0.3 | [Can You Flare Just ONE Nostril? 👃](https://youtu.be/FGtu2f29H88) |
-| 2026-11-30 23:30 | 29 s | since 10 Nov · 25-30 s, the tight rules | 1840 | 10 | 1819 | 56.7 % | 81.3 % | 23 | 0 | 0.0 | [Can You Smile With Just ONE Side? 🤠](https://youtu.be/eUHWUBbBQSo) |
-| 2026-11-30 11:30 | 29 s | since 10 Nov · 25-30 s, the tight rules | 15119 | 44 | 15116 | 53.6 % | 114.7 % | 33 | 1 | 0.1 | [Can Your PINKY Bend on Its Own? 🤙](https://youtu.be/bry7musDDsY) |
-| 2026-11-29 23:30 | 35 s | since 10 Nov · 25-30 s, the tight rules | 1042 | 10 | 1041 | 46.7 % | 61.3 % | 21 | 0 | 0.0 | [That Cloud Weighs as Much as 100 ELEPHANTS ☁️](https://youtu.be/Njig7-zMFUs) |
+| 2026-12-01 11:30 | 30 s | since 10 Nov · 25-30 s, the tight rules | 2953 | 9 | 2953 | 58.6 % | 97.2 % | 29 | 1 | 0.3 | [Can You Flare Just ONE Nostril? 👃](https://youtu.be/FGtu2f29H88) |
+| 2026-11-30 23:30 | 29 s | since 10 Nov · 25-30 s, the tight rules | 1840 | 10 | 1830 | 56.8 % | 81.2 % | 23 | 0 | 0.0 | [Can You Smile With Just ONE Side? 🤠](https://youtu.be/eUHWUBbBQSo) |
+| 2026-11-30 11:30 | 29 s | since 10 Nov · 25-30 s, the tight rules | 15119 | 44 | 15119 | 53.6 % | 114.7 % | 33 | 1 | 0.1 | [Can Your PINKY Bend on Its Own? 🤙](https://youtu.be/bry7musDDsY) |
+| 2026-11-29 23:30 | 35 s | since 10 Nov · 25-30 s, the tight rules | 1042 | 10 | 1042 | 46.7 % | 61.3 % | 21 | 0 | 0.0 | [That Cloud Weighs as Much as 100 ELEPHANTS ☁️](https://youtu.be/Njig7-zMFUs) |
 | 2026-11-29 11:30 | 28 s | since 10 Nov · 25-30 s, the tight rules | 1115 | 1 | 1115 | 48.3 % | 55.3 % | 15 | 1 | 0.9 | [Look at This Clock. Did It FREEZE? 🕐](https://youtu.be/TLnjsB3iTno) |
-| 2026-11-28 11:30 | 27 s | since 10 Nov · 25-30 s, the tight rules | 2275 | 6 | 2271 | 48.3 % | 96.5 % | 26 | 0 | 0.0 | [Can Your Hands Tap Two DIFFERENT Beats? 🥁](https://youtu.be/4JyrcCPR0BI) |
+| 2026-11-28 11:30 | 27 s | since 10 Nov · 25-30 s, the tight rules | 2275 | 6 | 2272 | 48.2 % | 96.5 % | 26 | 0 | 0.0 | [Can Your Hands Tap Two DIFFERENT Beats? 🥁](https://youtu.be/4JyrcCPR0BI) |
 | 2026-11-27 23:30 | 30 s | since 10 Nov · 25-30 s, the tight rules | 2416 | 12 | 2413 | 50.1 % | 88.0 % | 26 | 1 | 0.4 | [Hook Your Finger. Can You Straighten the TIP? 👆](https://youtu.be/Ddep8G-knaQ) |
 | 2026-11-25 23:30 | 31 s | since 10 Nov · 25-30 s, the tight rules | 1575 | 19 | 1575 | 49.4 % | 75.8 % | 23 | 2 | 1.3 | [There's a GALAXY in Your Sky Wider Than the Moon 🌌](https://youtu.be/euN3iCWlYtg) |
 | 2026-11-25 11:30 | 28 s | since 10 Nov · 25-30 s, the tight rules | 3067 | 17 | 3067 | 52.6 % | 82.4 % | 23 | 1 | 0.3 | [Can You SWAP Your Thumb and Pinky? 👍](https://youtu.be/AWNdCVXeUpE) |
-| 2026-11-24 23:30 | 26 s | since 10 Nov · 25-30 s, the tight rules | 3276 | 6 | 3274 | 60.2 % | 74.8 % | 19 | 1 | 0.3 | [Can You Do the ELVIS Lip Without Squinting? 😏](https://youtu.be/iMAAA7qy4Go) |
+| 2026-11-24 23:30 | 26 s | since 10 Nov · 25-30 s, the tight rules | 3276 | 6 | 3276 | 60.2 % | 74.8 % | 19 | 1 | 0.3 | [Can You Do the ELVIS Lip Without Squinting? 😏](https://youtu.be/iMAAA7qy4Go) |
 | 2026-11-24 11:30 | 30 s | since 10 Nov · 25-30 s, the tight rules | 14702 | 147 | 14701 | 53.5 % | 113.3 % | 34 | 10 | 0.7 | [Can You Do Fist, EDGE, Palm? ✊](https://youtu.be/dR4t7RSBuoo) |
 | 2026-11-23 23:30 | 29 s | since 10 Nov · 25-30 s, the tight rules | 6354 | 27 | 6354 | 47.0 % | 99.7 % | 28 | 0 | 0.0 | [Can You Make a 7 in SIGN Language? 🤟](https://youtu.be/lsPMnB9cMuA) |
 | 2026-11-22 23:30 | 35 s | since 10 Nov · 25-30 s, the tight rules | 1334 | 18 | 1334 | 55.2 % | 57.0 % | 19 | 0 | 0.0 | [This Whole Forest Is ONE Tree 🌳](https://youtu.be/Hi3wCW9yvKE) |
 | 2026-11-22 17:30 | 273 s | long-form | 86 | 3 | 86 | – | – | – | – | – | [What Happens If You Stop Eating? (Day by Day)](https://youtu.be/rPzNcr3Is98) |
 | 2026-11-22 17:30 | 273 s | long-form | 86 | 3 | 86 | – | – | – | – | – | [What Happens If You Stop Eating? (Day by Day)](https://youtu.be/rPzNcr3Is98) |
 | 2026-11-22 11:30 | 29 s | since 10 Nov · 25-30 s, the tight rules | 2462 | 15 | 2462 | 55.7 % | 67.1 % | 19 | 2 | 0.8 | [Why Does the WRONG Finger Move? 🤞](https://youtu.be/8wEjcDmabLc) |
-| 2026-11-21 11:30 | 27 s | since 10 Nov · 25-30 s, the tight rules | 1645 | 8 | 1644 | 48.7 % | 91.2 % | 24 | 0 | 0.0 | [Can You Move Your Eyes SMOOTHLY? 👀](https://youtu.be/ubI18hq0Vro) |
+| 2026-11-21 11:30 | 27 s | since 10 Nov · 25-30 s, the tight rules | 1645 | 8 | 1645 | 48.7 % | 91.2 % | 24 | 0 | 0.0 | [Can You Move Your Eyes SMOOTHLY? 👀](https://youtu.be/ubI18hq0Vro) |
 | 2026-11-20 23:30 | 27 s | since 10 Nov · 25-30 s, the tight rules | 1586 | 11 | 1586 | 50.0 % | 75.0 % | 20 | 0 | 0.0 | [Can You WINK Without the Other Eye Moving? 😉](https://youtu.be/CJ-TN_pqYCo) |
 | 2026-11-20 11:30 | 30 s | since 10 Nov · 25-30 s, the tight rules | 1685 | 8 | 1684 | 45.7 % | 81.2 % | 24 | 0 | 0.0 | [Can Your THUMB Bend Back Like a Hitchhiker's? 👍](https://youtu.be/-I3J2ZAcAYI) |
 | 2026-11-19 23:30 | 29 s | since 10 Nov · 25-30 s, the tight rules | 4641 | 20 | 4638 | 55.5 % | 76.1 % | 22 | 1 | 0.2 | [Can You Make SAD Eyebrows on Purpose? 🥺](https://youtu.be/wkaMfK-mv10) |
 | 2026-11-19 11:30 | 29 s | since 10 Nov · 25-30 s, the tight rules | 1118 | 10 | 1118 | 40.7 % | 84.2 % | 24 | 2 | 1.8 | [One Night on URANUS Lasts 42 Years 😴](https://youtu.be/JOvypBiIIBQ) |
 | 2026-11-18 23:30 | 29 s | since 10 Nov · 25-30 s, the tight rules | 1169 | 16 | 1169 | 44.6 % | 73.4 % | 21 | 1 | 0.9 | [Your Text to VOYAGER 1 Would Take a Whole DAY 🛰️](https://youtu.be/31HGOQFQlj0) |
 | 2026-11-18 11:30 | 27 s | since 10 Nov · 25-30 s, the tight rules | 1242 | 7 | 1242 | 50.6 % | 92.2 % | 24 | 0 | 0.0 | [Can You Wag Your Fingers Like WIPERS? 🌧️](https://youtu.be/NzQYuPcNutY) |
-| 2026-11-17 23:30 | 30 s | since 10 Nov · 25-30 s, the tight rules | 1540 | 21 | 1539 | 47.6 % | 84.6 % | 25 | 2 | 1.3 | [Fold Your Arms the OTHER Way. Feels WRONG? 🙅](https://youtu.be/-vQCuYxFc-M) |
-| 2026-11-17 11:30 | 30 s | since 10 Nov · 25-30 s, the tight rules | 1275 | 7 | 1274 | 44.3 % | 74.3 % | 22 | 2 | 1.6 | [Dinosaurs Are Older Than FLOWERS 🌸](https://youtu.be/2xgDf7fG7ws) |
+| 2026-11-17 23:30 | 30 s | since 10 Nov · 25-30 s, the tight rules | 1540 | 21 | 1540 | 47.7 % | 84.5 % | 25 | 2 | 1.3 | [Fold Your Arms the OTHER Way. Feels WRONG? 🙅](https://youtu.be/-vQCuYxFc-M) |
+| 2026-11-17 11:30 | 30 s | since 10 Nov · 25-30 s, the tight rules | 1275 | 7 | 1275 | 44.2 % | 74.3 % | 22 | 2 | 1.6 | [Dinosaurs Are Older Than FLOWERS 🌸](https://youtu.be/2xgDf7fG7ws) |
 | 2026-11-16 23:30 | 28 s | since 10 Nov · 25-30 s, the tight rules | 728 | 12 | 728 | 35.0 % | 57.9 % | 16 | 1 | 1.4 | [Your Phone's GPS Needs EINSTEIN 🛰️](https://youtu.be/ts0Bp3aDLA0) |
 | 2026-11-16 11:30 | 27 s | since 10 Nov · 25-30 s, the tight rules | 1331 | 9 | 1331 | 48.8 % | 84.3 % | 22 | 0 | 0.0 | [Why Can't You Say "M" With Your Mouth OPEN? 👄](https://youtu.be/KoPr0S0NIkc) |
-| 2026-11-15 23:30 | 26 s | since 10 Nov · 25-30 s, the tight rules | 2230 | 12 | 2208 | 53.0 % | 87.7 % | 22 | 0 | 0.0 | [Can You Make a Tongue CLOVER? ☘️](https://youtu.be/b5odNX2YsG4) |
+| 2026-11-15 23:30 | 26 s | since 10 Nov · 25-30 s, the tight rules | 2236 | 12 | 2221 | 53.1 % | 87.6 % | 22 | 0 | 0.0 | [Can You Make a Tongue CLOVER? ☘️](https://youtu.be/b5odNX2YsG4) |
 | 2026-11-15 17:30 | 445 s | long-form | 115 | 2 | 115 | – | – | – | – | – | [Only 1 in 12 Can Do the Last One (12 More Body Tests)](https://youtu.be/5onetRrc5aE) |
-| 2026-11-15 17:30 | 445 s | long-form | 115 | 2 | 115 | – | – | – | – | – | [Only 1 in 12 Can Do the Last One (12 More Body Tests)](https://youtu.be/5onetRrc5aE) |
+| 2026-11-14 23:30 | 26 s | since 10 Nov · 25-30 s, the tight rules | 1331 | 14 | 1331 | 46.0 % | 74.6 % | 19 | 1 | 0.8 | [The EIFFEL TOWER Gets Taller in Summer 🗼](https://youtu.be/qeCHoD61IoA) |
 | 2026-11-14 11:30 | 27 s | since 10 Nov · 25-30 s, the tight rules | 6557 | 27 | 6556 | 52.2 % | 104.9 % | 28 | 3 | 0.5 | [Can You Bend Just the TIP of Your Finger? 👆](https://youtu.be/o6lX2LPekDw) |
 | 2026-11-13 23:30 | 27 s | since 10 Nov · 25-30 s, the tight rules | 4064 | 18 | 4064 | 56.6 % | 93.1 % | 25 | 2 | 0.5 | [Make a Duck Hand. Can You SPREAD Your Fingers? 🦆](https://youtu.be/xL7tQTt3zCQ) |
 | 2026-11-13 11:30 | 29 s | since 10 Nov · 25-30 s, the tight rules | 1379 | 16 | 1378 | 48.0 % | 77.6 % | 22 | 0 | 0.0 | [Lightning Is 5x HOTTER Than the Sun's Surface ⚡](https://youtu.be/TJwzbIRpig4) |
 | 2026-11-12 23:30 | 26 s | since 10 Nov · 25-30 s, the tight rules | 1470 | 15 | 1470 | 56.3 % | 72.4 % | 18 | 0 | 0.0 | [All of HUMANITY Fits in a Sugar Cube ☕](https://youtu.be/4UHm_oEbdQk) |
-| 2026-11-12 11:30 | 29 s | since 10 Nov · 25-30 s, the tight rules | 13834 | 39 | 13833 | 51.6 % | 113.3 % | 32 | 7 | 0.5 | [Why Can't You Move Just ONE Eye? 👀](https://youtu.be/efXlAw8QUoQ) |
+| 2026-11-12 11:30 | 29 s | since 10 Nov · 25-30 s, the tight rules | 13834 | 39 | 13834 | 51.6 % | 113.3 % | 32 | 7 | 0.5 | [Why Can't You Move Just ONE Eye? 👀](https://youtu.be/efXlAw8QUoQ) |
 | 2026-11-11 23:30 | 30 s | since 10 Nov · 25-30 s, the tight rules | 1511 | 13 | 1511 | 54.1 % | 84.3 % | 25 | 1 | 0.7 | [Why Can't You Lick Your ELBOW? 💪](https://youtu.be/X0HFKdRQ49k) |
 | 2026-11-11 11:30 | 27 s | since 10 Nov · 25-30 s, the tight rules | 2280 | 27 | 2278 | 54.7 % | 84.6 % | 22 | 1 | 0.4 | [Is Your Water Older Than the SUN? 💧](https://youtu.be/OejAWGWazTI) |
-| 2026-11-10 23:30 | 27 s | since 10 Nov · 25-30 s, the tight rules | 177 | 6 | 177 | – | – | – | – | – | [Could Every PLANET Fit Between You and the Moon? 🌕](https://youtu.be/hGbLDBMPtSM) |

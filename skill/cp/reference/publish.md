@@ -247,7 +247,9 @@ Instagram is back:
   every day.`
 - **Instagram caption:** the hook line with an emoji (the test, as an instruction), 1–2 short lines, **the one-word
   question**, a **follow line** (Instagram says Follow, not Subscribe: `Follow @curio_pulse_tv for the next one:
-  <teaser> 🔔`), then 4–6 hashtags (`#science #humanbody #biology #funfacts #reels`). At most 2,200 characters and 30
+  <teaser> 🔔`), then 4–6 hashtags (`#science #humanbody #biology #funfacts #reels`). The teaser names the topic the next
+  run will really take: `yt.mjs next-slot` says the next slot's kind, and the line must pass that kind's rules (26 Dec 2026: a scheduled Reel's
+  caption cannot be changed safely). At most 2,200 characters and 30
   hashtags. The nostril Reel's caption is the model: "You pinch one nostril shut... and the other one is blocked. 👃
   Relax: your nostrils work in shifts. [...] Which one is on shift for you right now? Follow @curio_pulse_tv for the
   next one: [...] 🔔 #science #humanbody #nose #breathing #funfacts #reels"

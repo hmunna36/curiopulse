@@ -176,6 +176,10 @@ function renderFrame(f) {
   const post = (ff && !ff.win ? wkFlashRun(ff) : SC[shot.id](tS - shot.start, tS, shot)) || {};
   lookScene(f);                      // the scene is drawn: light it, then add the glow layer on top
   composeGlow(post.glow === undefined ? 0.85 : post.glow);
+  if (post.mirror) {                 // the finished scene seen the other way round (his other side), its glow and his place in it too; words come later
+    for (const [cv, x] of [[mainC, ctx], [glowC, gctx]]) { tmpx.setTransform(1, 0, 0, 1, 0, 0); tmpx.globalCompositeOperation = 'copy'; tmpx.globalAlpha = 1; tmpx.drawImage(cv, 0, 0); tmpx.globalCompositeOperation = 'source-over'; x.save(); x.setTransform(-1, 0, 0, 1, cv.width, 0); x.globalCompositeOperation = 'copy'; x.globalAlpha = 1; x.drawImage(tmpC, 0, 0, cv.width, cv.height, 0, 0, cv.width, cv.height); x.restore(); }
+    if (typeof CIN !== 'undefined' && CIN.hero) CIN.hero = Object.assign({}, CIN.hero, { x: W - CIN.hero.x });
+  }
   if (ff && ff.win) wkFlashWindow(ff, t);
   if (CINK) cinemaScene(t, shot, post);   // the mood of the moment, particles in the air, the foreground layer
   // digital camera push (graphic shots): post.push = {k, cx, cy}, k = scale factor
