@@ -135,6 +135,7 @@
 | `flip-the-face`: "This Face Looks FINE. Now Flip Your Phone 🙃" | 29.6 s (tight arm; no pill; TEST · FACE OR ILLUSION) | https://youtube.com/shorts/KDGLNos36JU · 24 Dec 2026 23:30 IST | Business Suite, Instagram only, cover set, 25 Dec 2026 18:30 IST |
 | `third-hiker`: "Can You See the THIRD Hiker? 👀" | 28.8 s (tight arm; no pill; TEST · FACE OR ILLUSION; opening NONE) | https://youtube.com/shorts/fWeXZ97FMeo · 25 Dec 2026 11:30 IST | Business Suite, Instagram only, cover set, 25 Dec 2026 21:00 IST |
 | `fingers-crossed`: "Can You Cross Your RING Finger Over the Middle? 🤞" | 29.6 s (tight arm; no pill; TEST · HAND; opening NONE) | https://youtube.com/shorts/GmMVssrgf84 · 25 Dec 2026 23:30 IST | Business Suite, Instagram only, cover set, 26 Dec 2026 18:30 IST |
+| `flip-your-hand`: "Can You Flip Your Hand WITHOUT Moving Your Arm? 🦖" | 28.6 s (tight arm; no pill; TEST · HAND; opening NONE) | https://youtube.com/shorts/kQhPkiOdyIQ · 26 Dec 2026 11:30 IST | Business Suite, Instagram only, cover set, 26 Dec 2026 21:00 IST |
 
 From the first /cp Short on, releases are 23:30 IST (11:30 PM) on YouTube (user correction 2 Oct 2026: brain freeze went out at 11:30 AM by mistake) (Data API) and 18:30 IST on Instagram (scheduled in Business Suite through Chrome, because the user's Facebook account is blocked and no Meta API app can exist). Add a row
 here for every new Short, with its links.
@@ -5322,3 +5323,29 @@ read the comments ("Could you cross them?") first. Lessons:
 - **A partial re-render can ship an old shot.** The arm was redrawn for nerve, bone and zap; the list given to `parts.py` had only the first two, and qa.py, two fresh viewers and I all passed the film: only the
   rebuild proof (`film-diff.py`: worst frames 728-733) showed that zap still had its old, bigger light. It was harmless and the upload stayed. `parts.py` now draws two stills a shot with the code as it is and compares them with the MP4
   after every partial render (20 s; `... check` runs it alone) and names every shot that is out of date: on this film "zap 62.1", every other shot 3.3 or less.
+
+**flip-your-hand** (the second-Short routine, started by hand on 25 Dec 2026, 09:45 IST, for 26 Dec's 11:30 TEST · HAND slot; the hand Queue's first line, promised by
+fingers-crossed's Next-up). Tight arm, 62 words -> 28.63 s, 12 bars at 100.6 BPM; hook formula: The Direct Address as a test. "Flip your hand over... without moving your ARM."
+(frame 0: his forearm across him, palm down, a speckled raptor egg standing on it; an eye rises in the porthole of the hut's coral door); the arm rolls with the hand, the egg goes,
+CRACK!; answer "Can't? Your two arm bones have to cross their LEGS." at 3.55 s (a baby raptor hatches; his arm turns to glass, the two bones put on sneakers and cross); "Grab your
+elbow and flip again. Something's SPINNING in there!" (the baby copies him and can only clap; then it holds a magnifying glass to his elbow: the bone's round top spins in its
+ring); "And that's how you turn a doorknob!" (he opens: MOM. SLAM!); "A real raptor probably couldn't! Its arm bones never crossed." (outside, 110 MILLION BC; her arm as glass, two
+stiff legs in boots, a red X); "Against a doorknob? It could only... CLAP." (through her own eyes: two palms that face each other on either side of the knob, his face in the
+porthole, 0.9 s of nothing, CLAP! CLAP!); button "So you're safe in there! Whatever you do, do NOT..." is half a sentence that the hook ends (DING DONG, the baby says MAMA?, his
+hand goes to the knob). Sources: OpenStax A&P 2e 9.5 ("the radius and ulna form an X-shape"), Kenhub, Merck Manual (the bone's head felt turning at the elbow), Morrey et al. 1981,
+Senter 2006 (the radius "is immobile relative to the ulna"), Milner et al. 2009 (theropods "were unable to pronate/supinate"); the doorknob is an inference, said as "probably" (Jack
+Horner has said the opposite). Caption question "Did your arm move? Yes or no?". YouTube https://youtube.com/shorts/kQhPkiOdyIQ 26 Dec 11:30 IST (Why Does Your Body Do That?); Reel 26 Dec 21:00 IST (Business Suite, Instagram only, cover set). Three renders (the last two partial),
+two fresh viewers of the caption-free sheet, qa.py 24/24. NOT tried on people first. Voice: 1,461 characters (28 short takes, four at a time). Lessons:
+- **World (borrow it): `fl_arm.js` + `fl_cast.js` + `fl_world.js`** (the row in engine.md).
+- **Turn a "notice this" topic into a refusal.** The queue asked "do you twist your hand with your wrist?"; the channel's hits are hands that will not obey, so the test became "flip the hand, keep the
+  arm still", which nobody can do, and the elbow became the second go.
+- **Give the test something to lose.** An egg standing on the arm shows without a word that the arm must not move, and that it did.
+- **The prop can become a character.** The egg hatches, the baby copies every test and fails at it in the background (it can only clap) eleven seconds before the line that explains why.
+- **A close-up inside the body with no face in it was the swipe point again** (11 s): a magnifying glass held by the second character keeps his face, the test and the inside in one picture.
+- **From the front, a thing between a character and us sits ON the character:** the doorknob read as a medal on her belly. Her own view (her two hands, the door, his face in the porthole) made it a door at once.
+- **A door seen edge-on is a red strip.** Turn the wall a little toward us, even in a profile shot.
+- **The rig's round hand looks like a stump next to a 3D hand:** `flHandAt` puts a real hand on either rig arm (`hand2`, `hand1`; `drawHand` skips kind 'none').
+- **A caption chunk that runs across a `cut_*` cue loses its last word** (again: SPINNING): qa.py catches it; start a new chunk at the cut.
+- **A hitstop freezes a word that is still popping in at the size it has:** start the pop 0.07 s before the impact so it is full size on the frozen frame.
+- **Measure the outdoor shots' colour too:** df_world.js's pale sky and big white sun read 53 % saturation against 61-70 % indoors; a deeper sky and a small warm sun gave 60-66 %.
+- **A jam jar is the wrong prop for this twist:** a lid is mostly turned by the wrist tipping sideways; a doorknob and a screwdriver are turned by the forearm.
