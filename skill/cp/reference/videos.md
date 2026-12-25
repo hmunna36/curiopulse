@@ -5334,7 +5334,7 @@ stiff legs in boots, a red X); "Against a doorknob? It could only... CLAP." (thr
 porthole, 0.9 s of nothing, CLAP! CLAP!); button "So you're safe in there! Whatever you do, do NOT..." is half a sentence that the hook ends (DING DONG, the baby says MAMA?, his
 hand goes to the knob). Sources: OpenStax A&P 2e 9.5 ("the radius and ulna form an X-shape"), Kenhub, Merck Manual (the bone's head felt turning at the elbow), Morrey et al. 1981,
 Senter 2006 (the radius "is immobile relative to the ulna"), Milner et al. 2009 (theropods "were unable to pronate/supinate"); the doorknob is an inference, said as "probably" (Jack
-Horner has said the opposite). Caption question "Did your arm move? Yes or no?". YouTube https://youtube.com/shorts/kQhPkiOdyIQ 26 Dec 11:30 IST (Why Does Your Body Do That?); Reel 26 Dec 21:00 IST (Business Suite, Instagram only, cover set). Three renders (the last two partial),
+Horner has said the opposite). Caption question "Did your arm move? Yes or no?". YouTube https://youtube.com/shorts/kQhPkiOdyIQ 26 Dec 11:30 IST (Why Does Your Body Do That?; the API's thumbnail did not reach Studio's vertical slot, cover.jpg uploaded there by hand); Reel 26 Dec 21:00 IST (Business Suite, Instagram only, cover set). Three renders (the last two partial),
 two fresh viewers of the caption-free sheet, qa.py 24/24. NOT tried on people first. Voice: 1,461 characters (28 short takes, four at a time). Lessons:
 - **World (borrow it): `fl_arm.js` + `fl_cast.js` + `fl_world.js`** (the row in engine.md).
 - **Turn a "notice this" topic into a refusal.** The queue asked "do you twist your hand with your wrist?"; the channel's hits are hands that will not obey, so the test became "flip the hand, keep the
