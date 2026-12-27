@@ -513,6 +513,8 @@ own level, which in a routine run is medium. So:
 - `bin/render-gate.sh`: the render gate for /cp (wait until no other pipeline is rendering; an idle open Blender does not count)
 - `bin/scene-smoke.js`: run a Short's shots in Node with a mock canvas while the gate is shut (no picture, no browser: it finds
   crashes and bad cues before the first stills; `pipeline.md`)
+- `bin/svgshot.js`: draw a Short's shots as SVG in Node (no browser, no render gate, about 3 s for ten frames; staging, sizes and labels, not the light): stage the whole film and show storyboards to fresh viewers while the gate or the run lock is held (`pipeline.md`)
+- `bin/gag-levels.py`: how loud each gag lands next to the voice, and how silent the hush before the payoff is (`sound.md`)
 - `bin/film-diff.py`: are two renders the same film, frame by frame, sound included (the rebuild proof of step 12, about 10 s)
 - `bin/word-stamps.py`: do the narration's word stamps sit where the words are (suspects listed, the voice drawn with every stamp);
   `T.stamp(...)` in timeline_lib.py puts a wrong one right (`reference/narration.md`)

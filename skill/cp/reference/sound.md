@@ -182,3 +182,7 @@ for _th in (c["long"] + 0.06, c["past"] + 0.08):                    # the CAMERA
     sfx.add(pan_st(filt(filt(kick(0.9), "highpass", 300), "lowpass", 950), 0.0), _th + 0.004, db(-17))
     sfx.add(cymbal(52, 0.45), _th + 0.01, db(-31))                  # cymbal() is already stereo: no pan_st
 ```
+
+**How loud is each gag next to the voice? (27 Dec 2026, fold-at-this-line)** `$PYTHON ~/.claude/skills/cp/bin/gag-levels.py ../.work "clap+0.03,kn[3]:0.11,clang" --hush heart_end,clang`
+after audio.py: the level of each cue you name in the mix next to the median word, and how much of the hush before the payoff is really silent (under -45 dB). A gag lands at 0 to +3 dB over the median word (HONK -15, voice -16), the payoff's hit is
+the loudest of all, a filler (a harp, a whoosh) stays 2 to 8 dB under the voice. That run's first mix had it upside down: the harp loudest, the payoff third, and the tent's murmur filling the "silence".

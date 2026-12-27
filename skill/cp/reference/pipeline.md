@@ -106,6 +106,11 @@ scratchpad, run `src/build.sh` there in the background while the Reel is being s
     Frontline's weekly film held it for an hour): `node ~/.claude/skills/cp/bin/scene-smoke.js src/web .work/timeline.json
     "0,9,18,…"` loads scene.html's scripts with a mock canvas and runs `renderFrame` on those frames. No picture, no
     browser, so no gate: it finds the ReferenceErrors, TypeErrors and bad cues before the first stills.
+  - **Look at the shots before the gate opens: `bin/svgshot.js` (27 Dec 2026, fold-at-this-line).** A recording canvas in Node turns a Short's shots into SVG and `rsvg-convert`
+    into PNG: no browser, no render gate, no lock, about 3 s for ten frames. It has no light stage, no bloom, no captions font and no blend modes, so it shows staging, sizes,
+    overlaps, hands and labels, not the light. That run staged all 17 shots, two storyboards for fresh viewers and the cover while the first run of the day held the lock;
+    with a stand-in `words.json` (estimated word lengths) it worked before a word was voiced. `node ~/.claude/skills/cp/bin/svgshot.js <src/web> <timeline.json> <out dir> "0,30,60"`
+    (a fifth argument `cover` draws SC.cover), then `for f in *.svg; do rsvg-convert -w 480 "$f" -o "${f%.svg}.png"; done`. Set `t["captions"] = []` in a copy of the timeline for the silent test.
   - **A wait loop on `render.log` can read the LAST render's `EXIT`** (29 Oct 2026): a background `render-gate.sh && node
     render.js … > render.log` leaves the old log in place for the gate's 20 s check, and an `until grep -q EXIT` loop
     returned at once. Delete the old log before starting (`rm -f ../.work/render.log`), or wait for the background task.

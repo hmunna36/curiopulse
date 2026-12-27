@@ -139,6 +139,7 @@
 | `one-side-teeth`: "Can You Show Your Bottom Teeth on ONE Side? 😬" | 25.5 s (tight arm; no pill; TEST · FACE OR ILLUSION; opening NONE) | https://youtube.com/shorts/YsgH_z3p9Jk · 26 Dec 2026 23:30 IST | Business Suite, Instagram only, cover set, 27 Dec 2026 18:30 IST |
 | `pinch-your-palm`: "Can You Pinch the Skin on Your PALM? 🤏" | 29.5 s (tight arm; no pill; TEST · HAND; opening NONE) | https://youtube.com/shorts/elFEBtTsnXs · 27 Dec 2026 11:30 IST | Business Suite, Instagram only, cover set, 27 Dec 2026 21:00 IST |
 | `drive-to-space`: "You Could DRIVE to Space in an Hour 🚗" | 33.5 s (short arm; no pill; CURIOUS; opening NONE) | https://youtube.com/shorts/XPeUbHXiz08 · 27 Dec 2026 23:30 IST | Business Suite, Instagram only, cover set, 28 Dec 2026 18:30 IST |
+| `fold-at-this-line`: "Can You Fold Your Fingers at THIS Line? 🖐️" | 28.0 s (tight arm; no pill; TEST · HAND; opening NONE) | https://youtube.com/shorts/UaxbFI8Rb-U · 28 Dec 2026 11:30 IST | Business Suite, Instagram only, cover set, 28 Dec 2026 21:00 IST |
 
 From the first /cp Short on, releases are 23:30 IST (11:30 PM) on YouTube (user correction 2 Oct 2026: brain freeze went out at 11:30 AM by mistake) (Data API) and 18:30 IST on Instagram (scheduled in Business Suite through Chrome, because the user's Facebook account is blocked and no Meta API app can exist). Add a row
 here for every new Short, with its links.
@@ -5457,3 +5458,36 @@ account 2 spent about 535 characters (26,445 left). Lessons:
   assert fires ("a TEST Short keeps the test on screen through 13 s").
 - **A curious Short that was passed over as "one number" can still be built picture-led**; whether it beats the five before it is the stop
   rule's last data point.
+
+**fold-at-this-line** (the 02:00 second-Short routine of 27 Dec 2026, which started at 12:43 IST and waited for the first run's lock until 14:28, for 28 Dec's 11:30 TEST · HAND slot;
+the hand Queue's first line, promised by drive-to-space's Next-up). Tight arm, 62 words -> 27.97 s, 12 bars at 103 BPM; hook formula: The Direct Address as a test.
+"Fold your fingers at THIS line!" (frame 0: his palm up in front of a short-sighted mole in a wizard's hat, the line at the foot of the fingers lit, the wand on it,
+the mole's nose in the palm); seen from the side the fingers come down like a lid and shut on the nose: HONK at 2.2 s; "Nope... your PALM folded!" (NOT HERE / FOLDS HERE);
+answer "Your fingers start INSIDE your palm!" at 4.94 s (a crystal ball: the light runs down the bones, past the line, to four joints); "Flip your hand over. See those
+KNUCKLES? THAT'S where they start!" (the mole hops over them like stepping stones, a light and a note each; the hand shuts and opens on the four lights); "So from the back,
+they're a whole KNUCKLE longer!" (it slides down his pointer like a fireman and stops at the line; on the word the pole runs on to the knuckle: +1 KNUCKLE); "And that fold? Palm
+readers call it your HEART line." (hearts, rose light, he rolls his eyes) ... 0.36 s of nothing ... CLANG ... "It's a HINGE."; "People have paid SURGEONS for luckier lines!"
+(the mole in a cap and a mask worn nose-out, four gold lines, a paw finds HIS nose: HONK, and the plaster is on him now); button "So when someone reads your PALM..." runs into the hook.
+Sources: Bugbee & Botte 1993 (x-rays of 53 hands: the creases at the fingers' feet lie 14 to 20 mm past the knuckle joints), Hand Surgery Resource, a splint study (PMC4870322,
+the "transverse skin folding line"), PMC6688535 (300 people: fingers 27 to 31 mm longer from the back), HowStuffWorks and Live Science (palm lines), The Daily Beast 2013 and a 2010
+Japanese report (palm-line surgery). Caption question "Did they fold at the line? Yes or no?". YouTube https://youtube.com/shorts/UaxbFI8Rb-U 28 Dec 11:30 IST (Why Does Your Body Do That?; cover set in Studio by
+hand); Reel 28 Dec 21:00 IST (Business Suite, Instagram only, cover set).
+Three fresh viewers (two on SVG boards before a word was voiced, one on the real frames, twice), two full renders and three partial ones, qa.py 24/24, rebuild proved by film-diff (sound identical). NOT tried on people first: read the comments
+("Did they fold at the line?"). Voice: 44 short takes for eight lines, installed from the auditions, nothing paid twice. Lessons:
+- **World (borrow it): `pr_hand.js` + `pr_mole.js` + `pr_world.js`** (the row in engine.md): a 3D palm that folds at its real crease, a palm reader's tent, a mole with a very long nose.
+- **The hours behind another run's lock are not lost: `bin/svgshot.js`** draws the shots as SVG in Node (no browser, no gate). All 17 shots, two storyboards for fresh viewers and the cover
+  were staged before the lock opened. What it cannot show is the light: see the next line.
+- **The glow layer lies over EVERYTHING.** The fair's bulbs and stalls shone through his hand in white bands. `prShut` cuts whatever stands in front (his hand, his head, a label) out of the
+  glow layer before its own light goes on (`destination-out` on gctx). Any world with lamps behind the subject needs it.
+- **Bend it in profile.** Fingers folding towards the viewer read as "a hand toppling sideways" to two fresh viewers out of three. From the side (yaw 1.1 to 1.2, the fingers stacked, spread 0.5) the same
+  fold is a corner, and everybody sees where it is. Test angles on one sheet of 20 small hands in the real look (3 s) before touching the shot.
+- **Prove the line with a move, not with a second label.** The same "FINGERS START HERE" at 6.5 and 12 s was the first swipe point; the hand shutting and opening on the four lights replaced it.
+- **A gag prop needs a chain.** The second HONK "doesn't land: nothing links the two" until the plaster stayed on the mole's nose, moved to HIS nose and popped off with his idea.
+- **Palm, back, palm within a second is a flicker**, even when each view is right. One long shot with the mole sliding down the finger says the same.
+- **Two shapes that should read as one body part must be one shape while they are flat.** The pads and the palm were two hulls and the light drew a step across the hand; now they are one hull
+  until the fold is real. Round knuckles drawn as discs were "swollen balls": a soft highlight and two wrinkles are knuckles. A thumb that is hidden is missed at once.
+- **Measure the gags against the voice before the render** (`bin/gag-levels.py`). The harp was the loudest thing in the film and the hinge only the third; the hinge now is, after a real silence (the
+  tent's murmur had filled it).
+- **Whisper is a listener: when it hears "poem", so will someone.** Ten takes of the last line at 35 characters each, judged in the finished mix, not on their own.
+- **An "s" is not a word:** v3 stamped "See" on its hiss only and qa.py failed the word at -11 dB; the spectrogram (`word-stamps.py`) showed the vowel 0.1 s later. T.stamp fixed it for free.
+- **`parts.py ... check` after a rework names the shots that changed:** 13 of 17 rendered again, the other four proved unchanged.

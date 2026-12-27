@@ -1,8 +1,8 @@
 # CurioPulse numbers
 
-Written by `yt.mjs numbers` on 2026-12-27 12:38 IST. Do not edit: every /cp run rewrites it. How to read it: `reference/analytics.md`.
+Written by `yt.mjs numbers` on 2026-12-27 14:43 IST. Do not edit: every /cp run rewrites it. How to read it: `reference/analytics.md`.
 
-**Channel:** 690 subscribers (+3 since the log of 2026-12-26 02:04 IST) · 60 public videos, 0 scheduled.
+**Channel:** 690 subscribers (+0 since the log of 2026-12-27 12:38 IST) · 59 public videos, 1 scheduled.
 Views and likes are the public counters, live. Stayed, viewed and subscribers come from YouTube Analytics, which runs about two days behind: a dash means YouTube has not processed that day yet.
 
 ## The length test (length-2026-10, 2026-10-06 23:30 IST to 2026-10-16 11:30 IST), and the Shorts since
@@ -15,7 +15,7 @@ During the test a Short in a 23:30 slot was built to 30-35 s, one in an 11:30 sl
 
 | Group | Shorts | Views per Short (live 48 h+) | Stayed to watch | Avg % viewed | Avg seconds watched | Subs per 1,000 views |
 |---|---|---|---|---|---|---|
-| since 10 Nov · 25-30 s, the tight rules | 57 | 3119 (53) | 52.2 % | 80.5 % | 23 s | 0.4 (53) |
+| since 10 Nov · 25-30 s, the tight rules | 56 | 3168 (52) | 52.2 % | 80.5 % | 23 s | 0.4 (52) |
 | PILL TEST · pill (23:30) | 0 | – | – | – | – | – |
 | PILL TEST · no pill (11:30) | 0 | – | – | – | – | – |
 | TEST · short arm (30-35 s) | 0 | – | – | – | – | – |
@@ -58,10 +58,11 @@ Face and illusion tests only, the arm alternating, 8 Shorts an arm. The verdict 
 
 | Released (IST) | Length | Group | Views | Likes | Counted | Stayed | Avg % viewed | Avg s | Subs | Per 1,000 | Title |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-27 11:30 | 30 s | since 10 Nov · 25-30 s, the tight rules | 784 | 8 | – | – | – | – | – | – | [Can You Pinch the Skin on Your PALM? 🤏](https://youtu.be/elFEBtTsnXs) |
-| 2026-12-26 23:30 | 26 s | since 10 Nov · 25-30 s, the tight rules | 3048 | 8 | – | – | – | – | – | – | [Can You Show Your Bottom Teeth on ONE Side? 😬](https://youtu.be/YsgH_z3p9Jk) |
+| 2026-12-27 23:30 (scheduled) | 34 s | since 10 Nov · 25-30 s, the tight rules | 0 | 0 | – | – | – | – | – | – | [You Could DRIVE to Space in an Hour 🚗](https://youtu.be/XPeUbHXiz08) |
+| 2026-12-27 11:30 | 30 s | since 10 Nov · 25-30 s, the tight rules | 1157 | 7 | – | – | – | – | – | – | [Can You Pinch the Skin on Your PALM? 🤏](https://youtu.be/elFEBtTsnXs) |
+| 2026-12-26 23:30 | 26 s | since 10 Nov · 25-30 s, the tight rules | 3240 | 8 | – | – | – | – | – | – | [Can You Show Your Bottom Teeth on ONE Side? 😬](https://youtu.be/YsgH_z3p9Jk) |
 | 2026-12-26 11:30 | 29 s | since 10 Nov · 25-30 s, the tight rules | 1123 | 4 | – | – | – | – | – | – | [Can You Flip Your Hand WITHOUT Moving Your Arm? 🦖](https://youtu.be/kQhPkiOdyIQ) |
-| 2026-12-25 23:30 | 30 s | since 10 Nov · 25-30 s, the tight rules | 1738 | 5 | – | – | – | – | – | – | [Can You Cross Your RING Finger Over the Middle? 🤞](https://youtu.be/GmMVssrgf84) |
+| 2026-12-25 23:30 | 30 s | since 10 Nov · 25-30 s, the tight rules | 1834 | 5 | – | – | – | – | – | – | [Can You Cross Your RING Finger Over the Middle? 🤞](https://youtu.be/GmMVssrgf84) |
 | 2026-12-25 11:30 | 29 s | since 10 Nov · 25-30 s, the tight rules | 1013 | 5 | 997 | 36.8 % | 56.5 % | 16 | 0 | 0.0 | [Can You See the THIRD Hiker? 👀](https://youtu.be/fWeXZ97FMeo) |
 | 2026-12-24 23:30 | 30 s | since 10 Nov · 25-30 s, the tight rules | 1137 | 5 | 1067 | 51.0 % | 80.7 % | 24 | 3 | 2.8 | [This Face Looks FINE. Now Flip Your Phone 🙃](https://youtu.be/KDGLNos36JU) |
 | 2026-12-24 11:30 | 29 s | since 10 Nov · 25-30 s, the tight rules | 4272 | 7 | 2920 | 49.1 % | 96.8 % | 28 | 1 | 0.3 | [Do Your Fingers All Point at ONE Spot? 🎯](https://youtu.be/bCfTd_FRP2A) |
@@ -108,7 +109,7 @@ Face and illusion tests only, the arm alternating, 8 Shorts an arm. The verdict 
 | 2026-11-17 23:30 | 30 s | since 10 Nov · 25-30 s, the tight rules | 1541 | 21 | 1540 | 47.7 % | 84.5 % | 25 | 2 | 1.3 | [Fold Your Arms the OTHER Way. Feels WRONG? 🙅](https://youtu.be/-vQCuYxFc-M) |
 | 2026-11-17 11:30 | 30 s | since 10 Nov · 25-30 s, the tight rules | 1275 | 7 | 1275 | 44.2 % | 74.3 % | 22 | 2 | 1.6 | [Dinosaurs Are Older Than FLOWERS 🌸](https://youtu.be/2xgDf7fG7ws) |
 | 2026-11-16 23:30 | 28 s | since 10 Nov · 25-30 s, the tight rules | 728 | 12 | 728 | 35.0 % | 57.9 % | 16 | 1 | 1.4 | [Your Phone's GPS Needs EINSTEIN 🛰️](https://youtu.be/ts0Bp3aDLA0) |
-| 2026-11-16 11:30 | 27 s | since 10 Nov · 25-30 s, the tight rules | 1331 | 9 | 1331 | 48.8 % | 84.3 % | 22 | 0 | 0.0 | [Why Can't You Say "M" With Your Mouth OPEN? 👄](https://youtu.be/KoPr0S0NIkc) |
+| 2026-11-15 23:30 | 26 s | since 10 Nov · 25-30 s, the tight rules | 2255 | 12 | 2227 | 53.0 % | 87.6 % | 22 | 0 | 0.0 | [Can You Make a Tongue CLOVER? ☘️](https://youtu.be/b5odNX2YsG4) |
 | 2026-11-15 17:30 | 445 s | long-form | 115 | 2 | 115 | – | – | – | – | – | [Only 1 in 12 Can Do the Last One (12 More Body Tests)](https://youtu.be/5onetRrc5aE) |
 | 2026-11-15 11:30 | 27 s | since 10 Nov · 25-30 s, the tight rules | 1359 | 9 | 1359 | 49.3 % | 77.5 % | 20 | 0 | 0.0 | [Your HONEY Could Outlive You 🍯](https://youtu.be/zDKpHRcwe-A) |
 | 2026-11-14 23:30 | 26 s | since 10 Nov · 25-30 s, the tight rules | 1331 | 14 | 1331 | 46.0 % | 74.6 % | 19 | 1 | 0.8 | [The EIFFEL TOWER Gets Taller in Summer 🗼](https://youtu.be/qeCHoD61IoA) |
@@ -117,4 +118,3 @@ Face and illusion tests only, the arm alternating, 8 Shorts an arm. The verdict 
 | 2026-11-13 11:30 | 29 s | since 10 Nov · 25-30 s, the tight rules | 1379 | 16 | 1379 | 48.1 % | 77.5 % | 22 | 0 | 0.0 | [Lightning Is 5x HOTTER Than the Sun's Surface ⚡](https://youtu.be/TJwzbIRpig4) |
 | 2026-11-12 23:30 | 26 s | since 10 Nov · 25-30 s, the tight rules | 1470 | 15 | 1470 | 56.3 % | 72.4 % | 18 | 0 | 0.0 | [All of HUMANITY Fits in a Sugar Cube ☕](https://youtu.be/4UHm_oEbdQk) |
 | 2026-11-12 11:30 | 29 s | since 10 Nov · 25-30 s, the tight rules | 13836 | 39 | 13834 | 51.6 % | 113.3 % | 32 | 7 | 0.5 | [Why Can't You Move Just ONE Eye? 👀](https://youtu.be/efXlAw8QUoQ) |
-| 2026-11-11 23:30 | 30 s | since 10 Nov · 25-30 s, the tight rules | 1511 | 13 | 1511 | 54.1 % | 84.3 % | 25 | 1 | 0.7 | [Why Can't You Lick Your ELBOW? 💪](https://youtu.be/X0HFKdRQ49k) |
