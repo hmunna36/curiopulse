@@ -1,0 +1,30 @@
+# Narration for "Can You Fold Your Fingers at THIS Line?"
+# Voice: ElevenLabs eleven_v3, Jessica (cgSgspJ2msm6clMCkdW9), stability 0 ("creative"): the channel narrator.
+# One "## <id> gap=<s>" block per take. gap = silence held BEFORE the block; the comedic timing lives there, not in the
+# take. tighten=<s> caps the take's own pauses; hold=<s>@<word> opens the pause before that word. Rules:
+# reference/narration.md and reference/story.md. `answer` must start by 5.0 s; nobody says "subscribe"; the last block
+# is half a sentence that the first line finishes when the Short loops ("...reads your palm... Fold your fingers at THIS line!").
+
+## hook gap=0.08 tighten=0.42 tempo=1.12
+Fold your fingers at THIS line! Nope... your PALM folded!
+
+## answer gap=0.48 tighten=0.30 tempo=1.04
+Your fingers start INSIDE your palm!
+
+## flip gap=0.36 tighten=0.34 hold=0.58@THAT'S tempo=1.05
+Flip your hand over. See those KNUCKLES? THAT'S where they start!
+
+## long gap=0.34 tighten=0.34 tempo=1.04
+So from the back, they're a whole KNUCKLE longer!
+
+## heart gap=0.50 tighten=0.36 tempo=1.03
+And that fold? Palm readers call it your HEART line.
+
+## hinge gap=0.86 tighten=0.30 tempo=1.00
+It's a HINGE.
+
+## surgeon gap=0.74 tighten=0.34 tempo=1.05
+People have paid SURGEONS for luckier lines!
+
+## button gap=0.62 tighten=0.42 tempo=1.03
+So when someone reads your PALM...

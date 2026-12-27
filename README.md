@@ -152,6 +152,7 @@ YouTube [@CurioPulseExplains](https://www.youtube.com/@CurioPulseExplains) · In
 | Can You Show Your Bottom Teeth on ONE Side? | 25 s | [`videos/one-side-teeth`](videos/one-side-teeth) | [26 Dec 2026](https://youtube.com/shorts/YsgH_z3p9Jk) |
 | Can You Pinch the Skin on Your PALM? | 29 s | [`videos/pinch-your-palm`](videos/pinch-your-palm) | [27 Dec 2026](https://youtube.com/shorts/elFEBtTsnXs) |
 | You Could DRIVE to Space in an Hour | 33 s | [`videos/drive-to-space`](videos/drive-to-space) | [27 Dec 2026](https://youtube.com/shorts/XPeUbHXiz08) |
+| Can You Fold Your Fingers at THIS Line? | 28 s | [`videos/fold-at-this-line`](videos/fold-at-this-line) | 28 Dec 2026 |
 
 Each folder has:
 - the finished MP4;
