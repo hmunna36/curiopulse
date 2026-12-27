@@ -636,8 +636,10 @@
       "title": "Can You Flip Your Hand WITHOUT Moving Your Arm? 🦖",
       "publishAt": "2026-12-26T06:00:00.000Z",
       "question": "Did your arm move? Yes or no? 🦖",
-      "status": "queued",
-      "queued": "2026-12-25T05:21:52.446Z"
+      "status": "posted",
+      "queued": "2026-12-25T05:21:52.446Z",
+      "commentId": "Ugy8ythpnoddSpeSyRR4AaABAg",
+      "note": "the channel had commented already"
     },
     {
       "videoId": "YsgH_z3p9Jk",
@@ -645,8 +647,10 @@
       "title": "Can You Show Your Bottom Teeth on ONE Side? 😬",
       "publishAt": "2026-12-26T18:00:00.000Z",
       "question": "One side or both? 😬",
-      "status": "queued",
-      "queued": "2026-12-25T19:53:35.727Z"
+      "status": "posted",
+      "queued": "2026-12-25T19:53:35.727Z",
+      "commentId": "Ugx-PpE4tBSP7bynfEB4AaABAg",
+      "note": "the channel had commented already"
     },
     {
       "videoId": "elFEBtTsnXs",
@@ -654,8 +658,10 @@
       "title": "Can You Pinch the Skin on Your PALM? 🤏",
       "publishAt": "2026-12-27T06:00:00.000Z",
       "question": "Could you pinch it? Yes or no? 🤏",
-      "status": "queued",
-      "queued": "2026-12-25T21:53:38.094Z"
+      "status": "posted",
+      "queued": "2026-12-25T21:53:38.094Z",
+      "commentId": "UgwkeDwo6z7ZAS_4EVJ4AaABAg",
+      "note": "the channel had commented already"
     }
   ]
 }

@@ -151,6 +151,7 @@ YouTube [@CurioPulseExplains](https://www.youtube.com/@CurioPulseExplains) · In
 | Can You Flip Your Hand WITHOUT Moving Your Arm? | 29 s | [`videos/flip-your-hand`](videos/flip-your-hand) | [26 Dec 2026](https://youtube.com/shorts/kQhPkiOdyIQ) |
 | Can You Show Your Bottom Teeth on ONE Side? | 25 s | [`videos/one-side-teeth`](videos/one-side-teeth) | [26 Dec 2026](https://youtube.com/shorts/YsgH_z3p9Jk) |
 | Can You Pinch the Skin on Your PALM? | 29 s | [`videos/pinch-your-palm`](videos/pinch-your-palm) | [27 Dec 2026](https://youtube.com/shorts/elFEBtTsnXs) |
+| You Could DRIVE to Space in an Hour | 33 s | [`videos/drive-to-space`](videos/drive-to-space) | 27 Dec 2026 (scheduling) |
 
 Each folder has:
 - the finished MP4;

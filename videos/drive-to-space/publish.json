@@ -1,0 +1,64 @@
+{
+  "slug": "drive-to-space",
+  "file": "drive-to-space-short.mp4",
+  "title": "You Could DRIVE to Space in an Hour 🚗",
+  "description": "Point your car straight up and drive at 100 km/h: in about an hour you're in space. 🚗🚀 Space starts about 100 km up. About three minutes in, half of all the air on Earth is already below you, and half an hour in (50 km up) the sky has gone black. Our air is a thin skin: shrink Earth to an apple and the air is about as thin as its peel. 🍎\n\nThe Moon, though? At the same speed, non-stop, that's about five months. Pack snacks. 🍿\n\nWould you take the drive? Yes or no? 👇\n\nSubscribe for a new strange question every day.\n\nThe science: space starts at the Kármán line, 100 km up, the boundary the World Air Sports Federation (FAI) uses; the US Air Force and NASA count 80 km (50 miles). Half the mass of the atmosphere lies below about 5.5 km, about the height of Kilimanjaro's summit, and the sky looks black from about 30 to 40 km up, as Joseph Kittinger described after his 1960 balloon jump from 31 km (NASA; Smithsonian). Earth's radius is 6,371 km, so 100 km is about 1.6 % of it: on an apple 8 cm across that's about two thirds of a millimetre, and nearly all of the air sits in the lower half of it, about as thick as the peel (Penn State; UCAR). The Moon is on average 384,400 km away (NASA): 3,844 hours at 100 km/h, about 160 days. The car, the road, the cow, the crow and the beard are jokes: up there you would need a pressure suit, and there is no road.\n\n#Shorts #Space #Earth #Science #Atmosphere #FunFacts #Physics",
+  "look": "cine",
+  "length": {
+    "arm": "short",
+    "min": 30,
+    "max": 35,
+    "slot": "2026-12-27T23:30:00+05:30"
+  },
+  "subscribe": {
+    "arm": "none",
+    "slot": "2026-12-27T23:30:00+05:30"
+  },
+  "pinnedComment": "Next up: does your finger REALLY bend where it meets your palm? 🖐️ Subscribe so you don't miss it!\nBonus fact: the Sun is about 170 years of non-stop driving. Would you take the drive? Yes or no? 🚗",
+  "tags": [
+    "drive to space",
+    "how far is space",
+    "space is 100 km away",
+    "karman line",
+    "edge of space",
+    "how high is space",
+    "atmosphere",
+    "how thick is the atmosphere",
+    "earth atmosphere apple peel",
+    "sky turns black",
+    "how far is the moon",
+    "drive to the moon",
+    "space facts",
+    "earth facts",
+    "mind blowing facts",
+    "science facts",
+    "fun facts",
+    "curiopulse"
+  ],
+  "cover": "cover.jpg",
+  "captions": "drive-to-space.srt",
+  "youtube": {
+    "publishAt": "auto",
+    "privacy": "private",
+    "categoryId": "27",
+    "language": "en",
+    "madeForKids": false,
+    "syntheticMedia": false,
+    "notifySubscribers": true,
+    "playlist": "Strange Nature"
+  },
+  "instagram": {
+    "publishAt": "auto",
+    "caption": "Point your car straight up and in about an hour you're in space 🚗🚀 Space starts about 100 km up. Three minutes in, half of Earth's air is below you. Half an hour in, the sky goes black. Our air is a thin skin: on an apple-sized Earth it'd be about as thin as the peel 🍎 The Moon, though? Five months of non-stop driving. Pack snacks 🍿\n\nWould you take the drive? Yes or no? 👇\n\nFollow @curio_pulse_tv for the next one: does your finger really bend where it meets your palm? 🖐️\n#space #earth #science #funfacts #reels",
+    "coverTime": 0,
+    "shareToFeed": true
+  },
+  "kind": {
+    "kind": "curious",
+    "slot": "2026-12-27T23:30:00+05:30"
+  },
+  "opening": {
+    "arm": "none",
+    "slot": "2026-12-27T23:30:00+05:30"
+  }
+}

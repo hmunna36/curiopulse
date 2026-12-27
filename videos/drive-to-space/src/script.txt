@@ -1,0 +1,35 @@
+# Narration for "You Could DRIVE to Space in an Hour 🚗" (CURIOUS, short arm 30-35 s, 66-76 words; no pill; the loop)
+# Voice: ElevenLabs eleven_v3, Jessica (cgSgspJ2msm6clMCkdW9), stability 0 ("creative"): the channel narrator.
+# One "## <id> gap=<s>" block per take. gap = silence held BEFORE the block; the comedic timing lives there.
+# Hook formula: The Clock (bound the payoff in time: an hour, at highway speed, to the 100 km line). The last curious
+# Short used The Impossible Claim; the last three tests used The Question / The Direct Address.
+# Spine: you think space is unimaginably far away, but it's only an hour's drive straight up, because all the air we
+# live in is a skin as thin as an apple's peel.
+# Running device: the dog riding shotgun with its head out of the window: ears flapping (set up), flapping weakly as half
+# the air drops away (escalate), limp when the sky goes black (reverse); on the button it was the one who packed snacks.
+# The button runs into the hook: "Pack snacks. / Point your car straight up..."
+# Nobody says "subscribe"; the no-pill arm. Words: 71 (the short arm: 66-76).
+
+## hook gap=0.10 tighten=0.20 tempo=1.06
+Point your car straight up, and in about an hour you're in SPACE.
+
+## answer gap=0.40 tighten=0.40 hold=0.66@a tempo=1.00
+Space is only... a hundred kilometers away. It's just... STEEP.
+
+## half gap=0.40 tighten=0.34 tempo=1.03
+Three minutes in, HALF the air on Earth is below you.
+
+## black gap=0.40 tighten=0.36 tempo=1.00
+Half an hour... and the sky goes BLACK.
+
+## skin gap=0.55 tighten=0.34 tempo=1.02
+Because our air is a thin skin.
+
+## apple gap=0.30 tighten=0.45 tempo=1.00
+Shrink Earth to an apple... and it's about as thin as the peel.
+
+## moon gap=0.60 tighten=0.34 tempo=1.00
+The Moon, though? Drive non-stop... five MONTHS.
+
+## button gap=0.45 tighten=0.30 tempo=1.00
+Pack snacks.
