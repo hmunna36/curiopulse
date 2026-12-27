@@ -27,8 +27,8 @@ Directed in [`src/script.txt`](src/script.txt), one take per block. The joke tim
 
 | Platform | Link | Release |
 |---|---|---|
-| YouTube Shorts | https://youtube.com/shorts/… | … 11:30 IST |
-| Instagram Reels | https://www.instagram.com/reel/… | … 06:30 or 18:30 IST |
+| YouTube Shorts | [XPeUbHXiz08](https://youtube.com/shorts/XPeUbHXiz08), private until release, playlist "Strange Nature", cover set in Studio | Sun 27 Dec 2026, 23:30 IST |
+| Instagram Reels | @curio_pulse_tv, scheduled in Business Suite (Instagram only, cover uploaded; the Facebook Page is paused, not ticked) | Mon 28 Dec 2026, 18:30 IST |
 
 **Title:** You Could DRIVE to Space in an Hour 🚗
 

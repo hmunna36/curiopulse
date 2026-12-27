@@ -38,20 +38,29 @@
   "cover": "cover.jpg",
   "captions": "drive-to-space.srt",
   "youtube": {
-    "publishAt": "auto",
+    "publishAt": "2026-12-27T23:30:00+05:30",
     "privacy": "private",
     "categoryId": "27",
     "language": "en",
     "madeForKids": false,
     "syntheticMedia": false,
     "notifySubscribers": true,
-    "playlist": "Strange Nature"
+    "playlist": "Strange Nature",
+    "id": "XPeUbHXiz08",
+    "url": "https://youtube.com/shorts/XPeUbHXiz08",
+    "uploaded": "2026-12-27T08:45:16.881Z",
+    "thumbnailSet": true,
+    "captionsSet": true,
+    "playlistSet": true,
+    "coverSetInStudio": true
   },
   "instagram": {
-    "publishAt": "auto",
+    "publishAt": "2026-12-28T18:30:00+05:30",
     "caption": "Point your car straight up and in about an hour you're in space 🚗🚀 Space starts about 100 km up. Three minutes in, half of Earth's air is below you. Half an hour in, the sky goes black. Our air is a thin skin: on an apple-sized Earth it'd be about as thin as the peel 🍎 The Moon, though? Five months of non-stop driving. Pack snacks 🍿\n\nWould you take the drive? Yes or no? 👇\n\nFollow @curio_pulse_tv for the next one: does your finger really bend where it meets your palm? 🖐️\n#space #earth #science #funfacts #reels",
     "coverTime": 0,
-    "shareToFeed": true
+    "shareToFeed": true,
+    "scheduledVia": "business-suite",
+    "coverSet": true
   },
   "kind": {
     "kind": "curious",
