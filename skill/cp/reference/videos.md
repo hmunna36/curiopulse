@@ -138,6 +138,7 @@
 | `flip-your-hand`: "Can You Flip Your Hand WITHOUT Moving Your Arm? 🦖" | 28.6 s (tight arm; no pill; TEST · HAND; opening NONE) | https://youtube.com/shorts/kQhPkiOdyIQ · 26 Dec 2026 11:30 IST | Business Suite, Instagram only, cover set, 26 Dec 2026 21:00 IST |
 | `one-side-teeth`: "Can You Show Your Bottom Teeth on ONE Side? 😬" | 25.5 s (tight arm; no pill; TEST · FACE OR ILLUSION; opening NONE) | https://youtube.com/shorts/YsgH_z3p9Jk · 26 Dec 2026 23:30 IST | Business Suite, Instagram only, cover set, 27 Dec 2026 18:30 IST |
 | `pinch-your-palm`: "Can You Pinch the Skin on Your PALM? 🤏" | 29.5 s (tight arm; no pill; TEST · HAND; opening NONE) | https://youtube.com/shorts/elFEBtTsnXs · 27 Dec 2026 11:30 IST | Business Suite, Instagram only, cover set, 27 Dec 2026 21:00 IST |
+| `drive-to-space`: "You Could DRIVE to Space in an Hour 🚗" | 33.5 s (short arm; no pill; CURIOUS; opening NONE) | https://youtube.com/shorts/XPeUbHXiz08 · 27 Dec 2026 23:30 IST | Business Suite, Instagram only, cover set, 28 Dec 2026 18:30 IST |
 
 From the first /cp Short on, releases are 23:30 IST (11:30 PM) on YouTube (user correction 2 Oct 2026: brain freeze went out at 11:30 AM by mistake) (Data API) and 18:30 IST on Instagram (scheduled in Business Suite through Chrome, because the user's Facebook account is blocked and no Meta API app can exist). Add a row
 here for every new Short, with its links.
@@ -5421,3 +5422,38 @@ Three fresh viewers of the caption-free sheet, three full renders and three part
 - **Check the teased topic against the rules before the Reel's caption is typed.** This caption says "you could drive to space in an hour" (the curious
   Queue's first line, as SKILL.md says), and only afterwards I saw that giant-mushrooms' run had passed over that line as "one number". A
   caption cannot be changed safely once a Reel is scheduled; the "Next up" comment is safe, it is rewritten from the calendar.
+
+**drive-to-space** (the 00:00 routine of 27 Dec 2026, which started at 12:37 IST, for the same day's Sunday 23:30 CURIOUS slot; the
+SIXTH curious Short under the 17 Nov mix, so the stop rule's count of six is complete with it: Pando 1.3K, galaxy 1.6K, cloud-elephants
+1.0K, giant-mushrooms 1.3K, everest-sea-floor 1.26K, none over 5K; if this one stays under 5K too, the curious slots go back to tests and
+the owner is told). The Curious queue's first line, which earlier runs had passed over as "one number"; pinch-your-palm's Reel caption had
+already promised it, so it was built picture-led, as the queue's note asked: the car climbing out through the skin of air until the sky
+goes black and the whole Earth curves below. Short arm, 71 words -> 33.47 s, 16 bars at 114.74 BPM; hook formula: the impossible claim,
+told to "you": "Point your car straight up, and in about an hour you're in SPACE." (frame 0: a side view of his red car tipping into a road
+that bends straight up into the sky, him fierce at the wheel, the dog's ears streaming); answer "Space is only... a hundred kilometers away.
+It's just... STEEP." at 4.86 s (a "SPACE 100 km" road sign, the km line, then a yellow STEEP sign slams down with a crow on it); "Three
+minutes in, HALF the air on Earth is below you." (a climber on a summit at the 50 % line); "Half an hour... and the sky goes BLACK."
+(a jet passenger's coffee, then black sky and the headlights); "Because our air is a thin skin." / "Shrink Earth to an apple... and it's
+about as thin as the peel." (the globe shrinks into his hand as an apple; full silence, then the biggest hit on "the peel"); "The Moon,
+though? Drive non-stop... five MONTHS." (the nav recalculates 384,400 km; he grows a hermit beard); button "Pack snacks." (the dog's own
+snack bag) runs into the hook. The running device: the dog's ears as an air gauge (streaming, limp in thin air, up again by the loop).
+Sources: FAI and NASA (100 km; the US counts 80 km), NASA and Britannica (half the air below about 5.5 km), Kittinger's 1960 jump from 31 km
+(NASA; Smithsonian) for the black sky, Penn State and UCAR (the air on an apple-sized Earth), NASA (the Moon 384,400 km: 3,844 h at 100 km/h,
+about 160 days). Caption question "Would you take the drive? Yes or no?". YouTube https://youtube.com/shorts/XPeUbHXiz08 27 Dec 23:30 IST
+(Strange Nature; the API thumbnail did not reach Studio's vertical slot, cover.jpg uploaded there by hand); Reel 28 Dec 18:30 IST (Business
+Suite, Instagram only, cover set). Two full renders (a caption fault), one remix swapped in by remux after vcheck, qa.py 23/23, rebuild proved
+by film-diff (1,004 of 1,004 frames identical, sound identical). NOT tried on people: nobody heard the mix or watched it on a phone. Voice:
+account 2 spent about 535 characters (26,445 left). Lessons:
+- **World (borrow it): `ds_world.js`**: a painted Earth globe (`dsEarth`, `dsPaintEarth`, offset by `lat`), a sky that darkens with height
+  (`dsSkyAt`), a road that bends straight up (`dsRoadV`), his red car from the side, front and top, the dog with ears that act (`dsDogEar`), a
+  cow, a mountain with a climber, a jet window, a crow, green road signs, a beard and a snack bag. Scenes in `scenes.js` (21 shots and a cover).
+- **A caption chunk must not end on a cut when its next word starts after the cut:** "EARTH" (13.41) and "SNACKS" (32.12) began 0.02 s after
+  their chunk's cut (13.39, 32.11), so qa.py failed "every word is on screen". Split the chunk at the cut ("HALF the air / on" + "Earth is /
+  below you."; "Pack" + "snacks.").
+- **Polar ice under a thin air line reads as a thick white air layer** at the skin shot's zoom: no ice on the globe there.
+- **vcheck's buried effects: raise them 4-6 dB and swap the new mix in by remux** (`-c:v copy`, AAC 256k 48 kHz as render.js) instead of a
+  re-render; qa.py's voice numbers held (mean 17.6 dB, min 7.2).
+- **The rebuild proof needs publish.json in the scratch copy:** without it make_timeline.py takes the Short for a TEST and the flash-forward
+  assert fires ("a TEST Short keeps the test on screen through 13 s").
+- **A curious Short that was passed over as "one number" can still be built picture-led**; whether it beats the five before it is the stop
+  rule's last data point.
