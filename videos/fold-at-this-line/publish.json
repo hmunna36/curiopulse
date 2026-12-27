@@ -37,20 +37,27 @@
   "cover": "cover.jpg",
   "captions": "fold-at-this-line.srt",
   "youtube": {
-    "publishAt": "auto",
+    "publishAt": "2026-12-28T11:30:00+05:30",
     "privacy": "private",
     "categoryId": "27",
     "language": "en",
     "madeForKids": false,
     "syntheticMedia": false,
     "notifySubscribers": true,
-    "playlist": "Why Does Your Body Do That?"
+    "playlist": "Why Does Your Body Do That?",
+    "id": "UaxbFI8Rb-U",
+    "url": "https://youtube.com/shorts/UaxbFI8Rb-U",
+    "uploaded": "2026-12-27T09:51:03.844Z",
+    "thumbnailSet": true,
+    "captionsSet": true,
+    "playlistSet": true
   },
   "instagram": {
-    "publishAt": "auto",
+    "publishAt": "2026-12-28T21:00:00+05:30",
     "caption": "Fold your fingers right at THIS line. 🖐️\nNope. Your PALM folded: your fingers start inside it, down at the knuckles.\nTurn your hand over and they're a whole knuckle longer. And that fold? Palm readers call it your heart line. It's a hinge. ❤️🚪\nDid they fold at the line? Yes or no?\nFollow @curio_pulse_tv for the next one: can you squeeze a fist with a STRAIGHT face? 🔔\n#science #humanbody #hands #anatomy #funfacts #reels",
     "coverTime": 1.2,
-    "shareToFeed": true
+    "shareToFeed": true,
+    "scheduledVia": "business-suite"
   },
   "kind": {
     "kind": "test",

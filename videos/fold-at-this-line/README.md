@@ -34,8 +34,8 @@ Directed in [`src/script.txt`](src/script.txt), one take per block. The joke tim
 
 | Platform | Link | Release |
 |---|---|---|
-| YouTube Shorts | @@YT@@ | @@YTT@@ |
-| Instagram Reels | @@IG@@ | @@IGT@@ |
+| YouTube Shorts | https://youtu.be/UaxbFI8Rb-U | Mon 28 Dec 2026, 11:30 AM IST (scheduled) |
+| Instagram Reels | https://www.instagram.com/curio_pulse_tv/ (scheduled in Business Suite) | Mon 28 Dec 2026, 21:00 IST (scheduled) |
 
 **Title:** Can You Fold Your Fingers at THIS Line? 🖐️
 
